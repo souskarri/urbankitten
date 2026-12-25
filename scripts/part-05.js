@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){const a=e.target.closest('[data-embedded-document]');if(!a)return;e.preventDefault();const name=a.dataset.embeddedDocument;const content=window.LADOGA_DOCS[name];if(content){const url=URL.createObjectURL(new Blob([content],{type:'text/html;charset=utf-8'}));window.open(url,'_blank','noopener');}});
