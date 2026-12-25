@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "schools_identified",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC::CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": 22, "service_name": "Школа", "capacity": 193, "stable_id": "school_00000" }, "geometry": { "type": "Point", "coordinates": [ 32.3524137, 60.0602196 ] } },
+{ "type": "Feature", "properties": { "service_id": 22, "service_name": "Школа", "capacity": 640, "stable_id": "school_00001" }, "geometry": { "type": "Point", "coordinates": [ 32.29885862159847, 60.101790601929579 ] } },
+{ "type": "Feature", "properties": { "service_id": 22, "service_name": "Школа", "capacity": 500, "stable_id": "school_00002" }, "geometry": { "type": "Point", "coordinates": [ 32.311872007444499, 60.105980906459386 ] } },
+{ "type": "Feature", "properties": { "service_id": 22, "service_name": "Школа", "capacity": 300, "stable_id": "school_00003" }, "geometry": { "type": "Point", "coordinates": [ 32.286867289796454, 60.004805965417241 ] } }
+]
+}

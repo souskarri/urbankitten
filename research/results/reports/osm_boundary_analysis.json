@@ -1,0 +1,123 @@
+{
+  "method": "Представительная точка объекта и покрытие полигонами OSM. Условные контуры не являются официальными границами; населённые пункты и муниципальные образования различаются. Границы за пределами трёх контуров не классифицируются.",
+  "sources": [
+    {
+      "name": "Новоладожское городское поселение",
+      "boundary_kind": "municipality",
+      "osm_type": "relation",
+      "osm_id": 1724256,
+      "source": "OpenStreetMap via Nominatim, retrieved 2026-12-17",
+      "status": "предварительный контур, не официальная граница",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "name": "Староладожское сельское поселение",
+      "boundary_kind": "municipality",
+      "osm_type": "relation",
+      "osm_id": 1726338,
+      "source": "OpenStreetMap via Nominatim, retrieved 2026-12-17",
+      "status": "предварительный контур, не официальная граница",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "name": "Иссадское сельское поселение",
+      "boundary_kind": "municipality",
+      "osm_type": "relation",
+      "osm_id": 1724254,
+      "source": "OpenStreetMap via Nominatim, retrieved 2026-12-17",
+      "status": "предварительный контур, не официальная граница",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "name": "Новая Ладога",
+      "boundary_kind": "settlement",
+      "osm_type": "relation",
+      "osm_id": 2241785,
+      "source": "OpenStreetMap via Nominatim, retrieved 2026-12-17",
+      "status": "предварительный контур, не официальная граница",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "name": "Старая Ладога",
+      "boundary_kind": "settlement",
+      "osm_type": "way",
+      "osm_id": 137581051,
+      "source": "OpenStreetMap via Nominatim, retrieved 2026-12-17",
+      "status": "предварительный контур, не официальная граница",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "name": "Иссад",
+      "boundary_kind": "settlement",
+      "osm_type": "way",
+      "osm_id": 118700044,
+      "source": "OpenStreetMap via Nominatim, retrieved 2026-12-17",
+      "status": "предварительный контур, не официальная граница",
+      "licence": "ODbL 1.0"
+    }
+  ],
+  "summary": {
+    "buildings_identified.geojson": {
+      "feature_count_by_municipality": {
+        "Иссадское сельское поселение": 1356,
+        "Новоладожское городское поселение": 2024,
+        "Староладожское сельское поселение": 1531
+      },
+      "feature_count_by_settlement": {
+        "Иссад": 273,
+        "Новая Ладога": 1715,
+        "Старая Ладога": 408,
+        "не определено": 2515
+      },
+      "sum_population_by_municipality": {
+        "Иссадское сельское поселение": 2514.0,
+        "Новоладожское городское поселение": 5781.0,
+        "Староладожское сельское поселение": 2758.0
+      },
+      "sum_schoolchildren_by_municipality": {
+        "Иссадское сельское поселение": 226.0,
+        "Новоладожское городское поселение": 531.0,
+        "Староладожское сельское поселение": 249.0
+      },
+      "sum_kindergarten_children_by_municipality": {
+        "Иссадское сельское поселение": 111.0,
+        "Новоладожское городское поселение": 443.0,
+        "Староладожское сельское поселение": 109.0
+      }
+    },
+    "kindergartens_identified.geojson": {
+      "feature_count_by_municipality": {
+        "Иссадское сельское поселение": 1,
+        "Новоладожское городское поселение": 3,
+        "Староладожское сельское поселение": 2
+      },
+      "feature_count_by_settlement": {
+        "Иссад": 1,
+        "Новая Ладога": 3,
+        "Старая Ладога": 2
+      },
+      "sum_capacity_by_municipality": {
+        "Иссадское сельское поселение": 100.0,
+        "Новоладожское городское поселение": 850.0,
+        "Староладожское сельское поселение": 260.0
+      }
+    },
+    "schools_identified.geojson": {
+      "feature_count_by_municipality": {
+        "Иссадское сельское поселение": 1,
+        "Новоладожское городское поселение": 2,
+        "Староладожское сельское поселение": 1
+      },
+      "feature_count_by_settlement": {
+        "Иссад": 1,
+        "Новая Ладога": 2,
+        "Старая Ладога": 1
+      },
+      "sum_capacity_by_municipality": {
+        "Иссадское сельское поселение": 193.0,
+        "Новоладожское городское поселение": 1140.0,
+        "Староладожское сельское поселение": 300.0
+      }
+    }
+  }
+}

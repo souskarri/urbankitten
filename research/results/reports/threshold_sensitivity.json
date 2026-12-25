@@ -1,0 +1,325 @@
+{
+  "limitations": "Чувствительность к 500 и 1000 м без утверждения нормативного соответствия. Группы по предварительным муниципальным границам OSM, а не по границам населённых пунктов. ObjectNat распределяет спрос по всей территории, в том числе через границы. Не доказаны проходимость сети, единицы и актуальность вместимости, происхождение модельного спроса; OD ограничена 1000 м по рёбрам до учёта прямых подходов. Возможности распределения за пределами порога неполны. Проектная сеть условная, новый детский сад отсутствует.",
+  "results": [
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Территория",
+      "demand": 663,
+      "within": 149,
+      "outside": 169,
+      "unallocated": 345
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Иссадское сельское поселение",
+      "demand": 111,
+      "within": 22,
+      "outside": 15,
+      "unallocated": 74
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Новоладожское городское поселение",
+      "demand": 443,
+      "within": 86,
+      "outside": 137,
+      "unallocated": 220
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Староладожское сельское поселение",
+      "demand": 109,
+      "within": 41,
+      "outside": 17,
+      "unallocated": 51
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Территория",
+      "demand": 663,
+      "within": 303,
+      "outside": 15,
+      "unallocated": 345
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Иссадское сельское поселение",
+      "demand": 111,
+      "within": 36,
+      "outside": 1,
+      "unallocated": 74
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Новоладожское городское поселение",
+      "demand": 443,
+      "within": 210,
+      "outside": 13,
+      "unallocated": 220
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Староладожское сельское поселение",
+      "demand": 109,
+      "within": 57,
+      "outside": 1,
+      "unallocated": 51
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Территория",
+      "demand": 663,
+      "within": 149,
+      "outside": 169,
+      "unallocated": 345
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Иссадское сельское поселение",
+      "demand": 111,
+      "within": 22,
+      "outside": 15,
+      "unallocated": 74
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Новоладожское городское поселение",
+      "demand": 443,
+      "within": 86,
+      "outside": 137,
+      "unallocated": 220
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Староладожское сельское поселение",
+      "demand": 109,
+      "within": 41,
+      "outside": 17,
+      "unallocated": 51
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Территория",
+      "demand": 663,
+      "within": 303,
+      "outside": 15,
+      "unallocated": 345
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Иссадское сельское поселение",
+      "demand": 111,
+      "within": 36,
+      "outside": 1,
+      "unallocated": 74
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Новоладожское городское поселение",
+      "demand": 443,
+      "within": 210,
+      "outside": 13,
+      "unallocated": 220
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Староладожское сельское поселение",
+      "demand": 109,
+      "within": 57,
+      "outside": 1,
+      "unallocated": 51
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Территория",
+      "demand": 1006,
+      "within": 207,
+      "outside": 247,
+      "unallocated": 552
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Иссадское сельское поселение",
+      "demand": 226,
+      "within": 31,
+      "outside": 26,
+      "unallocated": 169
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Новоладожское городское поселение",
+      "demand": 531,
+      "within": 159,
+      "outside": 168,
+      "unallocated": 204
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 500,
+      "area": "Староладожское сельское поселение",
+      "demand": 249,
+      "within": 17,
+      "outside": 53,
+      "unallocated": 179
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Территория",
+      "demand": 1006,
+      "within": 430,
+      "outside": 24,
+      "unallocated": 552
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Иссадское сельское поселение",
+      "demand": 226,
+      "within": 54,
+      "outside": 3,
+      "unallocated": 169
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Новоладожское городское поселение",
+      "demand": 531,
+      "within": 311,
+      "outside": 16,
+      "unallocated": 204
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "threshold_m": 1000,
+      "area": "Староладожское сельское поселение",
+      "demand": 249,
+      "within": 65,
+      "outside": 5,
+      "unallocated": 179
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Территория",
+      "demand": 1006,
+      "within": 207,
+      "outside": 247,
+      "unallocated": 552
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Иссадское сельское поселение",
+      "demand": 226,
+      "within": 31,
+      "outside": 26,
+      "unallocated": 169
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Новоладожское городское поселение",
+      "demand": 531,
+      "within": 159,
+      "outside": 168,
+      "unallocated": 204
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 500,
+      "area": "Староладожское сельское поселение",
+      "demand": 249,
+      "within": 17,
+      "outside": 53,
+      "unallocated": 179
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Территория",
+      "demand": 1006,
+      "within": 430,
+      "outside": 24,
+      "unallocated": 552
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Иссадское сельское поселение",
+      "demand": 226,
+      "within": 54,
+      "outside": 3,
+      "unallocated": 169
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Новоладожское городское поселение",
+      "demand": 531,
+      "within": 311,
+      "outside": 16,
+      "unallocated": 204
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "threshold_m": 1000,
+      "area": "Староладожское сельское поселение",
+      "demand": 249,
+      "within": 65,
+      "outside": 5,
+      "unallocated": 179
+    }
+  ]
+}

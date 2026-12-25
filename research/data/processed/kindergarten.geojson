@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "kindergarten",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "capacity": "265" }, "geometry": { "type": "Point", "coordinates": [ 32.299627465996259, 60.100278444485305 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "capacity": "265" }, "geometry": { "type": "Point", "coordinates": [ 32.302107302955697, 60.102983765447441 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "capacity": "130" }, "geometry": { "type": "Point", "coordinates": [ 32.286584933711843, 60.00646489490078 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "capacity": "100" }, "geometry": { "type": "Point", "coordinates": [ 32.3487874, 60.0623869 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "capacity": "130" }, "geometry": { "type": "Point", "coordinates": [ 32.29463568519509, 59.990663587483645 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "capacity": "320" }, "geometry": { "type": "Point", "coordinates": [ 32.295042233122061, 60.097348411855236 ] } }
+]
+}

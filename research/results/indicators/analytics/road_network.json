@@ -1,0 +1,749 @@
+{
+ "connectivity": {
+  "existing": {
+   "nodes": 13900,
+   "edges": 14816,
+   "components": 25,
+   "largest_component_share": 0.9732,
+   "dead_ends": 831,
+   "avg_degree": 2.132,
+   "intersections_deg3plus": 2283,
+   "intersection_density_per_km2": 124.81,
+   "network_density_km_per_km2": 33.56,
+   "gamma_index": 0.000153,
+   "circuit_rank": 941,
+   "detour_ratio_mean": 1.0,
+   "total_length_km": 613.86
+  },
+  "project": {
+   "nodes": 14347,
+   "edges": 15690,
+   "components": 25,
+   "largest_component_share": 0.9741,
+   "dead_ends": 813,
+   "avg_degree": 2.187,
+   "intersections_deg3plus": 2763,
+   "intersection_density_per_km2": 149.459,
+   "network_density_km_per_km2": 34.48,
+   "gamma_index": 0.000152,
+   "circuit_rank": 1368,
+   "detour_ratio_mean": 1.0,
+   "total_length_km": 637.41
+  },
+  "walk": {
+   "existing": {
+    "nodes": 13500,
+    "edges": 14307,
+    "components": 53,
+    "largest_component_share": 0.7639,
+    "dead_ends": 917,
+    "avg_degree": 2.12,
+    "intersections_deg3plus": 2176,
+    "intersection_density_per_km2": 122.398,
+    "network_density_km_per_km2": 32.72,
+    "gamma_index": 0.000157,
+    "circuit_rank": 860,
+    "detour_ratio_mean": 1.0,
+    "total_length_km": 581.68
+   },
+   "project": {
+    "nodes": 14034,
+    "edges": 14931,
+    "components": 45,
+    "largest_component_share": 0.8801,
+    "dead_ends": 884,
+    "avg_degree": 2.128,
+    "intersections_deg3plus": 2278,
+    "intersection_density_per_km2": 126.455,
+    "network_density_km_per_km2": 32.93,
+    "gamma_index": 0.000152,
+    "circuit_rank": 942,
+    "detour_ratio_mean": 1.0,
+    "total_length_km": 593.22
+   }
+  }
+ },
+ "project_road_efficiency_walk": {
+  "baseline_coverage": {
+   "key_pairs_reachable": 7,
+   "buildings_to_attraction": 4160,
+   "buildings_to_social": 4788,
+   "buildings_total": 4904
+  },
+  "roads": [
+   {
+    "road_index": 0,
+    "length_m": 93.4,
+    "buildings_to_attraction": {
+     "paired_n": 4160,
+     "base_mean_m": 3789.1,
+     "scenario_mean_m": 3789.1,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4160,
+     "scenario_coverage": 4160,
+     "newly_covered": 0,
+     "shortening_per_road_km_m": -0.0
+    },
+    "buildings_to_social": {
+     "paired_n": 4788,
+     "base_mean_m": 3521.1,
+     "scenario_mean_m": 3521.1,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4788,
+     "scenario_coverage": 4788,
+     "newly_covered": 0
+    },
+    "key_pairs": [
+     {
+      "pair": "Церковь Климента — Староладожская крепость",
+      "baseline_m": 14492.6,
+      "project_m": 14492.6,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Церковь Троицы Живоначальной",
+      "baseline_m": 34165.3,
+      "project_m": 34165.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Школа",
+      "baseline_m": 13812.3,
+      "project_m": 13812.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Староладожская крепость — Церковь Троицы Живоначальной",
+      "baseline_m": 20013.1,
+      "project_m": 20013.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Школа",
+      "baseline_m": 1449.5,
+      "project_m": 1449.5,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Школа",
+      "baseline_m": 21122.1,
+      "project_m": 21122.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Школа — Школа",
+      "baseline_m": 13326.9,
+      "project_m": 13326.9,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Школа — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     }
+    ]
+   },
+   {
+    "road_index": 1,
+    "length_m": 689.4,
+    "buildings_to_attraction": {
+     "paired_n": 4160,
+     "base_mean_m": 3789.1,
+     "scenario_mean_m": 3789.1,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4160,
+     "scenario_coverage": 4162,
+     "newly_covered": 2,
+     "shortening_per_road_km_m": -0.0
+    },
+    "buildings_to_social": {
+     "paired_n": 4788,
+     "base_mean_m": 3521.1,
+     "scenario_mean_m": 3521.1,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4788,
+     "scenario_coverage": 4790,
+     "newly_covered": 2
+    },
+    "key_pairs": [
+     {
+      "pair": "Церковь Климента — Староладожская крепость",
+      "baseline_m": 14492.6,
+      "project_m": 14492.6,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Церковь Троицы Живоначальной",
+      "baseline_m": 34165.3,
+      "project_m": 34165.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Школа",
+      "baseline_m": 13812.3,
+      "project_m": 13812.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Староладожская крепость — Церковь Троицы Живоначальной",
+      "baseline_m": 20013.1,
+      "project_m": 20013.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Школа",
+      "baseline_m": 1449.5,
+      "project_m": 1449.5,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Школа",
+      "baseline_m": 21122.1,
+      "project_m": 21122.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Школа — Школа",
+      "baseline_m": 13326.9,
+      "project_m": 13326.9,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Школа — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     }
+    ]
+   },
+   {
+    "road_index": 2,
+    "length_m": 272.1,
+    "buildings_to_attraction": {
+     "paired_n": 4159,
+     "base_mean_m": 3789.8,
+     "scenario_mean_m": 3789.8,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4160,
+     "scenario_coverage": 4159,
+     "newly_covered": 0,
+     "shortening_per_road_km_m": -0.0
+    },
+    "buildings_to_social": {
+     "paired_n": 4787,
+     "base_mean_m": 3521.7,
+     "scenario_mean_m": 3521.7,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4788,
+     "scenario_coverage": 4787,
+     "newly_covered": 0
+    },
+    "key_pairs": [
+     {
+      "pair": "Церковь Климента — Староладожская крепость",
+      "baseline_m": 14492.6,
+      "project_m": 14492.6,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Церковь Троицы Живоначальной",
+      "baseline_m": 34165.3,
+      "project_m": 34165.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Школа",
+      "baseline_m": 13812.3,
+      "project_m": 13812.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Староладожская крепость — Церковь Троицы Живоначальной",
+      "baseline_m": 20013.1,
+      "project_m": 20013.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Школа",
+      "baseline_m": 1449.5,
+      "project_m": 1449.5,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Школа",
+      "baseline_m": 21122.1,
+      "project_m": 21122.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Школа — Школа",
+      "baseline_m": 13326.9,
+      "project_m": 13326.9,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Школа — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     }
+    ]
+   },
+   {
+    "road_index": 3,
+    "length_m": 421.5,
+    "buildings_to_attraction": {
+     "paired_n": 4160,
+     "base_mean_m": 3789.1,
+     "scenario_mean_m": 3789.1,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4160,
+     "scenario_coverage": 4160,
+     "newly_covered": 0,
+     "shortening_per_road_km_m": -0.0
+    },
+    "buildings_to_social": {
+     "paired_n": 4788,
+     "base_mean_m": 3521.1,
+     "scenario_mean_m": 3521.1,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4788,
+     "scenario_coverage": 4788,
+     "newly_covered": 0
+    },
+    "key_pairs": [
+     {
+      "pair": "Церковь Климента — Староладожская крепость",
+      "baseline_m": 14492.6,
+      "project_m": 14492.6,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Церковь Троицы Живоначальной",
+      "baseline_m": 34165.3,
+      "project_m": 34165.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Школа",
+      "baseline_m": 13812.3,
+      "project_m": 13812.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Староладожская крепость — Церковь Троицы Живоначальной",
+      "baseline_m": 20013.1,
+      "project_m": 20013.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Школа",
+      "baseline_m": 1449.5,
+      "project_m": 1449.5,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Школа",
+      "baseline_m": 21122.1,
+      "project_m": 21122.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Школа — Школа",
+      "baseline_m": 13326.9,
+      "project_m": 13326.9,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Школа — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     }
+    ]
+   },
+   {
+    "road_index": 4,
+    "length_m": 297.7,
+    "buildings_to_attraction": {
+     "paired_n": 4158,
+     "base_mean_m": 3790.5,
+     "scenario_mean_m": 3790.5,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4160,
+     "scenario_coverage": 4160,
+     "newly_covered": 2,
+     "shortening_per_road_km_m": -0.0
+    },
+    "buildings_to_social": {
+     "paired_n": 4786,
+     "base_mean_m": 3522.2,
+     "scenario_mean_m": 3522.2,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4788,
+     "scenario_coverage": 4788,
+     "newly_covered": 2
+    },
+    "key_pairs": [
+     {
+      "pair": "Церковь Климента — Староладожская крепость",
+      "baseline_m": 14492.6,
+      "project_m": 14492.6,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Церковь Троицы Живоначальной",
+      "baseline_m": 34165.3,
+      "project_m": 34165.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Школа",
+      "baseline_m": 13812.3,
+      "project_m": 13812.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Староладожская крепость — Церковь Троицы Живоначальной",
+      "baseline_m": 20013.1,
+      "project_m": 20013.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Школа",
+      "baseline_m": 1449.5,
+      "project_m": 1449.5,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Школа",
+      "baseline_m": 21122.1,
+      "project_m": 21122.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Школа — Школа",
+      "baseline_m": 13326.9,
+      "project_m": 13326.9,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Школа — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     }
+    ]
+   },
+   {
+    "road_index": 5,
+    "length_m": 464.4,
+    "buildings_to_attraction": {
+     "paired_n": 4154,
+     "base_mean_m": 3793.3,
+     "scenario_mean_m": 3793.3,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4160,
+     "scenario_coverage": 4154,
+     "newly_covered": 0,
+     "shortening_per_road_km_m": -0.0
+    },
+    "buildings_to_social": {
+     "paired_n": 4782,
+     "base_mean_m": 3523.7,
+     "scenario_mean_m": 3523.7,
+     "mean_delta_m": 0.0,
+     "median_delta_m": 0.0,
+     "max_shortening_m": 0.0,
+     "base_coverage": 4788,
+     "scenario_coverage": 4782,
+     "newly_covered": 0
+    },
+    "key_pairs": [
+     {
+      "pair": "Церковь Климента — Староладожская крепость",
+      "baseline_m": 14492.6,
+      "project_m": 14492.6,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Церковь Троицы Живоначальной",
+      "baseline_m": 34165.3,
+      "project_m": 34165.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Школа",
+      "baseline_m": 13812.3,
+      "project_m": 13812.3,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Климента — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Староладожская крепость — Церковь Троицы Живоначальной",
+      "baseline_m": 20013.1,
+      "project_m": 20013.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Школа",
+      "baseline_m": 1449.5,
+      "project_m": 1449.5,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Староладожская крепость — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Школа",
+      "baseline_m": 21122.1,
+      "project_m": 21122.1,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Церковь Троицы Живоначальной — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     },
+     {
+      "pair": "Школа — Школа",
+      "baseline_m": 13326.9,
+      "project_m": 13326.9,
+      "delta_m": 0.0
+     },
+     {
+      "pair": "Школа — Больница (+ детская)",
+      "baseline_m": null,
+      "project_m": null,
+      "delta_m": null
+     }
+    ]
+   }
+  ],
+  "all_project_roads": {
+   "buildings_to_attraction": {
+    "paired_n": 4160,
+    "base_mean_m": 3789.1,
+    "scenario_mean_m": 3677.0,
+    "mean_delta_m": -112.1,
+    "median_delta_m": 0.0,
+    "max_shortening_m": -2804.07,
+    "base_coverage": 4160,
+    "scenario_coverage": 4791,
+    "newly_covered": 631,
+    "shortening_per_road_km_m": 3.3
+   },
+   "buildings_to_social": {
+    "paired_n": 4788,
+    "base_mean_m": 3521.1,
+    "scenario_mean_m": 3459.1,
+    "mean_delta_m": -61.98,
+    "median_delta_m": 0.0,
+    "max_shortening_m": -2710.65,
+    "base_coverage": 4788,
+    "scenario_coverage": 4793,
+    "newly_covered": 5
+   },
+   "key_pairs": [
+    {
+     "pair": "Церковь Климента — Староладожская крепость",
+     "baseline_m": 14492.6,
+     "project_m": 14482.0,
+     "delta_m": -10.6
+    },
+    {
+     "pair": "Церковь Климента — Церковь Троицы Живоначальной",
+     "baseline_m": 34165.3,
+     "project_m": 6497.1,
+     "delta_m": -27668.2
+    },
+    {
+     "pair": "Церковь Климента — Школа",
+     "baseline_m": 13812.3,
+     "project_m": 13801.7,
+     "delta_m": -10.6
+    },
+    {
+     "pair": "Церковь Климента — Больница (+ детская)",
+     "baseline_m": null,
+     "project_m": null,
+     "delta_m": null
+    },
+    {
+     "pair": "Староладожская крепость — Церковь Троицы Живоначальной",
+     "baseline_m": 20013.1,
+     "project_m": 10167.5,
+     "delta_m": -9845.6
+    },
+    {
+     "pair": "Староладожская крепость — Школа",
+     "baseline_m": 1449.5,
+     "project_m": 1449.5,
+     "delta_m": 0.0
+    },
+    {
+     "pair": "Староладожская крепость — Больница (+ детская)",
+     "baseline_m": null,
+     "project_m": null,
+     "delta_m": null
+    },
+    {
+     "pair": "Церковь Троицы Живоначальной — Школа",
+     "baseline_m": 21122.1,
+     "project_m": 9487.2,
+     "delta_m": -11634.9
+    },
+    {
+     "pair": "Церковь Троицы Живоначальной — Больница (+ детская)",
+     "baseline_m": null,
+     "project_m": null,
+     "delta_m": null
+    },
+    {
+     "pair": "Школа — Школа",
+     "baseline_m": 13326.9,
+     "project_m": 13316.3,
+     "delta_m": -10.6
+    },
+    {
+     "pair": "Школа — Больница (+ детская)",
+     "baseline_m": null,
+     "project_m": null,
+     "delta_m": null
+    }
+   ]
+  },
+  "method": "Пеший граф (NetworkX, Dijkstra), парное сравнение: только здания и пары ключевых объектов, достижимые в обоих сценариях; прямые подходы <=300 м входят в расстояние. Доступность — не транспортный поток."
+ },
+ "isochrone_method": "пешком 5 км/ч; авто — модельные скорости по классам дорог",
+ "graph_rules": "Для каждого уровня layer/bridge/tunnel линии планаризуются отдельно: одноуровневые пересечения становятся узлами. Разноуровневые дороги сопрягаются только при точном совпадении вершин после загрузки всех уровней. Микроразрывы до 2 м сшиваются только на одном уровне. Пешеходный субграф исключает trunk/motorway и foot/access=no/private; автомобильный — footway/path/steps. Проектные дороги подключаются концевыми точками к ближайшим узлам <=100 м.",
+ "sources": [
+  "архив/roads_highway.geojson",
+  "web/data/scenario_roads.geojson",
+  "data/processed/osm_boundaries_preliminary.geojson",
+  "web/data/cycling_project.geojson"
+ ],
+ "cycling_method": "Велолинии разрешены для пешеходов, но не автомобилей; наземные пересечения считаются соединёнными, концы соединяются на расстоянии до 2 м."
+}

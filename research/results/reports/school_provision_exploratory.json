@@ -1,0 +1,17 @@
+{
+  "demand": 1006,
+  "within": 430,
+  "outside": 24,
+  "unallocated": 552,
+  "school_capacity_sum": 1633,
+  "school_count": 4,
+  "school_snap_m": [
+    52.22,
+    16.41,
+    14.29,
+    5.3
+  ],
+  "children_in_buildings_over_100m": 7,
+  "school_nodes_over_100m": 0,
+  "warning": "Тестовый порог 1000 м, привязка до 100 м; неполный граф и неизвестные нормативы, значения не доказывают фактическую обеспеченность."
+}

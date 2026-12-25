@@ -1,0 +1,181 @@
+{
+ "candidates_initial": 125,
+ "candidates_total": 110,
+ "analysis_scope": "Новая Ладога: обе проектные площадки расположены в ней; кандидаты связаны со всеми 15 аттракторами",
+ "attractions": [
+  "Церковь Климента",
+  "Николо-Медведский монастырь",
+  "Музей А. В. Суворова и военной истории Новой Ладоги",
+  "Спасская церковь",
+  "Краеведческий музей",
+  "Музей Корюшки",
+  "Георгиевская церковь-часовня",
+  "Петровские шлюзы",
+  "Молодежный сквер",
+  "Сквер Петра 1",
+  "Суворовский сквер",
+  "Почтовый сквер",
+  "Сквер Невский",
+  "Братское кладбище",
+  "Мемориал ВОВ"
+ ],
+ "coverage_radius_m": 1000,
+ "optimal_sites": {
+  "p_median": {
+   "candidate_id": "cand_0102",
+   "settlement": "novaya",
+   "settlement_name": "Новая Ладога",
+   "coordinates_metric": [
+    462160.14,
+    6663708.23
+   ],
+   "reachable_attractions": 15,
+   "mean_distance_m": 873.8,
+   "max_distance_m": 1613.9,
+   "within_500m": 5,
+   "within_1000m": 9,
+   "within_2000m": 15,
+   "share_within_1000m": 0.6
+  },
+  "mclp": {
+   "candidate_id": "cand_0102",
+   "settlement": "novaya",
+   "settlement_name": "Новая Ладога",
+   "coordinates_metric": [
+    462160.14,
+    6663708.23
+   ],
+   "reachable_attractions": 15,
+   "mean_distance_m": 873.8,
+   "max_distance_m": 1613.9,
+   "within_500m": 5,
+   "within_1000m": 9,
+   "within_2000m": 15,
+   "share_within_1000m": 0.6
+  },
+  "p_center": {
+   "candidate_id": "cand_0102",
+   "settlement": "novaya",
+   "settlement_name": "Новая Ладога",
+   "coordinates_metric": [
+    462160.14,
+    6663708.23
+   ],
+   "reachable_attractions": 15,
+   "mean_distance_m": 873.8,
+   "max_distance_m": 1613.9,
+   "within_500m": 5,
+   "within_1000m": 9,
+   "within_2000m": 15,
+   "share_within_1000m": 0.6
+  }
+ },
+ "project_sites": [
+  {
+   "name": "Гостиница",
+   "settlement": "novaya",
+   "snap_to_network_m": 20.4,
+   "reachable_attractions": 15,
+   "mean_distance_m": 1425.1,
+   "max_distance_m": 2287.1,
+   "within_500m": 0,
+   "within_1000m": 3,
+   "within_2000m": 13,
+   "share_within_1000m": 0.2
+  },
+  {
+   "name": "Хостел",
+   "settlement": "novaya",
+   "snap_to_network_m": 1.2,
+   "reachable_attractions": 15,
+   "mean_distance_m": 767.9,
+   "max_distance_m": 1438.4,
+   "within_500m": 5,
+   "within_1000m": 10,
+   "within_2000m": 15,
+   "share_within_1000m": 0.667
+  }
+ ],
+ "comparison": [
+  {
+   "project_site": "Гостиница",
+   "model": "p_median",
+   "project_mean_m": 1425.1,
+   "optimal_mean_m": 873.8,
+   "mean_difference_m": 551.3,
+   "project_max_m": 2287.1,
+   "optimal_max_m": 1613.9,
+   "project_within_1000m": 3,
+   "optimal_within_1000m": 9,
+   "project_reachable": 15,
+   "optimal_reachable": 15
+  },
+  {
+   "project_site": "Гостиница",
+   "model": "mclp",
+   "project_mean_m": 1425.1,
+   "optimal_mean_m": 873.8,
+   "mean_difference_m": 551.3,
+   "project_max_m": 2287.1,
+   "optimal_max_m": 1613.9,
+   "project_within_1000m": 3,
+   "optimal_within_1000m": 9,
+   "project_reachable": 15,
+   "optimal_reachable": 15
+  },
+  {
+   "project_site": "Гостиница",
+   "model": "p_center",
+   "project_mean_m": 1425.1,
+   "optimal_mean_m": 873.8,
+   "mean_difference_m": 551.3,
+   "project_max_m": 2287.1,
+   "optimal_max_m": 1613.9,
+   "project_within_1000m": 3,
+   "optimal_within_1000m": 9,
+   "project_reachable": 15,
+   "optimal_reachable": 15
+  },
+  {
+   "project_site": "Хостел",
+   "model": "p_median",
+   "project_mean_m": 767.9,
+   "optimal_mean_m": 873.8,
+   "mean_difference_m": -105.9,
+   "project_max_m": 1438.4,
+   "optimal_max_m": 1613.9,
+   "project_within_1000m": 10,
+   "optimal_within_1000m": 9,
+   "project_reachable": 15,
+   "optimal_reachable": 15
+  },
+  {
+   "project_site": "Хостел",
+   "model": "mclp",
+   "project_mean_m": 767.9,
+   "optimal_mean_m": 873.8,
+   "mean_difference_m": -105.9,
+   "project_max_m": 1438.4,
+   "optimal_max_m": 1613.9,
+   "project_within_1000m": 10,
+   "optimal_within_1000m": 9,
+   "project_reachable": 15,
+   "optimal_reachable": 15
+  },
+  {
+   "project_site": "Хостел",
+   "model": "p_center",
+   "project_mean_m": 767.9,
+   "optimal_mean_m": 873.8,
+   "mean_difference_m": -105.9,
+   "project_max_m": 1438.4,
+   "optimal_max_m": 1613.9,
+   "project_within_1000m": 10,
+   "optimal_within_1000m": 9,
+   "project_reachable": 15,
+   "optimal_reachable": 15
+  }
+ ],
+ "method": "spopt PMedian/MCLP/PCenter, p=1, равные веса 15 существующих аттракторов Новой Ладоги; NetworkX Dijkstra по пешему графу; прямые подходы <=300 м. MCLP максимизирует число аттракторов в 1000 м.",
+ "limitations": "Сравнение внутри Новой Ладоги; кандидаты без полной сетевой связи исключены. Оптимум одинаков для гостиницы и хостела при одинаковых весах; это не означает целесообразность размещения обоих в одной точке. Юридические ограничения, собственность, инженерия и реальный спрос не учитывались."
+}

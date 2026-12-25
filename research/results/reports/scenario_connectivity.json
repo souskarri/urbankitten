@@ -1,0 +1,143 @@
+{
+  "baseline": {
+    "nodes": 13379,
+    "edges": 14189,
+    "components": 40,
+    "largest_component_nodes": 10248,
+    "edge_length_m": 581659.17
+  },
+  "scenario_exact_vertices_assuming_roads_walkable": {
+    "nodes": 13403,
+    "edges": 14208,
+    "components": 45,
+    "largest_component_nodes": 10249,
+    "edge_length_m": 583897.71
+  },
+  "scenario_roads": [
+    {
+      "id": "scenario_road_00000_0",
+      "length_m": 93.4,
+      "endpoints": [
+        {
+          "distance_to_nearest_eligible_line_m": 0.0,
+          "coincides_with_graph_vertex": true,
+          "component": 1
+        },
+        {
+          "distance_to_nearest_eligible_line_m": 37.861,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        }
+      ],
+      "intersecting_existing_lines": 2,
+      "shared_existing_vertices": 1
+    },
+    {
+      "id": "scenario_road_00001_0",
+      "length_m": 689.44,
+      "endpoints": [
+        {
+          "distance_to_nearest_eligible_line_m": 0.267,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        },
+        {
+          "distance_to_nearest_eligible_line_m": 0.512,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        }
+      ],
+      "intersecting_existing_lines": 1,
+      "shared_existing_vertices": 0
+    },
+    {
+      "id": "scenario_road_00002_0",
+      "length_m": 272.1,
+      "endpoints": [
+        {
+          "distance_to_nearest_eligible_line_m": 0.926,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        },
+        {
+          "distance_to_nearest_eligible_line_m": 0.712,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        }
+      ],
+      "intersecting_existing_lines": 7,
+      "shared_existing_vertices": 0
+    },
+    {
+      "id": "scenario_road_00003_0",
+      "length_m": 421.51,
+      "endpoints": [
+        {
+          "distance_to_nearest_eligible_line_m": 37.048,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        },
+        {
+          "distance_to_nearest_eligible_line_m": 0.84,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        }
+      ],
+      "intersecting_existing_lines": 1,
+      "shared_existing_vertices": 0
+    },
+    {
+      "id": "scenario_road_00004_0",
+      "length_m": 297.69,
+      "endpoints": [
+        {
+          "distance_to_nearest_eligible_line_m": 0.104,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        },
+        {
+          "distance_to_nearest_eligible_line_m": 1.191,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        }
+      ],
+      "intersecting_existing_lines": 5,
+      "shared_existing_vertices": 0
+    },
+    {
+      "id": "scenario_road_00005_0",
+      "length_m": 464.41,
+      "endpoints": [
+        {
+          "distance_to_nearest_eligible_line_m": 0.221,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        },
+        {
+          "distance_to_nearest_eligible_line_m": 0.576,
+          "coincides_with_graph_vertex": false,
+          "component": null
+        }
+      ],
+      "intersecting_existing_lines": 5,
+      "shared_existing_vertices": 0
+    }
+  ],
+  "interpretation": "Технический тест при условии пешеходной проходимости шести линий; их режим не указан. Соединение только по совпадающим вершинам, пересечения внутри сегментов не разделяются. Различия не являются подтвержденным эффектом проекта.",
+  "attractions": {
+    "existing_layer_count": 30,
+    "mixed_scenario_status_counts": {
+      "существующий": 30,
+      "предлагаемый": 10
+    },
+    "existing_records_missing_from_scenario": 0,
+    "existing_records_added_in_scenario": 0,
+    "by_city_status": {
+      "Новая Ладога / существующий": 15,
+      "Старая Ладога / существующий": 14,
+      "Иссад / существующий": 1,
+      "Новая Ладога / предлагаемый": 5,
+      "Старая Ладога / предлагаемый": 5
+    }
+  }
+}

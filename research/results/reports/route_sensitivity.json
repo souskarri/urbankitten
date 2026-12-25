@@ -1,0 +1,4223 @@
+{
+  "road_connectivity": [
+    {
+      "road": 0,
+      "both_ends_in_largest_component": true
+    },
+    {
+      "road": 1,
+      "both_ends_in_largest_component": true
+    },
+    {
+      "road": 2,
+      "both_ends_in_largest_component": true
+    },
+    {
+      "road": 3,
+      "both_ends_in_largest_component": true
+    },
+    {
+      "road": 4,
+      "both_ends_in_largest_component": true
+    },
+    {
+      "road": 5,
+      "both_ends_in_largest_component": true
+    }
+  ],
+  "assumptions": "Условная планарная модель: все геометрические пересечения приняты за переходы в одном уровне; пешеходная доступность дорог с отсутствующим foot предполагается; 6 проектных дорог считаются пешеходно проходимыми; концы привязаны к существующей линии соединителями до 2 м; уровни, переходы, препятствия и точность координат не подтверждены. Значения не являются доказанным эффектом.",
+  "base": {
+    "nodes": 13381,
+    "edges": 14193,
+    "components": 39,
+    "largest_nodes": 10287,
+    "length_m": 581659.18
+  },
+  "project": {
+    "nodes": 13438,
+    "edges": 14269,
+    "components": 39,
+    "largest_nodes": 10344,
+    "length_m": 583903.05
+  },
+  "endpoints": [
+    {
+      "road": 0,
+      "end": "start",
+      "distance_m": 0.0,
+      "short_connector_added": false
+    },
+    {
+      "road": 0,
+      "end": "end",
+      "distance_m": 37.869,
+      "short_connector_added": false
+    },
+    {
+      "road": 1,
+      "end": "start",
+      "distance_m": 0.265,
+      "short_connector_added": true
+    },
+    {
+      "road": 1,
+      "end": "end",
+      "distance_m": 0.513,
+      "short_connector_added": true
+    },
+    {
+      "road": 2,
+      "end": "start",
+      "distance_m": 0.928,
+      "short_connector_added": true
+    },
+    {
+      "road": 2,
+      "end": "end",
+      "distance_m": 0.713,
+      "short_connector_added": true
+    },
+    {
+      "road": 3,
+      "end": "start",
+      "distance_m": 37.053,
+      "short_connector_added": false
+    },
+    {
+      "road": 3,
+      "end": "end",
+      "distance_m": 0.832,
+      "short_connector_added": true
+    },
+    {
+      "road": 4,
+      "end": "start",
+      "distance_m": 0.106,
+      "short_connector_added": true
+    },
+    {
+      "road": 4,
+      "end": "end",
+      "distance_m": 1.191,
+      "short_connector_added": true
+    },
+    {
+      "road": 5,
+      "end": "start",
+      "distance_m": 0.219,
+      "short_connector_added": true
+    },
+    {
+      "road": 5,
+      "end": "end",
+      "distance_m": 0.58,
+      "short_connector_added": true
+    }
+  ],
+  "connectors_count": 9,
+  "access_unspecified_lines": 2074,
+  "bridge_or_tunnel_lines": 48,
+  "anchors": [
+    {
+      "name": "Церковь Климента",
+      "city": "Новая Ладога",
+      "snap_m": 26.727306261939933,
+      "usable": true
+    },
+    {
+      "name": "Староладожская крепость",
+      "city": "Старая Ладога",
+      "snap_m": 11.295118414385536,
+      "usable": true
+    },
+    {
+      "name": "Никольский мужской монастырь",
+      "city": "Старая Ладога",
+      "snap_m": 9.700046391382013,
+      "usable": true
+    },
+    {
+      "name": "Староладожский Успенский монастырь",
+      "city": "Старая Ладога",
+      "snap_m": 2.4298971171116333,
+      "usable": true
+    },
+    {
+      "name": "Николо-Медведский монастырь",
+      "city": "Новая Ладога",
+      "snap_m": 14.83699767475966,
+      "usable": true
+    },
+    {
+      "name": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "city": "Новая Ладога",
+      "snap_m": 13.715411040857017,
+      "usable": true
+    },
+    {
+      "name": "Спасская церковь",
+      "city": "Новая Ладога",
+      "snap_m": 13.388905854963857,
+      "usable": true
+    },
+    {
+      "name": "Краеведческий музей",
+      "city": "Новая Ладога",
+      "snap_m": 14.99280494102896,
+      "usable": true
+    },
+    {
+      "name": "Музей Корюшки",
+      "city": "Новая Ладога",
+      "snap_m": 16.591084955338065,
+      "usable": true
+    },
+    {
+      "name": "Георгиевская церковь-часовня",
+      "city": "Новая Ладога",
+      "snap_m": 34.447422254249375,
+      "usable": true
+    },
+    {
+      "name": "Петровские шлюзы",
+      "city": "Новая Ладога",
+      "snap_m": 20.713831128117693,
+      "usable": true
+    },
+    {
+      "name": "Курган Вещего Олега",
+      "city": "Старая Ладога",
+      "snap_m": 6.875710872604484,
+      "usable": true
+    },
+    {
+      "name": "Танечкина пещера",
+      "city": "Старая Ладога",
+      "snap_m": 15.79594884767955,
+      "usable": true
+    },
+    {
+      "name": "Ремесленная собода",
+      "city": "Старая Ладога",
+      "snap_m": 11.81782551945547,
+      "usable": true
+    },
+    {
+      "name": "Малышева гора",
+      "city": "Старая Ладога",
+      "snap_m": 12.064095490443822,
+      "usable": true
+    },
+    {
+      "name": "Староладожская пещера",
+      "city": "Старая Ладога",
+      "snap_m": 5.278370960860801,
+      "usable": true
+    },
+    {
+      "name": "Алексеевская церковь",
+      "city": "Старая Ладога",
+      "snap_m": 12.180250407583179,
+      "usable": true
+    },
+    {
+      "name": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "city": "Старая Ладога",
+      "snap_m": 13.067490194795681,
+      "usable": true
+    },
+    {
+      "name": "Музей сказок",
+      "city": "Старая Ладога",
+      "snap_m": 20.501726756714294,
+      "usable": true
+    },
+    {
+      "name": "Сквер основателей Руси",
+      "city": "Старая Ладога",
+      "snap_m": 2.8779332864419773,
+      "usable": true
+    },
+    {
+      "name": "Смотровая площадка",
+      "city": "Старая Ладога",
+      "snap_m": 6.348582519091934,
+      "usable": true
+    },
+    {
+      "name": "Урочище Победище",
+      "city": "Старая Ладога",
+      "snap_m": 69.50517174997746,
+      "usable": true
+    },
+    {
+      "name": "Молодежный сквер",
+      "city": "Новая Ладога",
+      "snap_m": 6.694512678384653,
+      "usable": true
+    },
+    {
+      "name": "Сквер Петра 1",
+      "city": "Новая Ладога",
+      "snap_m": 7.9742397756424666,
+      "usable": true
+    },
+    {
+      "name": "Суворовский сквер",
+      "city": "Новая Ладога",
+      "snap_m": 16.668083273164864,
+      "usable": true
+    },
+    {
+      "name": "Почтовый сквер",
+      "city": "Новая Ладога",
+      "snap_m": 21.980650581339432,
+      "usable": true
+    },
+    {
+      "name": "Сквер Невский",
+      "city": "Новая Ладога",
+      "snap_m": 17.95075764395441,
+      "usable": true
+    },
+    {
+      "name": "Братское кладбище",
+      "city": "Новая Ладога",
+      "snap_m": 15.313343854495791,
+      "usable": true
+    },
+    {
+      "name": "Церковь Троицы Живоначальной",
+      "city": "Иссад",
+      "snap_m": 38.723906052783136,
+      "usable": true
+    },
+    {
+      "name": "Мемориал ВОВ",
+      "city": "Новая Ладога",
+      "snap_m": 7.2304425870892794,
+      "usable": true
+    }
+  ],
+  "pairs_evaluated": 435,
+  "pairs_connected_baseline": 435,
+  "pairs_connected_scenario": 435,
+  "pairs_shortened_over_1m": 0,
+  "routes": [
+    {
+      "from": "Церковь Климента",
+      "to": "Староладожская крепость",
+      "baseline_m": 14530.6,
+      "scenario_m": 14530.6,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 174.37,
+      "project_minutes_at_5kmh": 174.37
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Никольский мужской монастырь",
+      "baseline_m": 15201.22,
+      "scenario_m": 15201.22,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 182.41,
+      "project_minutes_at_5kmh": 182.41
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Староладожский Успенский монастырь",
+      "baseline_m": 13902.45,
+      "scenario_m": 13902.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 166.83,
+      "project_minutes_at_5kmh": 166.83
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Николо-Медведский монастырь",
+      "baseline_m": 289.16,
+      "scenario_m": 289.16,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.47,
+      "project_minutes_at_5kmh": 3.47
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "baseline_m": 1866.97,
+      "scenario_m": 1866.97,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 22.4,
+      "project_minutes_at_5kmh": 22.4
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Спасская церковь",
+      "baseline_m": 529.98,
+      "scenario_m": 529.98,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 6.36,
+      "project_minutes_at_5kmh": 6.36
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Краеведческий музей",
+      "baseline_m": 1021.95,
+      "scenario_m": 1021.95,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.26,
+      "project_minutes_at_5kmh": 12.26
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Музей Корюшки",
+      "baseline_m": 987.64,
+      "scenario_m": 987.64,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 11.85,
+      "project_minutes_at_5kmh": 11.85
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 2019.67,
+      "scenario_m": 2019.67,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 24.24,
+      "project_minutes_at_5kmh": 24.24
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Петровские шлюзы",
+      "baseline_m": 1694.52,
+      "scenario_m": 1694.52,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.33,
+      "project_minutes_at_5kmh": 20.33
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 12488.65,
+      "scenario_m": 12488.65,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 149.86,
+      "project_minutes_at_5kmh": 149.86
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Танечкина пещера",
+      "baseline_m": 12714.63,
+      "scenario_m": 12714.63,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.58,
+      "project_minutes_at_5kmh": 152.58
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Ремесленная собода",
+      "baseline_m": 13069.08,
+      "scenario_m": 13069.08,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 156.83,
+      "project_minutes_at_5kmh": 156.83
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Малышева гора",
+      "baseline_m": 13331.31,
+      "scenario_m": 13331.31,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.98,
+      "project_minutes_at_5kmh": 159.98
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Староладожская пещера",
+      "baseline_m": 13503.77,
+      "scenario_m": 13503.77,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 162.05,
+      "project_minutes_at_5kmh": 162.05
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Алексеевская церковь",
+      "baseline_m": 13954.04,
+      "scenario_m": 13954.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.45,
+      "project_minutes_at_5kmh": 167.45
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 14187.39,
+      "scenario_m": 14187.39,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 170.25,
+      "project_minutes_at_5kmh": 170.25
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Музей сказок",
+      "baseline_m": 13987.68,
+      "scenario_m": 13987.68,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.85,
+      "project_minutes_at_5kmh": 167.85
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 14167.27,
+      "scenario_m": 14167.27,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 170.01,
+      "project_minutes_at_5kmh": 170.01
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Смотровая площадка",
+      "baseline_m": 14269.34,
+      "scenario_m": 14269.34,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 171.23,
+      "project_minutes_at_5kmh": 171.23
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Урочище Победище",
+      "baseline_m": 15222.07,
+      "scenario_m": 15222.07,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 182.66,
+      "project_minutes_at_5kmh": 182.66
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Молодежный сквер",
+      "baseline_m": 669.89,
+      "scenario_m": 669.89,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.04,
+      "project_minutes_at_5kmh": 8.04
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Сквер Петра 1",
+      "baseline_m": 1229.37,
+      "scenario_m": 1229.37,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.75,
+      "project_minutes_at_5kmh": 14.75
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Суворовский сквер",
+      "baseline_m": 1965.86,
+      "scenario_m": 1965.86,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 23.59,
+      "project_minutes_at_5kmh": 23.59
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Почтовый сквер",
+      "baseline_m": 1593.02,
+      "scenario_m": 1593.02,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 19.12,
+      "project_minutes_at_5kmh": 19.12
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Сквер Невский",
+      "baseline_m": 1317.83,
+      "scenario_m": 1317.83,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.81,
+      "project_minutes_at_5kmh": 15.81
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Братское кладбище",
+      "baseline_m": 2034.61,
+      "scenario_m": 2034.61,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 24.42,
+      "project_minutes_at_5kmh": 24.42
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 34230.69,
+      "scenario_m": 34230.69,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 410.77,
+      "project_minutes_at_5kmh": 410.77
+    },
+    {
+      "from": "Церковь Климента",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 814.21,
+      "scenario_m": 814.21,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.77,
+      "project_minutes_at_5kmh": 9.77
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Никольский мужской монастырь",
+      "baseline_m": 1033.6,
+      "scenario_m": 1033.6,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.4,
+      "project_minutes_at_5kmh": 12.4
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Староладожский Успенский монастырь",
+      "baseline_m": 677.97,
+      "scenario_m": 677.97,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.14,
+      "project_minutes_at_5kmh": 8.14
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Николо-Медведский монастырь",
+      "baseline_m": 14509.27,
+      "scenario_m": 14509.27,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 174.11,
+      "project_minutes_at_5kmh": 174.11
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "baseline_m": 12783.71,
+      "scenario_m": 12783.71,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 153.4,
+      "project_minutes_at_5kmh": 153.4
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Спасская церковь",
+      "baseline_m": 14190.98,
+      "scenario_m": 14190.98,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 170.29,
+      "project_minutes_at_5kmh": 170.29
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Краеведческий музей",
+      "baseline_m": 13751.12,
+      "scenario_m": 13751.12,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 165.01,
+      "project_minutes_at_5kmh": 165.01
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Музей Корюшки",
+      "baseline_m": 13796.68,
+      "scenario_m": 13796.68,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 165.56,
+      "project_minutes_at_5kmh": 165.56
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 12589.23,
+      "scenario_m": 12589.23,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 151.07,
+      "project_minutes_at_5kmh": 151.07
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Петровские шлюзы",
+      "baseline_m": 13773.96,
+      "scenario_m": 13773.96,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 165.29,
+      "project_minutes_at_5kmh": 165.29
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 2272.54,
+      "scenario_m": 2272.54,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 27.27,
+      "project_minutes_at_5kmh": 27.27
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Танечкина пещера",
+      "baseline_m": 2870.98,
+      "scenario_m": 2870.98,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 34.45,
+      "project_minutes_at_5kmh": 34.45
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Ремесленная собода",
+      "baseline_m": 1524.03,
+      "scenario_m": 1524.03,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 18.29,
+      "project_minutes_at_5kmh": 18.29
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Малышева гора",
+      "baseline_m": 1420.42,
+      "scenario_m": 1420.42,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 17.05,
+      "project_minutes_at_5kmh": 17.05
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Староладожская пещера",
+      "baseline_m": 1390.86,
+      "scenario_m": 1390.86,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.69,
+      "project_minutes_at_5kmh": 16.69
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Алексеевская церковь",
+      "baseline_m": 1053.75,
+      "scenario_m": 1053.75,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.65,
+      "project_minutes_at_5kmh": 12.65
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 445.7,
+      "scenario_m": 445.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.35,
+      "project_minutes_at_5kmh": 5.35
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Музей сказок",
+      "baseline_m": 583.92,
+      "scenario_m": 583.92,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.01,
+      "project_minutes_at_5kmh": 7.01
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 431.8,
+      "scenario_m": 431.8,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.18,
+      "project_minutes_at_5kmh": 5.18
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Смотровая площадка",
+      "baseline_m": 450.97,
+      "scenario_m": 450.97,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.41,
+      "project_minutes_at_5kmh": 5.41
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Урочище Победище",
+      "baseline_m": 1054.45,
+      "scenario_m": 1054.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.65,
+      "project_minutes_at_5kmh": 12.65
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Молодежный сквер",
+      "baseline_m": 13975.37,
+      "scenario_m": 13975.37,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.7,
+      "project_minutes_at_5kmh": 167.7
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Сквер Петра 1",
+      "baseline_m": 13326.11,
+      "scenario_m": 13326.11,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.91,
+      "project_minutes_at_5kmh": 159.91
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Суворовский сквер",
+      "baseline_m": 12673.56,
+      "scenario_m": 12673.56,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.08,
+      "project_minutes_at_5kmh": 152.08
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Почтовый сквер",
+      "baseline_m": 13028.27,
+      "scenario_m": 13028.27,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 156.34,
+      "project_minutes_at_5kmh": 156.34
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Сквер Невский",
+      "baseline_m": 13248.66,
+      "scenario_m": 13248.66,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 158.98,
+      "project_minutes_at_5kmh": 158.98
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Братское кладбище",
+      "baseline_m": 12604.17,
+      "scenario_m": 12604.17,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 151.25,
+      "project_minutes_at_5kmh": 151.25
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 20063.07,
+      "scenario_m": 20063.07,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 240.76,
+      "project_minutes_at_5kmh": 240.76
+    },
+    {
+      "from": "Староладожская крепость",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 13913.2,
+      "scenario_m": 13913.2,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 166.96,
+      "project_minutes_at_5kmh": 166.96
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Староладожский Успенский монастырь",
+      "baseline_m": 1348.6,
+      "scenario_m": 1348.6,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.18,
+      "project_minutes_at_5kmh": 16.18
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Николо-Медведский монастырь",
+      "baseline_m": 15179.89,
+      "scenario_m": 15179.89,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 182.16,
+      "project_minutes_at_5kmh": 182.16
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "baseline_m": 13454.34,
+      "scenario_m": 13454.34,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.45,
+      "project_minutes_at_5kmh": 161.45
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Спасская церковь",
+      "baseline_m": 14861.61,
+      "scenario_m": 14861.61,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 178.34,
+      "project_minutes_at_5kmh": 178.34
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Краеведческий музей",
+      "baseline_m": 14421.75,
+      "scenario_m": 14421.75,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 173.06,
+      "project_minutes_at_5kmh": 173.06
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Музей Корюшки",
+      "baseline_m": 14467.3,
+      "scenario_m": 14467.3,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 173.61,
+      "project_minutes_at_5kmh": 173.61
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 13259.85,
+      "scenario_m": 13259.85,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.12,
+      "project_minutes_at_5kmh": 159.12
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Петровские шлюзы",
+      "baseline_m": 14444.59,
+      "scenario_m": 14444.59,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 173.34,
+      "project_minutes_at_5kmh": 173.34
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 2943.17,
+      "scenario_m": 2943.17,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 35.32,
+      "project_minutes_at_5kmh": 35.32
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Танечкина пещера",
+      "baseline_m": 3541.6,
+      "scenario_m": 3541.6,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 42.5,
+      "project_minutes_at_5kmh": 42.5
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Ремесленная собода",
+      "baseline_m": 2194.65,
+      "scenario_m": 2194.65,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 26.34,
+      "project_minutes_at_5kmh": 26.34
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Малышева гора",
+      "baseline_m": 2091.04,
+      "scenario_m": 2091.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 25.09,
+      "project_minutes_at_5kmh": 25.09
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Староладожская пещера",
+      "baseline_m": 2061.48,
+      "scenario_m": 2061.48,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 24.74,
+      "project_minutes_at_5kmh": 24.74
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Алексеевская церковь",
+      "baseline_m": 1720.54,
+      "scenario_m": 1720.54,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.65,
+      "project_minutes_at_5kmh": 20.65
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 1116.33,
+      "scenario_m": 1116.33,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.4,
+      "project_minutes_at_5kmh": 13.4
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Музей сказок",
+      "baseline_m": 1254.54,
+      "scenario_m": 1254.54,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.05,
+      "project_minutes_at_5kmh": 15.05
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 1102.43,
+      "scenario_m": 1102.43,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.23,
+      "project_minutes_at_5kmh": 13.23
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Смотровая площадка",
+      "baseline_m": 1121.59,
+      "scenario_m": 1121.59,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.46,
+      "project_minutes_at_5kmh": 13.46
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Урочище Победище",
+      "baseline_m": 627.65,
+      "scenario_m": 627.65,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.53,
+      "project_minutes_at_5kmh": 7.53
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Молодежный сквер",
+      "baseline_m": 14645.99,
+      "scenario_m": 14645.99,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 175.75,
+      "project_minutes_at_5kmh": 175.75
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Сквер Петра 1",
+      "baseline_m": 13996.73,
+      "scenario_m": 13996.73,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.96,
+      "project_minutes_at_5kmh": 167.96
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Суворовский сквер",
+      "baseline_m": 13344.19,
+      "scenario_m": 13344.19,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.13,
+      "project_minutes_at_5kmh": 160.13
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Почтовый сквер",
+      "baseline_m": 13698.89,
+      "scenario_m": 13698.89,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 164.39,
+      "project_minutes_at_5kmh": 164.39
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Сквер Невский",
+      "baseline_m": 13919.29,
+      "scenario_m": 13919.29,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.03,
+      "project_minutes_at_5kmh": 167.03
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Братское кладбище",
+      "baseline_m": 13274.79,
+      "scenario_m": 13274.79,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.3,
+      "project_minutes_at_5kmh": 159.3
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 19430.09,
+      "scenario_m": 19430.09,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 233.16,
+      "project_minutes_at_5kmh": 233.16
+    },
+    {
+      "from": "Никольский мужской монастырь",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 14583.82,
+      "scenario_m": 14583.82,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 175.01,
+      "project_minutes_at_5kmh": 175.01
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Николо-Медведский монастырь",
+      "baseline_m": 13881.13,
+      "scenario_m": 13881.13,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 166.57,
+      "project_minutes_at_5kmh": 166.57
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "baseline_m": 12155.57,
+      "scenario_m": 12155.57,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 145.87,
+      "project_minutes_at_5kmh": 145.87
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Спасская церковь",
+      "baseline_m": 13562.84,
+      "scenario_m": 13562.84,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 162.75,
+      "project_minutes_at_5kmh": 162.75
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Краеведческий музей",
+      "baseline_m": 13122.98,
+      "scenario_m": 13122.98,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 157.48,
+      "project_minutes_at_5kmh": 157.48
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Музей Корюшки",
+      "baseline_m": 13168.54,
+      "scenario_m": 13168.54,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 158.02,
+      "project_minutes_at_5kmh": 158.02
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 11961.09,
+      "scenario_m": 11961.09,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 143.53,
+      "project_minutes_at_5kmh": 143.53
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Петровские шлюзы",
+      "baseline_m": 13145.82,
+      "scenario_m": 13145.82,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 157.75,
+      "project_minutes_at_5kmh": 157.75
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 1644.4,
+      "scenario_m": 1644.4,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 19.73,
+      "project_minutes_at_5kmh": 19.73
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Танечкина пещера",
+      "baseline_m": 2242.83,
+      "scenario_m": 2242.83,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 26.91,
+      "project_minutes_at_5kmh": 26.91
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Ремесленная собода",
+      "baseline_m": 895.89,
+      "scenario_m": 895.89,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.75,
+      "project_minutes_at_5kmh": 10.75
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Малышева гора",
+      "baseline_m": 792.28,
+      "scenario_m": 792.28,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.51,
+      "project_minutes_at_5kmh": 9.51
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Староладожская пещера",
+      "baseline_m": 788.6,
+      "scenario_m": 788.6,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.46,
+      "project_minutes_at_5kmh": 9.46
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Алексеевская церковь",
+      "baseline_m": 483.59,
+      "scenario_m": 483.59,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.8,
+      "project_minutes_at_5kmh": 5.8
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 334.77,
+      "scenario_m": 334.77,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 4.02,
+      "project_minutes_at_5kmh": 4.02
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Музей сказок",
+      "baseline_m": 135.06,
+      "scenario_m": 135.06,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 1.62,
+      "project_minutes_at_5kmh": 1.62
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 314.65,
+      "scenario_m": 314.65,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.78,
+      "project_minutes_at_5kmh": 3.78
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Смотровая площадка",
+      "baseline_m": 416.71,
+      "scenario_m": 416.71,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.0,
+      "project_minutes_at_5kmh": 5.0
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Урочище Победище",
+      "baseline_m": 1369.44,
+      "scenario_m": 1369.44,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.43,
+      "project_minutes_at_5kmh": 16.43
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Молодежный сквер",
+      "baseline_m": 13347.23,
+      "scenario_m": 13347.23,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.17,
+      "project_minutes_at_5kmh": 160.17
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Сквер Петра 1",
+      "baseline_m": 12697.96,
+      "scenario_m": 12697.96,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.38,
+      "project_minutes_at_5kmh": 152.38
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Суворовский сквер",
+      "baseline_m": 12045.42,
+      "scenario_m": 12045.42,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 144.55,
+      "project_minutes_at_5kmh": 144.55
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Почтовый сквер",
+      "baseline_m": 12400.13,
+      "scenario_m": 12400.13,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 148.8,
+      "project_minutes_at_5kmh": 148.8
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Сквер Невский",
+      "baseline_m": 12620.52,
+      "scenario_m": 12620.52,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 151.45,
+      "project_minutes_at_5kmh": 151.45
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Братское кладбище",
+      "baseline_m": 11976.02,
+      "scenario_m": 11976.02,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 143.71,
+      "project_minutes_at_5kmh": 143.71
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 20378.07,
+      "scenario_m": 20378.07,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 244.54,
+      "project_minutes_at_5kmh": 244.54
+    },
+    {
+      "from": "Староладожский Успенский монастырь",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 13285.05,
+      "scenario_m": 13285.05,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.42,
+      "project_minutes_at_5kmh": 159.42
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "baseline_m": 1845.64,
+      "scenario_m": 1845.64,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 22.15,
+      "project_minutes_at_5kmh": 22.15
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Спасская церковь",
+      "baseline_m": 508.66,
+      "scenario_m": 508.66,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 6.1,
+      "project_minutes_at_5kmh": 6.1
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Краеведческий музей",
+      "baseline_m": 1000.63,
+      "scenario_m": 1000.63,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.01,
+      "project_minutes_at_5kmh": 12.01
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Музей Корюшки",
+      "baseline_m": 966.31,
+      "scenario_m": 966.31,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 11.6,
+      "project_minutes_at_5kmh": 11.6
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 1998.35,
+      "scenario_m": 1998.35,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 23.98,
+      "project_minutes_at_5kmh": 23.98
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Петровские шлюзы",
+      "baseline_m": 1673.19,
+      "scenario_m": 1673.19,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.08,
+      "project_minutes_at_5kmh": 20.08
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 12467.33,
+      "scenario_m": 12467.33,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 149.61,
+      "project_minutes_at_5kmh": 149.61
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Танечкина пещера",
+      "baseline_m": 12693.31,
+      "scenario_m": 12693.31,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.32,
+      "project_minutes_at_5kmh": 152.32
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Ремесленная собода",
+      "baseline_m": 13047.76,
+      "scenario_m": 13047.76,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 156.57,
+      "project_minutes_at_5kmh": 156.57
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Малышева гора",
+      "baseline_m": 13309.99,
+      "scenario_m": 13309.99,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.72,
+      "project_minutes_at_5kmh": 159.72
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Староладожская пещера",
+      "baseline_m": 13482.44,
+      "scenario_m": 13482.44,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.79,
+      "project_minutes_at_5kmh": 161.79
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Алексеевская церковь",
+      "baseline_m": 13932.71,
+      "scenario_m": 13932.71,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.19,
+      "project_minutes_at_5kmh": 167.19
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 14166.06,
+      "scenario_m": 14166.06,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 169.99,
+      "project_minutes_at_5kmh": 169.99
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Музей сказок",
+      "baseline_m": 13966.35,
+      "scenario_m": 13966.35,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.6,
+      "project_minutes_at_5kmh": 167.6
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 14145.95,
+      "scenario_m": 14145.95,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 169.75,
+      "project_minutes_at_5kmh": 169.75
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Смотровая площадка",
+      "baseline_m": 14248.01,
+      "scenario_m": 14248.01,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 170.98,
+      "project_minutes_at_5kmh": 170.98
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Урочище Победище",
+      "baseline_m": 15200.74,
+      "scenario_m": 15200.74,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 182.41,
+      "project_minutes_at_5kmh": 182.41
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Молодежный сквер",
+      "baseline_m": 648.57,
+      "scenario_m": 648.57,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.78,
+      "project_minutes_at_5kmh": 7.78
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Сквер Петра 1",
+      "baseline_m": 1208.04,
+      "scenario_m": 1208.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.5,
+      "project_minutes_at_5kmh": 14.5
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Суворовский сквер",
+      "baseline_m": 1944.53,
+      "scenario_m": 1944.53,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 23.33,
+      "project_minutes_at_5kmh": 23.33
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Почтовый сквер",
+      "baseline_m": 1571.7,
+      "scenario_m": 1571.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 18.86,
+      "project_minutes_at_5kmh": 18.86
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Сквер Невский",
+      "baseline_m": 1296.51,
+      "scenario_m": 1296.51,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.56,
+      "project_minutes_at_5kmh": 15.56
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Братское кладбище",
+      "baseline_m": 2013.29,
+      "scenario_m": 2013.29,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 24.16,
+      "project_minutes_at_5kmh": 24.16
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 34209.37,
+      "scenario_m": 34209.37,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 410.51,
+      "project_minutes_at_5kmh": 410.51
+    },
+    {
+      "from": "Николо-Медведский монастырь",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 792.88,
+      "scenario_m": 792.88,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.51,
+      "project_minutes_at_5kmh": 9.51
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Спасская церковь",
+      "baseline_m": 1527.35,
+      "scenario_m": 1527.35,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 18.33,
+      "project_minutes_at_5kmh": 18.33
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Краеведческий музей",
+      "baseline_m": 1087.49,
+      "scenario_m": 1087.49,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.05,
+      "project_minutes_at_5kmh": 13.05
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Музей Корюшки",
+      "baseline_m": 1133.05,
+      "scenario_m": 1133.05,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.6,
+      "project_minutes_at_5kmh": 13.6
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 273.42,
+      "scenario_m": 273.42,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.28,
+      "project_minutes_at_5kmh": 3.28
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Петровские шлюзы",
+      "baseline_m": 1110.34,
+      "scenario_m": 1110.34,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.32,
+      "project_minutes_at_5kmh": 13.32
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 10741.77,
+      "scenario_m": 10741.77,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 128.9,
+      "project_minutes_at_5kmh": 128.9
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Танечкина пещера",
+      "baseline_m": 10967.75,
+      "scenario_m": 10967.75,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 131.61,
+      "project_minutes_at_5kmh": 131.61
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Ремесленная собода",
+      "baseline_m": 11322.2,
+      "scenario_m": 11322.2,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 135.87,
+      "project_minutes_at_5kmh": 135.87
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Малышева гора",
+      "baseline_m": 11584.43,
+      "scenario_m": 11584.43,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 139.01,
+      "project_minutes_at_5kmh": 139.01
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Староладожская пещера",
+      "baseline_m": 11756.88,
+      "scenario_m": 11756.88,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 141.08,
+      "project_minutes_at_5kmh": 141.08
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Алексеевская церковь",
+      "baseline_m": 12207.15,
+      "scenario_m": 12207.15,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 146.49,
+      "project_minutes_at_5kmh": 146.49
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 12440.5,
+      "scenario_m": 12440.5,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 149.29,
+      "project_minutes_at_5kmh": 149.29
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Музей сказок",
+      "baseline_m": 12240.79,
+      "scenario_m": 12240.79,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 146.89,
+      "project_minutes_at_5kmh": 146.89
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 12420.39,
+      "scenario_m": 12420.39,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 149.04,
+      "project_minutes_at_5kmh": 149.04
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Смотровая площадка",
+      "baseline_m": 12522.45,
+      "scenario_m": 12522.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 150.27,
+      "project_minutes_at_5kmh": 150.27
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Урочище Победище",
+      "baseline_m": 13475.18,
+      "scenario_m": 13475.18,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.7,
+      "project_minutes_at_5kmh": 161.7
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Молодежный сквер",
+      "baseline_m": 1311.74,
+      "scenario_m": 1311.74,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.74,
+      "project_minutes_at_5kmh": 15.74
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Сквер Петра 1",
+      "baseline_m": 662.48,
+      "scenario_m": 662.48,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.95,
+      "project_minutes_at_5kmh": 7.95
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Суворовский сквер",
+      "baseline_m": 159.93,
+      "scenario_m": 159.93,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 1.92,
+      "project_minutes_at_5kmh": 1.92
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Почтовый сквер",
+      "baseline_m": 384.59,
+      "scenario_m": 384.59,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 4.62,
+      "project_minutes_at_5kmh": 4.62
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Сквер Невский",
+      "baseline_m": 585.03,
+      "scenario_m": 585.03,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.02,
+      "project_minutes_at_5kmh": 7.02
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Братское кладбище",
+      "baseline_m": 288.36,
+      "scenario_m": 288.36,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.46,
+      "project_minutes_at_5kmh": 3.46
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 32483.81,
+      "scenario_m": 32483.81,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 389.81,
+      "project_minutes_at_5kmh": 389.81
+    },
+    {
+      "from": "Музей А. В. Суворова и военной истории Новой Ладоги",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 1249.57,
+      "scenario_m": 1249.57,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.99,
+      "project_minutes_at_5kmh": 14.99
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Краеведческий музей",
+      "baseline_m": 702.83,
+      "scenario_m": 702.83,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.43,
+      "project_minutes_at_5kmh": 8.43
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Музей Корюшки",
+      "baseline_m": 633.07,
+      "scenario_m": 633.07,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.6,
+      "project_minutes_at_5kmh": 7.6
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 1680.06,
+      "scenario_m": 1680.06,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.16,
+      "project_minutes_at_5kmh": 20.16
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Петровские шлюзы",
+      "baseline_m": 1353.76,
+      "scenario_m": 1353.76,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.25,
+      "project_minutes_at_5kmh": 16.25
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 12149.04,
+      "scenario_m": 12149.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 145.79,
+      "project_minutes_at_5kmh": 145.79
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Танечкина пещера",
+      "baseline_m": 12375.02,
+      "scenario_m": 12375.02,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 148.5,
+      "project_minutes_at_5kmh": 148.5
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Ремесленная собода",
+      "baseline_m": 12729.47,
+      "scenario_m": 12729.47,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.75,
+      "project_minutes_at_5kmh": 152.75
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Малышева гора",
+      "baseline_m": 12991.7,
+      "scenario_m": 12991.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 155.9,
+      "project_minutes_at_5kmh": 155.9
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Староладожская пещера",
+      "baseline_m": 13164.15,
+      "scenario_m": 13164.15,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 157.97,
+      "project_minutes_at_5kmh": 157.97
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Алексеевская церковь",
+      "baseline_m": 13614.42,
+      "scenario_m": 13614.42,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 163.37,
+      "project_minutes_at_5kmh": 163.37
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 13847.77,
+      "scenario_m": 13847.77,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 166.17,
+      "project_minutes_at_5kmh": 166.17
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Музей сказок",
+      "baseline_m": 13648.07,
+      "scenario_m": 13648.07,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 163.78,
+      "project_minutes_at_5kmh": 163.78
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 13827.66,
+      "scenario_m": 13827.66,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 165.93,
+      "project_minutes_at_5kmh": 165.93
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Смотровая площадка",
+      "baseline_m": 13929.72,
+      "scenario_m": 13929.72,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.16,
+      "project_minutes_at_5kmh": 167.16
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Урочище Победище",
+      "baseline_m": 14882.45,
+      "scenario_m": 14882.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 178.59,
+      "project_minutes_at_5kmh": 178.59
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Молодежный сквер",
+      "baseline_m": 319.23,
+      "scenario_m": 319.23,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.83,
+      "project_minutes_at_5kmh": 3.83
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Сквер Петра 1",
+      "baseline_m": 880.82,
+      "scenario_m": 880.82,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.57,
+      "project_minutes_at_5kmh": 10.57
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Суворовский сквер",
+      "baseline_m": 1626.24,
+      "scenario_m": 1626.24,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 19.51,
+      "project_minutes_at_5kmh": 19.51
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Почтовый сквер",
+      "baseline_m": 1253.41,
+      "scenario_m": 1253.41,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.04,
+      "project_minutes_at_5kmh": 15.04
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Сквер Невский",
+      "baseline_m": 978.22,
+      "scenario_m": 978.22,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 11.74,
+      "project_minutes_at_5kmh": 11.74
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Братское кладбище",
+      "baseline_m": 1695.0,
+      "scenario_m": 1695.0,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.34,
+      "project_minutes_at_5kmh": 20.34
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 33891.08,
+      "scenario_m": 33891.08,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 406.69,
+      "project_minutes_at_5kmh": 406.69
+    },
+    {
+      "from": "Спасская церковь",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 459.65,
+      "scenario_m": 459.65,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.52,
+      "project_minutes_at_5kmh": 5.52
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Музей Корюшки",
+      "baseline_m": 309.87,
+      "scenario_m": 309.87,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.72,
+      "project_minutes_at_5kmh": 3.72
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 1240.2,
+      "scenario_m": 1240.2,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.88,
+      "project_minutes_at_5kmh": 14.88
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Петровские шлюзы",
+      "baseline_m": 915.04,
+      "scenario_m": 915.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.98,
+      "project_minutes_at_5kmh": 10.98
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 11709.18,
+      "scenario_m": 11709.18,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 140.51,
+      "project_minutes_at_5kmh": 140.51
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Танечкина пещера",
+      "baseline_m": 11935.16,
+      "scenario_m": 11935.16,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 143.22,
+      "project_minutes_at_5kmh": 143.22
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Ремесленная собода",
+      "baseline_m": 12289.61,
+      "scenario_m": 12289.61,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 147.48,
+      "project_minutes_at_5kmh": 147.48
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Малышева гора",
+      "baseline_m": 12551.84,
+      "scenario_m": 12551.84,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 150.62,
+      "project_minutes_at_5kmh": 150.62
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Староладожская пещера",
+      "baseline_m": 12724.29,
+      "scenario_m": 12724.29,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.69,
+      "project_minutes_at_5kmh": 152.69
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Алексеевская церковь",
+      "baseline_m": 13174.56,
+      "scenario_m": 13174.56,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 158.09,
+      "project_minutes_at_5kmh": 158.09
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 13407.92,
+      "scenario_m": 13407.92,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.89,
+      "project_minutes_at_5kmh": 160.89
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Музей сказок",
+      "baseline_m": 13208.21,
+      "scenario_m": 13208.21,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 158.5,
+      "project_minutes_at_5kmh": 158.5
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 13387.8,
+      "scenario_m": 13387.8,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.65,
+      "project_minutes_at_5kmh": 160.65
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Смотровая площадка",
+      "baseline_m": 13489.86,
+      "scenario_m": 13489.86,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.88,
+      "project_minutes_at_5kmh": 161.88
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Урочище Победище",
+      "baseline_m": 14442.59,
+      "scenario_m": 14442.59,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 173.31,
+      "project_minutes_at_5kmh": 173.31
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Молодежный сквер",
+      "baseline_m": 487.22,
+      "scenario_m": 487.22,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.85,
+      "project_minutes_at_5kmh": 5.85
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Сквер Петра 1",
+      "baseline_m": 453.35,
+      "scenario_m": 453.35,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.44,
+      "project_minutes_at_5kmh": 5.44
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Суворовский сквер",
+      "baseline_m": 1186.38,
+      "scenario_m": 1186.38,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.24,
+      "project_minutes_at_5kmh": 14.24
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Почтовый сквер",
+      "baseline_m": 813.55,
+      "scenario_m": 813.55,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.76,
+      "project_minutes_at_5kmh": 9.76
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Сквер Невский",
+      "baseline_m": 538.36,
+      "scenario_m": 538.36,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 6.46,
+      "project_minutes_at_5kmh": 6.46
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Братское кладбище",
+      "baseline_m": 1255.14,
+      "scenario_m": 1255.14,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.06,
+      "project_minutes_at_5kmh": 15.06
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 33451.22,
+      "scenario_m": 33451.22,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 401.41,
+      "project_minutes_at_5kmh": 401.41
+    },
+    {
+      "from": "Краеведческий музей",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 426.39,
+      "scenario_m": 426.39,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.12,
+      "project_minutes_at_5kmh": 5.12
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Георгиевская церковь-часовня",
+      "baseline_m": 1285.76,
+      "scenario_m": 1285.76,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.43,
+      "project_minutes_at_5kmh": 15.43
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Петровские шлюзы",
+      "baseline_m": 845.84,
+      "scenario_m": 845.84,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.15,
+      "project_minutes_at_5kmh": 10.15
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 11754.74,
+      "scenario_m": 11754.74,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 141.06,
+      "project_minutes_at_5kmh": 141.06
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Танечкина пещера",
+      "baseline_m": 11980.72,
+      "scenario_m": 11980.72,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 143.77,
+      "project_minutes_at_5kmh": 143.77
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Ремесленная собода",
+      "baseline_m": 12335.17,
+      "scenario_m": 12335.17,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 148.02,
+      "project_minutes_at_5kmh": 148.02
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Малышева гора",
+      "baseline_m": 12597.4,
+      "scenario_m": 12597.4,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 151.17,
+      "project_minutes_at_5kmh": 151.17
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Староладожская пещера",
+      "baseline_m": 12769.85,
+      "scenario_m": 12769.85,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 153.24,
+      "project_minutes_at_5kmh": 153.24
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Алексеевская церковь",
+      "baseline_m": 13220.12,
+      "scenario_m": 13220.12,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 158.64,
+      "project_minutes_at_5kmh": 158.64
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 13453.47,
+      "scenario_m": 13453.47,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.44,
+      "project_minutes_at_5kmh": 161.44
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Музей сказок",
+      "baseline_m": 13253.76,
+      "scenario_m": 13253.76,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.05,
+      "project_minutes_at_5kmh": 159.05
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 13433.36,
+      "scenario_m": 13433.36,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.2,
+      "project_minutes_at_5kmh": 161.2
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Смотровая площадка",
+      "baseline_m": 13535.42,
+      "scenario_m": 13535.42,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 162.43,
+      "project_minutes_at_5kmh": 162.43
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Урочище Победище",
+      "baseline_m": 14488.15,
+      "scenario_m": 14488.15,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 173.86,
+      "project_minutes_at_5kmh": 173.86
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Молодежный сквер",
+      "baseline_m": 349.52,
+      "scenario_m": 349.52,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 4.19,
+      "project_minutes_at_5kmh": 4.19
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Сквер Петра 1",
+      "baseline_m": 486.52,
+      "scenario_m": 486.52,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.84,
+      "project_minutes_at_5kmh": 5.84
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Суворовский сквер",
+      "baseline_m": 1231.94,
+      "scenario_m": 1231.94,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.78,
+      "project_minutes_at_5kmh": 14.78
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Почтовый сквер",
+      "baseline_m": 859.1,
+      "scenario_m": 859.1,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.31,
+      "project_minutes_at_5kmh": 10.31
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Сквер Невский",
+      "baseline_m": 583.92,
+      "scenario_m": 583.92,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.01,
+      "project_minutes_at_5kmh": 7.01
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Братское кладбище",
+      "baseline_m": 1300.7,
+      "scenario_m": 1300.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.61,
+      "project_minutes_at_5kmh": 15.61
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 33496.77,
+      "scenario_m": 33496.77,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 401.96,
+      "project_minutes_at_5kmh": 401.96
+    },
+    {
+      "from": "Музей Корюшки",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 189.25,
+      "scenario_m": 189.25,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 2.27,
+      "project_minutes_at_5kmh": 2.27
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Петровские шлюзы",
+      "baseline_m": 1263.04,
+      "scenario_m": 1263.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.16,
+      "project_minutes_at_5kmh": 15.16
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 10547.29,
+      "scenario_m": 10547.29,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 126.57,
+      "project_minutes_at_5kmh": 126.57
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Танечкина пещера",
+      "baseline_m": 10773.27,
+      "scenario_m": 10773.27,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 129.28,
+      "project_minutes_at_5kmh": 129.28
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Ремесленная собода",
+      "baseline_m": 11127.72,
+      "scenario_m": 11127.72,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 133.53,
+      "project_minutes_at_5kmh": 133.53
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Малышева гора",
+      "baseline_m": 11389.95,
+      "scenario_m": 11389.95,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 136.68,
+      "project_minutes_at_5kmh": 136.68
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Староладожская пещера",
+      "baseline_m": 11562.4,
+      "scenario_m": 11562.4,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 138.75,
+      "project_minutes_at_5kmh": 138.75
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Алексеевская церковь",
+      "baseline_m": 12012.67,
+      "scenario_m": 12012.67,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 144.15,
+      "project_minutes_at_5kmh": 144.15
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 12246.02,
+      "scenario_m": 12246.02,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 146.95,
+      "project_minutes_at_5kmh": 146.95
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Музей сказок",
+      "baseline_m": 12046.31,
+      "scenario_m": 12046.31,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 144.56,
+      "project_minutes_at_5kmh": 144.56
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 12225.91,
+      "scenario_m": 12225.91,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 146.71,
+      "project_minutes_at_5kmh": 146.71
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Смотровая площадка",
+      "baseline_m": 12327.97,
+      "scenario_m": 12327.97,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 147.94,
+      "project_minutes_at_5kmh": 147.94
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Урочище Победище",
+      "baseline_m": 13280.7,
+      "scenario_m": 13280.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.37,
+      "project_minutes_at_5kmh": 159.37
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Молодежный сквер",
+      "baseline_m": 1464.45,
+      "scenario_m": 1464.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 17.57,
+      "project_minutes_at_5kmh": 17.57
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Сквер Петра 1",
+      "baseline_m": 815.18,
+      "scenario_m": 815.18,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.78,
+      "project_minutes_at_5kmh": 9.78
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Суворовский сквер",
+      "baseline_m": 267.13,
+      "scenario_m": 267.13,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.21,
+      "project_minutes_at_5kmh": 3.21
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Почтовый сквер",
+      "baseline_m": 509.08,
+      "scenario_m": 509.08,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 6.11,
+      "project_minutes_at_5kmh": 6.11
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Сквер Невский",
+      "baseline_m": 737.74,
+      "scenario_m": 737.74,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.85,
+      "project_minutes_at_5kmh": 8.85
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Братское кладбище",
+      "baseline_m": 83.83,
+      "scenario_m": 83.83,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 1.01,
+      "project_minutes_at_5kmh": 1.01
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 32289.32,
+      "scenario_m": 32289.32,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 387.47,
+      "project_minutes_at_5kmh": 387.47
+    },
+    {
+      "from": "Георгиевская церковь-часовня",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 1402.28,
+      "scenario_m": 1402.28,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.83,
+      "project_minutes_at_5kmh": 16.83
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Курган Вещего Олега",
+      "baseline_m": 11732.02,
+      "scenario_m": 11732.02,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 140.78,
+      "project_minutes_at_5kmh": 140.78
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Танечкина пещера",
+      "baseline_m": 11958.0,
+      "scenario_m": 11958.0,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 143.5,
+      "project_minutes_at_5kmh": 143.5
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Ремесленная собода",
+      "baseline_m": 12312.45,
+      "scenario_m": 12312.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 147.75,
+      "project_minutes_at_5kmh": 147.75
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Малышева гора",
+      "baseline_m": 12574.68,
+      "scenario_m": 12574.68,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 150.9,
+      "project_minutes_at_5kmh": 150.9
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Староладожская пещера",
+      "baseline_m": 12747.13,
+      "scenario_m": 12747.13,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.97,
+      "project_minutes_at_5kmh": 152.97
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Алексеевская церковь",
+      "baseline_m": 13197.41,
+      "scenario_m": 13197.41,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 158.37,
+      "project_minutes_at_5kmh": 158.37
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 13430.76,
+      "scenario_m": 13430.76,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.17,
+      "project_minutes_at_5kmh": 161.17
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Музей сказок",
+      "baseline_m": 13231.05,
+      "scenario_m": 13231.05,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 158.77,
+      "project_minutes_at_5kmh": 158.77
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 13410.64,
+      "scenario_m": 13410.64,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.93,
+      "project_minutes_at_5kmh": 160.93
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Смотровая площадка",
+      "baseline_m": 13512.7,
+      "scenario_m": 13512.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 162.15,
+      "project_minutes_at_5kmh": 162.15
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Урочище Победище",
+      "baseline_m": 14465.43,
+      "scenario_m": 14465.43,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 173.59,
+      "project_minutes_at_5kmh": 173.59
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Молодежный сквер",
+      "baseline_m": 1127.01,
+      "scenario_m": 1127.01,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.52,
+      "project_minutes_at_5kmh": 13.52
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Сквер Петра 1",
+      "baseline_m": 488.89,
+      "scenario_m": 488.89,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.87,
+      "project_minutes_at_5kmh": 5.87
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Суворовский сквер",
+      "baseline_m": 1209.23,
+      "scenario_m": 1209.23,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.51,
+      "project_minutes_at_5kmh": 14.51
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Почтовый сквер",
+      "baseline_m": 836.39,
+      "scenario_m": 836.39,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.04,
+      "project_minutes_at_5kmh": 10.04
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Сквер Невский",
+      "baseline_m": 561.2,
+      "scenario_m": 561.2,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 6.73,
+      "project_minutes_at_5kmh": 6.73
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Братское кладбище",
+      "baseline_m": 1277.98,
+      "scenario_m": 1277.98,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.34,
+      "project_minutes_at_5kmh": 15.34
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 33474.06,
+      "scenario_m": 33474.06,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 401.69,
+      "project_minutes_at_5kmh": 401.69
+    },
+    {
+      "from": "Петровские шлюзы",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 966.74,
+      "scenario_m": 966.74,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 11.6,
+      "project_minutes_at_5kmh": 11.6
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Танечкина пещера",
+      "baseline_m": 684.78,
+      "scenario_m": 684.78,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.22,
+      "project_minutes_at_5kmh": 8.22
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Ремесленная собода",
+      "baseline_m": 811.03,
+      "scenario_m": 811.03,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.73,
+      "project_minutes_at_5kmh": 9.73
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Малышева гора",
+      "baseline_m": 1073.26,
+      "scenario_m": 1073.26,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.88,
+      "project_minutes_at_5kmh": 12.88
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Староладожская пещера",
+      "baseline_m": 1245.71,
+      "scenario_m": 1245.71,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.95,
+      "project_minutes_at_5kmh": 14.95
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Алексеевская церковь",
+      "baseline_m": 1695.98,
+      "scenario_m": 1695.98,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.35,
+      "project_minutes_at_5kmh": 20.35
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 1929.33,
+      "scenario_m": 1929.33,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 23.15,
+      "project_minutes_at_5kmh": 23.15
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Музей сказок",
+      "baseline_m": 1729.63,
+      "scenario_m": 1729.63,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.76,
+      "project_minutes_at_5kmh": 20.76
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 1909.22,
+      "scenario_m": 1909.22,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 22.91,
+      "project_minutes_at_5kmh": 22.91
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Смотровая площадка",
+      "baseline_m": 2011.28,
+      "scenario_m": 2011.28,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 24.14,
+      "project_minutes_at_5kmh": 24.14
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Урочище Победище",
+      "baseline_m": 2964.01,
+      "scenario_m": 2964.01,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 35.57,
+      "project_minutes_at_5kmh": 35.57
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Молодежный сквер",
+      "baseline_m": 11933.42,
+      "scenario_m": 11933.42,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 143.2,
+      "project_minutes_at_5kmh": 143.2
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Сквер Петра 1",
+      "baseline_m": 11284.16,
+      "scenario_m": 11284.16,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 135.41,
+      "project_minutes_at_5kmh": 135.41
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Суворовский сквер",
+      "baseline_m": 10631.62,
+      "scenario_m": 10631.62,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 127.58,
+      "project_minutes_at_5kmh": 127.58
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Почтовый сквер",
+      "baseline_m": 10986.32,
+      "scenario_m": 10986.32,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 131.84,
+      "project_minutes_at_5kmh": 131.84
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Сквер Невский",
+      "baseline_m": 11206.72,
+      "scenario_m": 11206.72,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 134.48,
+      "project_minutes_at_5kmh": 134.48
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Братское кладбище",
+      "baseline_m": 10562.22,
+      "scenario_m": 10562.22,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 126.75,
+      "project_minutes_at_5kmh": 126.75
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 21972.64,
+      "scenario_m": 21972.64,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 263.67,
+      "project_minutes_at_5kmh": 263.67
+    },
+    {
+      "from": "Курган Вещего Олега",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 11871.25,
+      "scenario_m": 11871.25,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 142.46,
+      "project_minutes_at_5kmh": 142.46
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Ремесленная собода",
+      "baseline_m": 1409.47,
+      "scenario_m": 1409.47,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.91,
+      "project_minutes_at_5kmh": 16.91
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Малышева гора",
+      "baseline_m": 1671.7,
+      "scenario_m": 1671.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.06,
+      "project_minutes_at_5kmh": 20.06
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Староладожская пещера",
+      "baseline_m": 1844.15,
+      "scenario_m": 1844.15,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 22.13,
+      "project_minutes_at_5kmh": 22.13
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Алексеевская церковь",
+      "baseline_m": 2294.42,
+      "scenario_m": 2294.42,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 27.53,
+      "project_minutes_at_5kmh": 27.53
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 2527.77,
+      "scenario_m": 2527.77,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 30.33,
+      "project_minutes_at_5kmh": 30.33
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Музей сказок",
+      "baseline_m": 2328.06,
+      "scenario_m": 2328.06,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 27.94,
+      "project_minutes_at_5kmh": 27.94
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 2507.66,
+      "scenario_m": 2507.66,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 30.09,
+      "project_minutes_at_5kmh": 30.09
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Смотровая площадка",
+      "baseline_m": 2609.72,
+      "scenario_m": 2609.72,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 31.32,
+      "project_minutes_at_5kmh": 31.32
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Урочище Победище",
+      "baseline_m": 3562.45,
+      "scenario_m": 3562.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 42.75,
+      "project_minutes_at_5kmh": 42.75
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Молодежный сквер",
+      "baseline_m": 12159.41,
+      "scenario_m": 12159.41,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 145.91,
+      "project_minutes_at_5kmh": 145.91
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Сквер Петра 1",
+      "baseline_m": 11510.14,
+      "scenario_m": 11510.14,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 138.12,
+      "project_minutes_at_5kmh": 138.12
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Суворовский сквер",
+      "baseline_m": 10857.6,
+      "scenario_m": 10857.6,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 130.29,
+      "project_minutes_at_5kmh": 130.29
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Почтовый сквер",
+      "baseline_m": 11212.31,
+      "scenario_m": 11212.31,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 134.55,
+      "project_minutes_at_5kmh": 134.55
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Сквер Невский",
+      "baseline_m": 11432.7,
+      "scenario_m": 11432.7,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 137.19,
+      "project_minutes_at_5kmh": 137.19
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Братское кладбище",
+      "baseline_m": 10788.21,
+      "scenario_m": 10788.21,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 129.46,
+      "project_minutes_at_5kmh": 129.46
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 22571.07,
+      "scenario_m": 22571.07,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 270.85,
+      "project_minutes_at_5kmh": 270.85
+    },
+    {
+      "from": "Танечкина пещера",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 12097.23,
+      "scenario_m": 12097.23,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 145.17,
+      "project_minutes_at_5kmh": 145.17
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Малышева гора",
+      "baseline_m": 324.75,
+      "scenario_m": 324.75,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.9,
+      "project_minutes_at_5kmh": 3.9
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Староладожская пещера",
+      "baseline_m": 497.2,
+      "scenario_m": 497.2,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.97,
+      "project_minutes_at_5kmh": 5.97
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Алексеевская церковь",
+      "baseline_m": 947.47,
+      "scenario_m": 947.47,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 11.37,
+      "project_minutes_at_5kmh": 11.37
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 1180.82,
+      "scenario_m": 1180.82,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 14.17,
+      "project_minutes_at_5kmh": 14.17
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Музей сказок",
+      "baseline_m": 981.11,
+      "scenario_m": 981.11,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 11.77,
+      "project_minutes_at_5kmh": 11.77
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 1160.71,
+      "scenario_m": 1160.71,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.93,
+      "project_minutes_at_5kmh": 13.93
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Смотровая площадка",
+      "baseline_m": 1262.77,
+      "scenario_m": 1262.77,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.15,
+      "project_minutes_at_5kmh": 15.15
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Урочище Победище",
+      "baseline_m": 2215.5,
+      "scenario_m": 2215.5,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 26.59,
+      "project_minutes_at_5kmh": 26.59
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Молодежный сквер",
+      "baseline_m": 12513.86,
+      "scenario_m": 12513.86,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 150.17,
+      "project_minutes_at_5kmh": 150.17
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Сквер Петра 1",
+      "baseline_m": 11864.59,
+      "scenario_m": 11864.59,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 142.38,
+      "project_minutes_at_5kmh": 142.38
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Суворовский сквер",
+      "baseline_m": 11212.05,
+      "scenario_m": 11212.05,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 134.54,
+      "project_minutes_at_5kmh": 134.54
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Почтовый сквер",
+      "baseline_m": 11566.76,
+      "scenario_m": 11566.76,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 138.8,
+      "project_minutes_at_5kmh": 138.8
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Сквер Невский",
+      "baseline_m": 11787.15,
+      "scenario_m": 11787.15,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 141.45,
+      "project_minutes_at_5kmh": 141.45
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Братское кладбище",
+      "baseline_m": 11142.66,
+      "scenario_m": 11142.66,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 133.71,
+      "project_minutes_at_5kmh": 133.71
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 21224.13,
+      "scenario_m": 21224.13,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 254.69,
+      "project_minutes_at_5kmh": 254.69
+    },
+    {
+      "from": "Ремесленная собода",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 12451.69,
+      "scenario_m": 12451.69,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 149.42,
+      "project_minutes_at_5kmh": 149.42
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Староладожская пещера",
+      "baseline_m": 251.95,
+      "scenario_m": 251.95,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.02,
+      "project_minutes_at_5kmh": 3.02
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Алексеевская церковь",
+      "baseline_m": 843.86,
+      "scenario_m": 843.86,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.13,
+      "project_minutes_at_5kmh": 10.13
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 1075.64,
+      "scenario_m": 1075.64,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.91,
+      "project_minutes_at_5kmh": 12.91
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Музей сказок",
+      "baseline_m": 877.5,
+      "scenario_m": 877.5,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.53,
+      "project_minutes_at_5kmh": 10.53
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 1057.1,
+      "scenario_m": 1057.1,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.69,
+      "project_minutes_at_5kmh": 12.69
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Смотровая площадка",
+      "baseline_m": 1112.28,
+      "scenario_m": 1112.28,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.35,
+      "project_minutes_at_5kmh": 13.35
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Урочище Победище",
+      "baseline_m": 2111.89,
+      "scenario_m": 2111.89,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 25.34,
+      "project_minutes_at_5kmh": 25.34
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Молодежный сквер",
+      "baseline_m": 12776.09,
+      "scenario_m": 12776.09,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 153.31,
+      "project_minutes_at_5kmh": 153.31
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Сквер Петра 1",
+      "baseline_m": 12126.83,
+      "scenario_m": 12126.83,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 145.52,
+      "project_minutes_at_5kmh": 145.52
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Суворовский сквер",
+      "baseline_m": 11474.28,
+      "scenario_m": 11474.28,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 137.69,
+      "project_minutes_at_5kmh": 137.69
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Почтовый сквер",
+      "baseline_m": 11828.99,
+      "scenario_m": 11828.99,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 141.95,
+      "project_minutes_at_5kmh": 141.95
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Сквер Невский",
+      "baseline_m": 12049.38,
+      "scenario_m": 12049.38,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 144.59,
+      "project_minutes_at_5kmh": 144.59
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Братское кладбище",
+      "baseline_m": 11404.89,
+      "scenario_m": 11404.89,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 136.86,
+      "project_minutes_at_5kmh": 136.86
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 21120.51,
+      "scenario_m": 21120.51,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 253.45,
+      "project_minutes_at_5kmh": 253.45
+    },
+    {
+      "from": "Малышева гора",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 12713.92,
+      "scenario_m": 12713.92,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.57,
+      "project_minutes_at_5kmh": 152.57
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Алексеевская церковь",
+      "baseline_m": 840.18,
+      "scenario_m": 840.18,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.08,
+      "project_minutes_at_5kmh": 10.08
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 1016.59,
+      "scenario_m": 1016.59,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.2,
+      "project_minutes_at_5kmh": 12.2
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Музей сказок",
+      "baseline_m": 873.83,
+      "scenario_m": 873.83,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 10.49,
+      "project_minutes_at_5kmh": 10.49
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 1037.69,
+      "scenario_m": 1037.69,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.45,
+      "project_minutes_at_5kmh": 12.45
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Смотровая площадка",
+      "baseline_m": 1053.23,
+      "scenario_m": 1053.23,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.64,
+      "project_minutes_at_5kmh": 12.64
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Урочище Победище",
+      "baseline_m": 2082.33,
+      "scenario_m": 2082.33,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 24.99,
+      "project_minutes_at_5kmh": 24.99
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Молодежный сквер",
+      "baseline_m": 12948.54,
+      "scenario_m": 12948.54,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 155.38,
+      "project_minutes_at_5kmh": 155.38
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Сквер Петра 1",
+      "baseline_m": 12299.28,
+      "scenario_m": 12299.28,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 147.59,
+      "project_minutes_at_5kmh": 147.59
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Суворовский сквер",
+      "baseline_m": 11646.73,
+      "scenario_m": 11646.73,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 139.76,
+      "project_minutes_at_5kmh": 139.76
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Почтовый сквер",
+      "baseline_m": 12001.44,
+      "scenario_m": 12001.44,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 144.02,
+      "project_minutes_at_5kmh": 144.02
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Сквер Невский",
+      "baseline_m": 12221.83,
+      "scenario_m": 12221.83,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 146.66,
+      "project_minutes_at_5kmh": 146.66
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Братское кладбище",
+      "baseline_m": 11577.34,
+      "scenario_m": 11577.34,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 138.93,
+      "project_minutes_at_5kmh": 138.93
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 21090.95,
+      "scenario_m": 21090.95,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 253.09,
+      "project_minutes_at_5kmh": 253.09
+    },
+    {
+      "from": "Староладожская пещера",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 12886.37,
+      "scenario_m": 12886.37,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 154.64,
+      "project_minutes_at_5kmh": 154.64
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "baseline_m": 710.61,
+      "scenario_m": 710.61,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.53,
+      "project_minutes_at_5kmh": 8.53
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Музей сказок",
+      "baseline_m": 568.82,
+      "scenario_m": 568.82,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 6.83,
+      "project_minutes_at_5kmh": 6.83
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 690.49,
+      "scenario_m": 690.49,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.29,
+      "project_minutes_at_5kmh": 8.29
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Смотровая площадка",
+      "baseline_m": 792.55,
+      "scenario_m": 792.55,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.51,
+      "project_minutes_at_5kmh": 9.51
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Урочище Победище",
+      "baseline_m": 1741.39,
+      "scenario_m": 1741.39,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 20.9,
+      "project_minutes_at_5kmh": 20.9
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Молодежный сквер",
+      "baseline_m": 13398.81,
+      "scenario_m": 13398.81,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.79,
+      "project_minutes_at_5kmh": 160.79
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Сквер Петра 1",
+      "baseline_m": 12749.55,
+      "scenario_m": 12749.55,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.99,
+      "project_minutes_at_5kmh": 152.99
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Суворовский сквер",
+      "baseline_m": 12097.0,
+      "scenario_m": 12097.0,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 145.16,
+      "project_minutes_at_5kmh": 145.16
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Почтовый сквер",
+      "baseline_m": 12451.71,
+      "scenario_m": 12451.71,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 149.42,
+      "project_minutes_at_5kmh": 149.42
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Сквер Невский",
+      "baseline_m": 12672.1,
+      "scenario_m": 12672.1,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.07,
+      "project_minutes_at_5kmh": 152.07
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Братское кладбище",
+      "baseline_m": 12027.61,
+      "scenario_m": 12027.61,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 144.33,
+      "project_minutes_at_5kmh": 144.33
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 20750.01,
+      "scenario_m": 20750.01,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 249.0,
+      "project_minutes_at_5kmh": 249.0
+    },
+    {
+      "from": "Алексеевская церковь",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 13336.64,
+      "scenario_m": 13336.64,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.04,
+      "project_minutes_at_5kmh": 160.04
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Музей сказок",
+      "baseline_m": 240.71,
+      "scenario_m": 240.71,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 2.89,
+      "project_minutes_at_5kmh": 2.89
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 47.23,
+      "scenario_m": 47.23,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 0.57,
+      "project_minutes_at_5kmh": 0.57
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Смотровая площадка",
+      "baseline_m": 108.08,
+      "scenario_m": 108.08,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 1.3,
+      "project_minutes_at_5kmh": 1.3
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Урочище Победище",
+      "baseline_m": 1137.18,
+      "scenario_m": 1137.18,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.65,
+      "project_minutes_at_5kmh": 13.65
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Молодежный сквер",
+      "baseline_m": 13632.16,
+      "scenario_m": 13632.16,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 163.59,
+      "project_minutes_at_5kmh": 163.59
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Сквер Петра 1",
+      "baseline_m": 12982.9,
+      "scenario_m": 12982.9,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 155.79,
+      "project_minutes_at_5kmh": 155.79
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Суворовский сквер",
+      "baseline_m": 12330.36,
+      "scenario_m": 12330.36,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 147.96,
+      "project_minutes_at_5kmh": 147.96
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Почтовый сквер",
+      "baseline_m": 12685.06,
+      "scenario_m": 12685.06,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.22,
+      "project_minutes_at_5kmh": 152.22
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Сквер Невский",
+      "baseline_m": 12905.46,
+      "scenario_m": 12905.46,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 154.87,
+      "project_minutes_at_5kmh": 154.87
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Братское кладбище",
+      "baseline_m": 12260.96,
+      "scenario_m": 12260.96,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 147.13,
+      "project_minutes_at_5kmh": 147.13
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 20145.8,
+      "scenario_m": 20145.8,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 241.75,
+      "project_minutes_at_5kmh": 241.75
+    },
+    {
+      "from": "Староладожский музей-заповедник, Дом П.В. Калязина",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 13569.99,
+      "scenario_m": 13569.99,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 162.84,
+      "project_minutes_at_5kmh": 162.84
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Сквер основателей Руси",
+      "baseline_m": 220.6,
+      "scenario_m": 220.6,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 2.65,
+      "project_minutes_at_5kmh": 2.65
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Смотровая площадка",
+      "baseline_m": 322.66,
+      "scenario_m": 322.66,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.87,
+      "project_minutes_at_5kmh": 3.87
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Урочище Победище",
+      "baseline_m": 1275.39,
+      "scenario_m": 1275.39,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 15.3,
+      "project_minutes_at_5kmh": 15.3
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Молодежный сквер",
+      "baseline_m": 13432.45,
+      "scenario_m": 13432.45,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 161.19,
+      "project_minutes_at_5kmh": 161.19
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Сквер Петра 1",
+      "baseline_m": 12783.19,
+      "scenario_m": 12783.19,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 153.4,
+      "project_minutes_at_5kmh": 153.4
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Суворовский сквер",
+      "baseline_m": 12130.65,
+      "scenario_m": 12130.65,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 145.57,
+      "project_minutes_at_5kmh": 145.57
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Почтовый сквер",
+      "baseline_m": 12485.35,
+      "scenario_m": 12485.35,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 149.82,
+      "project_minutes_at_5kmh": 149.82
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Сквер Невский",
+      "baseline_m": 12705.75,
+      "scenario_m": 12705.75,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 152.47,
+      "project_minutes_at_5kmh": 152.47
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Братское кладбище",
+      "baseline_m": 12061.25,
+      "scenario_m": 12061.25,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 144.74,
+      "project_minutes_at_5kmh": 144.74
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 20284.01,
+      "scenario_m": 20284.01,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 243.41,
+      "project_minutes_at_5kmh": 243.41
+    },
+    {
+      "from": "Музей сказок",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 13370.28,
+      "scenario_m": 13370.28,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.44,
+      "project_minutes_at_5kmh": 160.44
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Смотровая площадка",
+      "baseline_m": 119.04,
+      "scenario_m": 119.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 1.43,
+      "project_minutes_at_5kmh": 1.43
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Урочище Победище",
+      "baseline_m": 1123.27,
+      "scenario_m": 1123.27,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.48,
+      "project_minutes_at_5kmh": 13.48
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Молодежный сквер",
+      "baseline_m": 13612.05,
+      "scenario_m": 13612.05,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 163.34,
+      "project_minutes_at_5kmh": 163.34
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Сквер Петра 1",
+      "baseline_m": 12962.79,
+      "scenario_m": 12962.79,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 155.55,
+      "project_minutes_at_5kmh": 155.55
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Суворовский сквер",
+      "baseline_m": 12310.24,
+      "scenario_m": 12310.24,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 147.72,
+      "project_minutes_at_5kmh": 147.72
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Почтовый сквер",
+      "baseline_m": 12664.95,
+      "scenario_m": 12664.95,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 151.98,
+      "project_minutes_at_5kmh": 151.98
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Сквер Невский",
+      "baseline_m": 12885.34,
+      "scenario_m": 12885.34,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 154.62,
+      "project_minutes_at_5kmh": 154.62
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Братское кладбище",
+      "baseline_m": 12240.85,
+      "scenario_m": 12240.85,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 146.89,
+      "project_minutes_at_5kmh": 146.89
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 20131.9,
+      "scenario_m": 20131.9,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 241.58,
+      "project_minutes_at_5kmh": 241.58
+    },
+    {
+      "from": "Сквер основателей Руси",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 13549.88,
+      "scenario_m": 13549.88,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 162.6,
+      "project_minutes_at_5kmh": 162.6
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Урочище Победище",
+      "baseline_m": 1142.44,
+      "scenario_m": 1142.44,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 13.71,
+      "project_minutes_at_5kmh": 13.71
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Молодежный сквер",
+      "baseline_m": 13714.11,
+      "scenario_m": 13714.11,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 164.57,
+      "project_minutes_at_5kmh": 164.57
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Сквер Петра 1",
+      "baseline_m": 13064.85,
+      "scenario_m": 13064.85,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 156.78,
+      "project_minutes_at_5kmh": 156.78
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Суворовский сквер",
+      "baseline_m": 12412.3,
+      "scenario_m": 12412.3,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 148.95,
+      "project_minutes_at_5kmh": 148.95
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Почтовый сквер",
+      "baseline_m": 12767.01,
+      "scenario_m": 12767.01,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 153.2,
+      "project_minutes_at_5kmh": 153.2
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Сквер Невский",
+      "baseline_m": 12987.4,
+      "scenario_m": 12987.4,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 155.85,
+      "project_minutes_at_5kmh": 155.85
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Братское кладбище",
+      "baseline_m": 12342.91,
+      "scenario_m": 12342.91,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 148.11,
+      "project_minutes_at_5kmh": 148.11
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 20151.06,
+      "scenario_m": 20151.06,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 241.81,
+      "project_minutes_at_5kmh": 241.81
+    },
+    {
+      "from": "Смотровая площадка",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 13651.94,
+      "scenario_m": 13651.94,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 163.82,
+      "project_minutes_at_5kmh": 163.82
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Молодежный сквер",
+      "baseline_m": 14666.84,
+      "scenario_m": 14666.84,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 176.0,
+      "project_minutes_at_5kmh": 176.0
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Сквер Петра 1",
+      "baseline_m": 14017.58,
+      "scenario_m": 14017.58,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 168.21,
+      "project_minutes_at_5kmh": 168.21
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Суворовский сквер",
+      "baseline_m": 13365.03,
+      "scenario_m": 13365.03,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 160.38,
+      "project_minutes_at_5kmh": 160.38
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Почтовый сквер",
+      "baseline_m": 13719.74,
+      "scenario_m": 13719.74,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 164.64,
+      "project_minutes_at_5kmh": 164.64
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Сквер Невский",
+      "baseline_m": 13940.13,
+      "scenario_m": 13940.13,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 167.28,
+      "project_minutes_at_5kmh": 167.28
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Братское кладбище",
+      "baseline_m": 13295.64,
+      "scenario_m": 13295.64,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 159.55,
+      "project_minutes_at_5kmh": 159.55
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 19471.56,
+      "scenario_m": 19471.56,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 233.66,
+      "project_minutes_at_5kmh": 233.66
+    },
+    {
+      "from": "Урочище Победище",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 14604.67,
+      "scenario_m": 14604.67,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 175.26,
+      "project_minutes_at_5kmh": 175.26
+    },
+    {
+      "from": "Молодежный сквер",
+      "to": "Сквер Петра 1",
+      "baseline_m": 665.21,
+      "scenario_m": 665.21,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.98,
+      "project_minutes_at_5kmh": 7.98
+    },
+    {
+      "from": "Молодежный сквер",
+      "to": "Суворовский сквер",
+      "baseline_m": 1410.63,
+      "scenario_m": 1410.63,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.93,
+      "project_minutes_at_5kmh": 16.93
+    },
+    {
+      "from": "Молодежный сквер",
+      "to": "Почтовый сквер",
+      "baseline_m": 1037.79,
+      "scenario_m": 1037.79,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 12.45,
+      "project_minutes_at_5kmh": 12.45
+    },
+    {
+      "from": "Молодежный сквер",
+      "to": "Сквер Невский",
+      "baseline_m": 762.61,
+      "scenario_m": 762.61,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.15,
+      "project_minutes_at_5kmh": 9.15
+    },
+    {
+      "from": "Молодежный сквер",
+      "to": "Братское кладбище",
+      "baseline_m": 1479.38,
+      "scenario_m": 1479.38,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 17.75,
+      "project_minutes_at_5kmh": 17.75
+    },
+    {
+      "from": "Молодежный сквер",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 33675.46,
+      "scenario_m": 33675.46,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 404.11,
+      "project_minutes_at_5kmh": 404.11
+    },
+    {
+      "from": "Молодежный сквер",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 177.03,
+      "scenario_m": 177.03,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 2.12,
+      "project_minutes_at_5kmh": 2.12
+    },
+    {
+      "from": "Сквер Петра 1",
+      "to": "Суворовский сквер",
+      "baseline_m": 761.37,
+      "scenario_m": 761.37,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.14,
+      "project_minutes_at_5kmh": 9.14
+    },
+    {
+      "from": "Сквер Петра 1",
+      "to": "Почтовый сквер",
+      "baseline_m": 388.53,
+      "scenario_m": 388.53,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 4.66,
+      "project_minutes_at_5kmh": 4.66
+    },
+    {
+      "from": "Сквер Петра 1",
+      "to": "Сквер Невский",
+      "baseline_m": 113.35,
+      "scenario_m": 113.35,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 1.36,
+      "project_minutes_at_5kmh": 1.36
+    },
+    {
+      "from": "Сквер Петра 1",
+      "to": "Братское кладбище",
+      "baseline_m": 830.12,
+      "scenario_m": 830.12,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.96,
+      "project_minutes_at_5kmh": 9.96
+    },
+    {
+      "from": "Сквер Петра 1",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 33026.2,
+      "scenario_m": 33026.2,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 396.31,
+      "project_minutes_at_5kmh": 396.31
+    },
+    {
+      "from": "Сквер Петра 1",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 603.04,
+      "scenario_m": 603.04,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 7.24,
+      "project_minutes_at_5kmh": 7.24
+    },
+    {
+      "from": "Суворовский сквер",
+      "to": "Почтовый сквер",
+      "baseline_m": 483.48,
+      "scenario_m": 483.48,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 5.8,
+      "project_minutes_at_5kmh": 5.8
+    },
+    {
+      "from": "Суворовский сквер",
+      "to": "Сквер Невский",
+      "baseline_m": 683.92,
+      "scenario_m": 683.92,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.21,
+      "project_minutes_at_5kmh": 8.21
+    },
+    {
+      "from": "Суворовский сквер",
+      "to": "Братское кладбище",
+      "baseline_m": 282.07,
+      "scenario_m": 282.07,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.38,
+      "project_minutes_at_5kmh": 3.38
+    },
+    {
+      "from": "Суворовский сквер",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 32373.66,
+      "scenario_m": 32373.66,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 388.48,
+      "project_minutes_at_5kmh": 388.48
+    },
+    {
+      "from": "Суворовский сквер",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 1348.46,
+      "scenario_m": 1348.46,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 16.18,
+      "project_minutes_at_5kmh": 16.18
+    },
+    {
+      "from": "Почтовый сквер",
+      "to": "Сквер Невский",
+      "baseline_m": 311.09,
+      "scenario_m": 311.09,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 3.73,
+      "project_minutes_at_5kmh": 3.73
+    },
+    {
+      "from": "Почтовый сквер",
+      "to": "Братское кладбище",
+      "baseline_m": 524.02,
+      "scenario_m": 524.02,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 6.29,
+      "project_minutes_at_5kmh": 6.29
+    },
+    {
+      "from": "Почтовый сквер",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 32728.36,
+      "scenario_m": 32728.36,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 392.74,
+      "project_minutes_at_5kmh": 392.74
+    },
+    {
+      "from": "Почтовый сквер",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 975.62,
+      "scenario_m": 975.62,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 11.71,
+      "project_minutes_at_5kmh": 11.71
+    },
+    {
+      "from": "Сквер Невский",
+      "to": "Братское кладбище",
+      "baseline_m": 752.68,
+      "scenario_m": 752.68,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 9.03,
+      "project_minutes_at_5kmh": 9.03
+    },
+    {
+      "from": "Сквер Невский",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 32948.76,
+      "scenario_m": 32948.76,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 395.39,
+      "project_minutes_at_5kmh": 395.39
+    },
+    {
+      "from": "Сквер Невский",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 700.44,
+      "scenario_m": 700.44,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 8.41,
+      "project_minutes_at_5kmh": 8.41
+    },
+    {
+      "from": "Братское кладбище",
+      "to": "Церковь Троицы Живоначальной",
+      "baseline_m": 32304.26,
+      "scenario_m": 32304.26,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 387.65,
+      "project_minutes_at_5kmh": 387.65
+    },
+    {
+      "from": "Братское кладбище",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 1417.21,
+      "scenario_m": 1417.21,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 17.01,
+      "project_minutes_at_5kmh": 17.01
+    },
+    {
+      "from": "Церковь Троицы Живоначальной",
+      "to": "Мемориал ВОВ",
+      "baseline_m": 33613.29,
+      "scenario_m": 33613.29,
+      "difference_m": 0.0,
+      "baseline_minutes_at_5kmh": 403.36,
+      "project_minutes_at_5kmh": 403.36
+    }
+  ]
+}

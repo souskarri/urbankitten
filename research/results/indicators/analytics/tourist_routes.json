@@ -1,0 +1,547 @@
+{
+ "routes": [
+  {
+   "id": "existing_walk_novaya_1h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Церковь Климента",
+   "duration_h": 1,
+   "object_count": 1,
+   "objects": [
+    "Церковь Климента"
+   ],
+   "settlements": [
+    "novaya"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_novaya_2h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Церковь Климента",
+   "duration_h": 2,
+   "object_count": 3,
+   "objects": [
+    "Церковь Климента",
+    "Николо-Медведский монастырь",
+    "Спасская церковь"
+   ],
+   "settlements": [
+    "novaya"
+   ],
+   "settlement_count": 1,
+   "length_m": 797.8,
+   "travel_time_min": 9.6,
+   "visit_time_min": 90,
+   "total_time_min": 99.6,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_novaya_4h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Церковь Климента",
+   "duration_h": 4,
+   "object_count": 7,
+   "objects": [
+    "Церковь Климента",
+    "Николо-Медведский монастырь",
+    "Спасская церковь",
+    "Молодежный сквер",
+    "Мемориал ВОВ",
+    "Музей Корюшки",
+    "Краеведческий музей"
+   ],
+   "settlements": [
+    "novaya"
+   ],
+   "settlement_count": 1,
+   "length_m": 1793.2,
+   "travel_time_min": 21.5,
+   "visit_time_min": 210,
+   "total_time_min": 231.5,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_staraya_1h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Староладожская крепость",
+   "duration_h": 1,
+   "object_count": 1,
+   "objects": [
+    "Староладожская крепость"
+   ],
+   "settlements": [
+    "staraya"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_staraya_2h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Староладожская крепость",
+   "duration_h": 2,
+   "object_count": 3,
+   "objects": [
+    "Староладожская крепость",
+    "Сквер основателей Руси",
+    "Староладожский музей-заповедник, Дом П.В. Калязина"
+   ],
+   "settlements": [
+    "staraya"
+   ],
+   "settlement_count": 1,
+   "length_m": 479.0,
+   "travel_time_min": 5.8,
+   "visit_time_min": 90,
+   "total_time_min": 95.8,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_staraya_4h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Староладожская крепость",
+   "duration_h": 4,
+   "object_count": 7,
+   "objects": [
+    "Староладожская крепость",
+    "Смотровая площадка",
+    "Староладожский музей-заповедник, Дом П.В. Калязина",
+    "Сквер основателей Руси",
+    "Музей сказок",
+    "Староладожский Успенский монастырь",
+    "Алексеевская церковь"
+   ],
+   "settlements": [
+    "staraya"
+   ],
+   "settlement_count": 1,
+   "length_m": 1445.5,
+   "travel_time_min": 17.4,
+   "visit_time_min": 210,
+   "total_time_min": 227.3,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_issad_1h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Церковь Троицы Живоначальной",
+   "duration_h": 1,
+   "object_count": 1,
+   "objects": [
+    "Церковь Троицы Живоначальной"
+   ],
+   "settlements": [
+    "issad"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_issad_2h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Церковь Троицы Живоначальной",
+   "duration_h": 2,
+   "object_count": 1,
+   "objects": [
+    "Церковь Троицы Живоначальной"
+   ],
+   "settlements": [
+    "issad"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_walk_issad_4h",
+   "scenario": "existing",
+   "mode": "walk",
+   "start": "Церковь Троицы Живоначальной",
+   "duration_h": 4,
+   "object_count": 1,
+   "objects": [
+    "Церковь Троицы Живоначальной"
+   ],
+   "settlements": [
+    "issad"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "existing_car_day_8h",
+   "scenario": "existing",
+   "mode": "car",
+   "start": "Староладожская крепость",
+   "duration_h": 8,
+   "object_count": 15,
+   "objects": [
+    "Староладожская крепость",
+    "Смотровая площадка",
+    "Сквер основателей Руси",
+    "Музей сказок",
+    "Староладожский Успенский монастырь",
+    "Ремесленная собода",
+    "Георгиевская церковь-часовня",
+    "Братское кладбище",
+    "Суворовский сквер",
+    "Музей А. В. Суворова и военной истории Новой Ладоги",
+    "Сквер Невский",
+    "Сквер Петра 1",
+    "Молодежный сквер",
+    "Спасская церковь",
+    "Церковь Климента"
+   ],
+   "settlements": [
+    "novaya",
+    "staraya"
+   ],
+   "settlement_count": 2,
+   "length_m": 15112.8,
+   "travel_time_min": 17.9,
+   "visit_time_min": 450,
+   "total_time_min": 467.9,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "модельные скорости по классам дорог",
+   "network_component_policy": "главная связная компонента; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_novaya_1h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Церковь Климента",
+   "duration_h": 1,
+   "object_count": 1,
+   "objects": [
+    "Церковь Климента"
+   ],
+   "settlements": [
+    "novaya"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_novaya_2h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Церковь Климента",
+   "duration_h": 2,
+   "object_count": 3,
+   "objects": [
+    "Церковь Климента",
+    "Николо-Медведский монастырь",
+    "Спасская церковь"
+   ],
+   "settlements": [
+    "novaya"
+   ],
+   "settlement_count": 1,
+   "length_m": 797.8,
+   "travel_time_min": 9.6,
+   "visit_time_min": 90,
+   "total_time_min": 99.6,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_novaya_4h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Церковь Климента",
+   "duration_h": 4,
+   "object_count": 7,
+   "objects": [
+    "Церковь Климента",
+    "Спасская церковь",
+    "Молодежный сквер",
+    "Мемориал ВОВ",
+    "Музей Корюшки",
+    "Общественное пространство \"Гостиный двор\"",
+    "Краеведческий музей"
+   ],
+   "settlements": [
+    "novaya"
+   ],
+   "settlement_count": 1,
+   "length_m": 1712.4,
+   "travel_time_min": 20.6,
+   "visit_time_min": 210,
+   "total_time_min": 230.6,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_staraya_1h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Староладожская крепость",
+   "duration_h": 1,
+   "object_count": 1,
+   "objects": [
+    "Староладожская крепость"
+   ],
+   "settlements": [
+    "staraya"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_staraya_2h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Староладожская крепость",
+   "duration_h": 2,
+   "object_count": 3,
+   "objects": [
+    "Староладожская крепость",
+    "Сквер основателей Руси",
+    "Староладожский музей-заповедник, Дом П.В. Калязина"
+   ],
+   "settlements": [
+    "staraya"
+   ],
+   "settlement_count": 1,
+   "length_m": 479.0,
+   "travel_time_min": 5.8,
+   "visit_time_min": 90,
+   "total_time_min": 95.8,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_staraya_4h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Староладожская крепость",
+   "duration_h": 4,
+   "object_count": 7,
+   "objects": [
+    "Староладожская крепость",
+    "Смотровая площадка",
+    "Староладожский музей-заповедник, Дом П.В. Калязина",
+    "Сквер основателей Руси",
+    "Музей сказок",
+    "Староладожский Успенский монастырь",
+    "Парк с выходом к благоустроенной набережной"
+   ],
+   "settlements": [
+    "staraya"
+   ],
+   "settlement_count": 1,
+   "length_m": 1409.5,
+   "travel_time_min": 16.9,
+   "visit_time_min": 210,
+   "total_time_min": 226.9,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_issad_1h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Церковь Троицы Живоначальной",
+   "duration_h": 1,
+   "object_count": 1,
+   "objects": [
+    "Церковь Троицы Живоначальной"
+   ],
+   "settlements": [
+    "issad"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_issad_2h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Церковь Троицы Живоначальной",
+   "duration_h": 2,
+   "object_count": 1,
+   "objects": [
+    "Церковь Троицы Живоначальной"
+   ],
+   "settlements": [
+    "issad"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_walk_issad_4h",
+   "scenario": "project",
+   "mode": "walk",
+   "start": "Церковь Троицы Живоначальной",
+   "duration_h": 4,
+   "object_count": 1,
+   "objects": [
+    "Церковь Троицы Живоначальной"
+   ],
+   "settlements": [
+    "issad"
+   ],
+   "settlement_count": 1,
+   "length_m": 0.0,
+   "travel_time_min": 0.0,
+   "visit_time_min": 30,
+   "total_time_min": 30.0,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "5 км/ч пешком",
+   "network_component_policy": "все компоненты; прямая привязка объектов ≤300 м"
+  },
+  {
+   "id": "project_car_day_8h",
+   "scenario": "project",
+   "mode": "car",
+   "start": "Староладожская крепость",
+   "duration_h": 8,
+   "object_count": 15,
+   "objects": [
+    "Староладожская крепость",
+    "Урочище Победище",
+    "Никольский мужской монастырь",
+    "Смотровая площадка",
+    "Сквер основателей Руси",
+    "Староладожский музей-заповедник, Дом П.В. Калязина",
+    "Музей сказок",
+    "Староладожский Успенский монастырь",
+    "Парк с выходом к благоустроенной набережной",
+    "Алексеевская церковь",
+    "Комфортные дворы",
+    "Староладожская пещера",
+    "Малышева гора",
+    "Ремесленная собода",
+    "Курган Вещего Олега"
+   ],
+   "settlements": [
+    "staraya"
+   ],
+   "settlement_count": 1,
+   "length_m": 6973.4,
+   "travel_time_min": 13.2,
+   "visit_time_min": 450,
+   "total_time_min": 463.1,
+   "solver_status": "ROUTING_SUCCESS",
+   "solver_time_s": 8.0,
+   "visit_time_model_min_per_object": 30,
+   "speed_model": "модельные скорости по классам дорог",
+   "network_component_policy": "главная связная компонента; прямая привязка объектов ≤300 м"
+  }
+ ],
+ "method": "OR-Tools RoutingModel, максимум объектов, затем минимум времени; свободный конец; визит 30 мин.",
+ "limitations": "Недостижимые пары не участвуют; автомобильный расчёт ограничен главной связной компонентой с привязкой ≤300 м; направления движения и запреты поворотов не моделируются; модель не прогнозирует фактический туристический поток."
+}

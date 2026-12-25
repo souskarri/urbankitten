@@ -1,0 +1,723 @@
+[
+  {
+    "path": "Ладожское поселение/сервисы/kindergarten.geojson",
+    "features": 6,
+    "valid_nonempty": 6,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/register_office.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/mfz.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/school.geojson",
+    "features": 4,
+    "valid_nonempty": 4,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/hostel.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/food_industry.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/bakery.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/blocks.geojson",
+    "features": 43,
+    "valid_nonempty": 36,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/bar.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/hotel.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/skateboard.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/convenience.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/clothes.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/beauty.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/public_bath.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/water_works.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/restaurant.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/dentist.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/hospital.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/landfill.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/extra_education.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/woodworking.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/roads.geojson",
+    "features": 6,
+    "valid_nonempty": 6,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/boundary.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/historic.geojson",
+    "features": 22,
+    "valid_nonempty": 22,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/camp.geojson",
+    "features": 7,
+    "valid_nonempty": 7,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/pitch.geojson",
+    "features": 13,
+    "valid_nonempty": 13,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/swimming_pool.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/extra_education.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/beauty.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/monastery.geojson",
+    "features": 4,
+    "valid_nonempty": 4,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/veterinary.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/lake.geojson",
+    "features": 31,
+    "valid_nonempty": 31,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/library.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/park.geojson",
+    "features": 7,
+    "valid_nonempty": 7,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/pier.geojson",
+    "features": 6,
+    "valid_nonempty": 6,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/fuel.geojson",
+    "features": 6,
+    "valid_nonempty": 6,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bar.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bus_stop.geojson",
+    "features": 52,
+    "valid_nonempty": 52,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/convenience.geojson",
+    "features": 35,
+    "valid_nonempty": 35,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/cemetery.geojson",
+    "features": 6,
+    "valid_nonempty": 6,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/cafe.geojson",
+    "features": 25,
+    "valid_nonempty": 25,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/sport_centre.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/mall.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/oopt.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/stadium.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/supermarket.geojson",
+    "features": 7,
+    "valid_nonempty": 7,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/cafe.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/существующие_+_предлагаемые_аттракторы.geojson",
+    "features": 40,
+    "valid_nonempty": 40,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/основные_существующие_аттракторы.geojson",
+    "features": 30,
+    "valid_nonempty": 30,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/public_bath.geojson",
+    "features": 4,
+    "valid_nonempty": 4,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/restaurant.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/emergency.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/railways.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/light_industry.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/construction.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/landuse.geojson",
+    "features": 4,
+    "valid_nonempty": 4,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/river.geojson",
+    "features": 22,
+    "valid_nonempty": 22,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/stadium.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/существующие гостиницы.geojson",
+    "features": 28,
+    "valid_nonempty": 28,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/stable.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/sport_centre.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/books.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/cell_tower.geojson",
+    "features": 70,
+    "valid_nonempty": 70,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/museum.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/reserve.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/sanatorium.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/community_centre.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/religion.geojson",
+    "features": 22,
+    "valid_nonempty": 22,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/hairdresser.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/police.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/farmland.geojson",
+    "features": 70,
+    "valid_nonempty": 70,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/engineering.geojson",
+    "features": 3,
+    "valid_nonempty": 3,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/water.geojson",
+    "features": 53,
+    "valid_nonempty": 53,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/clothes.geojson",
+    "features": 6,
+    "valid_nonempty": 6,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/rehabilitation.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/mall.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/museum.geojson",
+    "features": 6,
+    "valid_nonempty": 6,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/boilerhouse.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/pharmacy.geojson",
+    "features": 7,
+    "valid_nonempty": 7,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/houseware.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/playground.geojson",
+    "features": 30,
+    "valid_nonempty": 30,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/parking.geojson",
+    "features": 30,
+    "valid_nonempty": 30,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/post_office.geojson",
+    "features": 4,
+    "valid_nonempty": 4,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/shop_pets.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/substation.geojson",
+    "features": 21,
+    "valid_nonempty": 21,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/mfz.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/hotel.geojson",
+    "features": 8,
+    "valid_nonempty": 8,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/wastewater_plant.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/beach.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/agricultural_services.geojson",
+    "features": 7,
+    "valid_nonempty": 7,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/outpost.geojson",
+    "features": 19,
+    "valid_nonempty": 19,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сценарии/pier.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/fire_station.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/blocks.geojson",
+    "features": 602,
+    "valid_nonempty": 599,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/roads.geojson",
+    "features": 1662,
+    "valid_nonempty": 1662,
+    "representative_points_outside_boundary": 2,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/polyclinic.geojson",
+    "features": 4,
+    "valid_nonempty": 4,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/building_with_children.geojson",
+    "features": 4911,
+    "valid_nonempty": 4911,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/roads_highway.geojson",
+    "features": 2180,
+    "valid_nonempty": 2180,
+    "representative_points_outside_boundary": 2,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/building.geojson",
+    "features": 4911,
+    "valid_nonempty": 4911,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bakery.geojson",
+    "features": 1,
+    "valid_nonempty": 1,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bank.geojson",
+    "features": 2,
+    "valid_nonempty": 2,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  },
+  {
+    "path": "Ладожское поселение/сервисы/forest.geojson",
+    "features": 320,
+    "valid_nonempty": 320,
+    "representative_points_outside_boundary": 0,
+    "method": "Representative point; пересечение или полное нахождение объекта в границе не проверяется."
+  }
+]

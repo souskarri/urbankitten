@@ -1,0 +1,231 @@
+{
+ "kde": {
+  "scott_factor_m": 2293.3,
+  "grid_cell_m": 250.0,
+  "sensitivity": {
+   "x0.5": {
+    "existing_max_per_km2": 2.12,
+    "project_max_per_km2": 2.5
+   },
+   "x1.0": {
+    "existing_max_per_km2": 0.86,
+    "project_max_per_km2": 1.03
+   },
+   "x2.0": {
+    "existing_max_per_km2": 0.36,
+    "project_max_per_km2": 0.44
+   }
+  },
+  "bandwidth_base_m": 1574.4,
+  "vmax_per_km2": 1.03
+ },
+ "dbscan": {
+  "min_samples": 2,
+  "sensitivity": [
+   {
+    "scenario": "existing",
+    "by_eps": [
+     {
+      "eps_m": 400,
+      "clusters": 4,
+      "noise_objects": 3
+     },
+     {
+      "eps_m": 600,
+      "clusters": 4,
+      "noise_objects": 1
+     },
+     {
+      "eps_m": 800,
+      "clusters": 2,
+      "noise_objects": 1
+     },
+     {
+      "eps_m": 1000,
+      "clusters": 2,
+      "noise_objects": 1
+     },
+     {
+      "eps_m": 1200,
+      "clusters": 2,
+      "noise_objects": 1
+     }
+    ]
+   },
+   {
+    "scenario": "project",
+    "by_eps": [
+     {
+      "eps_m": 400,
+      "clusters": 3,
+      "noise_objects": 8
+     },
+     {
+      "eps_m": 600,
+      "clusters": 4,
+      "noise_objects": 3
+     },
+     {
+      "eps_m": 800,
+      "clusters": 2,
+      "noise_objects": 2
+     },
+     {
+      "eps_m": 1000,
+      "clusters": 2,
+      "noise_objects": 1
+     },
+     {
+      "eps_m": 1200,
+      "clusters": 2,
+      "noise_objects": 1
+     }
+    ]
+   }
+  ],
+  "scenarios": {
+   "existing": {
+    "eps_m": 400,
+    "clusters": 4,
+    "objects_total": 30,
+    "noise_objects": 3,
+    "noise_names": [
+     "Курган Вещего Олега",
+     "Танечкина пещера",
+     "Церковь Троицы Живоначальной"
+    ],
+    "cluster_sizes": [
+     15,
+     7,
+     2,
+     3
+    ]
+   },
+   "project": {
+    "eps_m": 600,
+    "clusters": 4,
+    "objects_total": 40,
+    "noise_objects": 3,
+    "noise_names": [
+     "Церковь Троицы Живоначальной",
+     "Курортное пространство и санаторий",
+     "Гостиница"
+    ],
+    "cluster_sizes": [
+     19,
+     14,
+     2,
+     2
+    ]
+   }
+  }
+ },
+ "attraction_accessibility": {
+  "by_settlement": {
+   "issad": {
+    "low_access_buildings": 454,
+    "buildings": 1354,
+    "share": 0.335
+   },
+   "novaya": {
+    "low_access_buildings": 627,
+    "buildings": 2024,
+    "share": 0.31
+   },
+   "staraya": {
+    "low_access_buildings": 936,
+    "buildings": 1531,
+    "share": 0.611
+   }
+  },
+  "median_net_dist_m": 1447.1,
+  "threshold_low_access_m": 1500
+ },
+ "project_attractor_roles": [
+  {
+   "name": "Общественное пространство \"Гостиный двор\"",
+   "city": "Новая Ладога",
+   "role": "усиление существующего центра",
+   "distance_to_nearest_existing_m": 110.1,
+   "n_existing_within_500m": 8,
+   "distance_to_nearest_cluster_m": 382.4
+  },
+  {
+   "name": "Производственный кластер для малых и средних предприятий, яхтенная марина",
+   "city": "Новая Ладога",
+   "role": "повышение доступности территории",
+   "distance_to_nearest_existing_m": 326.3,
+   "n_existing_within_500m": 1,
+   "distance_to_nearest_cluster_m": 1412.8
+  },
+  {
+   "name": "Курортное пространство и санаторий",
+   "city": "Новая Ладога",
+   "role": "повышение доступности территории",
+   "distance_to_nearest_existing_m": 849.1,
+   "n_existing_within_500m": 0,
+   "distance_to_nearest_cluster_m": 1734.8
+  },
+  {
+   "name": "Многофункциональный гостиничный комплекс",
+   "city": "Новая Ладога",
+   "role": "заполнение пространственного разрыва",
+   "distance_to_nearest_existing_m": 569.3,
+   "n_existing_within_500m": 0,
+   "distance_to_nearest_cluster_m": 864.3
+  },
+  {
+   "name": "Спортивный комплекс",
+   "city": "Новая Ладога",
+   "role": "усиление существующего центра",
+   "distance_to_nearest_existing_m": 292.0,
+   "n_existing_within_500m": 5,
+   "distance_to_nearest_cluster_m": 663.5
+  },
+  {
+   "name": "Гостиница",
+   "city": "Старая Ладога",
+   "role": "заполнение пространственного разрыва",
+   "distance_to_nearest_existing_m": 1079.5,
+   "n_existing_within_500m": 0,
+   "distance_to_nearest_cluster_m": 1137.8
+  },
+  {
+   "name": "Археологический центр",
+   "city": "Старая Ладога",
+   "role": "усиление существующего центра",
+   "distance_to_nearest_existing_m": 435.1,
+   "n_existing_within_500m": 4,
+   "distance_to_nearest_cluster_m": 461.1
+  },
+  {
+   "name": "Многофункциональный центр",
+   "city": "Старая Ладога",
+   "role": "связь между существующими кластерами",
+   "distance_to_nearest_existing_m": 408.7,
+   "n_existing_within_500m": 1,
+   "distance_to_nearest_cluster_m": 689.2
+  },
+  {
+   "name": "Парк с выходом к благоустроенной набережной",
+   "city": "Старая Ладога",
+   "role": "связь между существующими кластерами",
+   "distance_to_nearest_existing_m": 272.9,
+   "n_existing_within_500m": 6,
+   "distance_to_nearest_cluster_m": 396.0
+  },
+  {
+   "name": "Комфортные дворы",
+   "city": "Старая Ладога",
+   "role": "связь между существующими кластерами",
+   "distance_to_nearest_existing_m": 223.8,
+   "n_existing_within_500m": 3,
+   "distance_to_nearest_cluster_m": 243.4
+  }
+ ],
+ "sources": [
+  "web/data/attractions_existing.geojson",
+  "web/data/attractions_proposed.geojson"
+ ],
+ "limitations": "Кластеры и KDE — структура размещения объектов, не посещаемость. DBSCAN чувствителен к eps; роли аттракторов — эвристика на расстояниях."
+}

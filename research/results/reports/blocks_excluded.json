@@ -1,0 +1,110 @@
+[
+  {
+    "source_index_zero_based": 3,
+    "reason": "Too few points in geometry component[32.3097061 60.1063249]",
+    "original_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.30970610000002,
+            60.1063249
+          ],
+          [
+            32.3097061,
+            60.1063249
+          ],
+          [
+            32.3097061,
+            60.1063249
+          ],
+          [
+            32.30970610000002,
+            60.1063249
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "source_index_zero_based": 21,
+    "reason": "Self-intersection[32.2605395 60.0988709]",
+    "original_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.2605395,
+            60.09887089999998
+          ],
+          [
+            32.2605395,
+            60.0988709
+          ],
+          [
+            32.2605395,
+            60.098870899999966
+          ],
+          [
+            32.2605395,
+            60.098870899999966
+          ],
+          [
+            32.2605395,
+            60.098870899999966
+          ],
+          [
+            32.2605395,
+            60.09887089999998
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "source_index_zero_based": 25,
+    "reason": "Too few points in geometry component[32.2605395 60.0988709]",
+    "original_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.260539499999986,
+            60.098870899999966
+          ],
+          [
+            32.26053949999998,
+            60.0988709
+          ],
+          [
+            32.26053949999998,
+            60.0988709
+          ],
+          [
+            32.260539499999986,
+            60.098870899999966
+          ],
+          [
+            32.260539499999986,
+            60.098870899999966
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "source_index_zero_based": 29,
+    "reason": "геометрия отсутствует",
+    "original_geometry": null
+  },
+  {
+    "source_index_zero_based": 30,
+    "reason": "геометрия отсутствует",
+    "original_geometry": null
+  },
+  {
+    "source_index_zero_based": 31,
+    "reason": "геометрия отсутствует",
+    "original_geometry": null
+  }
+]

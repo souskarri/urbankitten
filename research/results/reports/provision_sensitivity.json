@@ -1,0 +1,37 @@
+{
+  "assumptions": "Планарный тест: все пересечения на одном уровне, проектные дороги пригодны для пешеходов, соединители до 2 м; привязка объектов до 100 м; 1000 м — исследовательский порог, не норматив. Разрывы и незаполненные теги влияют на результат. Положение и ёмкость нового детсада не заданы. Разница — условный эффект только добавления дорог, не фактический прогноз. ObjectNat seed=500.",
+  "results": [
+    {
+      "category": "kindergarten",
+      "scenario": "existing",
+      "demand": 663,
+      "within": 303,
+      "outside": 15,
+      "unallocated": 345
+    },
+    {
+      "category": "kindergarten",
+      "scenario": "conditional_project",
+      "demand": 663,
+      "within": 303,
+      "outside": 15,
+      "unallocated": 345
+    },
+    {
+      "category": "school",
+      "scenario": "existing",
+      "demand": 1006,
+      "within": 430,
+      "outside": 24,
+      "unallocated": 552
+    },
+    {
+      "category": "school",
+      "scenario": "conditional_project",
+      "demand": 1006,
+      "within": 430,
+      "outside": 24,
+      "unallocated": 552
+    }
+  ]
+}

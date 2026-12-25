@@ -1,0 +1,373 @@
+{
+ "scenarios": [
+  {
+   "nodes": 13500,
+   "edges": 14307,
+   "components": 53,
+   "largest_component_share": 0.7639,
+   "dead_ends": 917,
+   "avg_degree": 2.12,
+   "total_length_km": 581.68,
+   "attractions": 30,
+   "lodging_records": 28,
+   "attraction_clusters_eps800": 2,
+   "attraction_noise_eps800": 1,
+   "walk_4h_objects": 7,
+   "walk_4h_length_m": 1793.2,
+   "car_8h_objects": 15,
+   "car_8h_length_m": 15112.8,
+   "scenario": "existing",
+   "paired_buildings_attraction": 4160,
+   "mean_building_to_attraction_m": 3811.6,
+   "share_buildings_attraction_15min": 0.458,
+   "coverage_buildings_attraction": 4160,
+   "paired_buildings_social": 4794,
+   "mean_building_to_social_m": 3386.0,
+   "share_buildings_social_15min": 0.521,
+   "coverage_buildings_social": 4794,
+   "paired_attractions_lodging": 30,
+   "mean_attraction_to_lodging_m": 549.4,
+   "share_attractions_lodging_1000m": 0.867,
+   "by_settlement": {
+    "novaya": {
+     "paired_buildings": 2004,
+     "mean_to_attraction_m": 4669.5,
+     "share_15min": 0.623
+    },
+    "staraya": {
+     "paired_buildings": 1528,
+     "mean_to_attraction_m": 2925.4,
+     "share_15min": 0.344
+    },
+    "issad": {
+     "paired_buildings": 626,
+     "mean_to_attraction_m": 3232.9,
+     "share_15min": 0.208
+    }
+   }
+  },
+  {
+   "nodes": 14034,
+   "edges": 14931,
+   "components": 45,
+   "largest_component_share": 0.8801,
+   "dead_ends": 884,
+   "avg_degree": 2.128,
+   "total_length_km": 593.22,
+   "attractions": 30,
+   "lodging_records": 28,
+   "attraction_clusters_eps800": 2,
+   "attraction_noise_eps800": 1,
+   "walk_4h_objects": 7,
+   "walk_4h_length_m": 1793.2,
+   "car_8h_objects": 15,
+   "car_8h_length_m": 15112.8,
+   "scenario": "roads_only",
+   "paired_buildings_attraction": 4160,
+   "mean_building_to_attraction_m": 3699.8,
+   "share_buildings_attraction_15min": 0.46,
+   "coverage_buildings_attraction": 4791,
+   "paired_buildings_social": 4794,
+   "mean_building_to_social_m": 3254.5,
+   "share_buildings_social_15min": 0.554,
+   "coverage_buildings_social": 4794,
+   "paired_attractions_lodging": 30,
+   "mean_attraction_to_lodging_m": 549.4,
+   "share_attractions_lodging_1000m": 0.867,
+   "by_settlement": {
+    "novaya": {
+     "paired_buildings": 2004,
+     "mean_to_attraction_m": 4668.4,
+     "share_15min": 0.623
+    },
+    "staraya": {
+     "paired_buildings": 1528,
+     "mean_to_attraction_m": 2917.5,
+     "share_15min": 0.345
+    },
+    "issad": {
+     "paired_buildings": 626,
+     "mean_to_attraction_m": 2512.6,
+     "share_15min": 0.224
+    }
+   }
+  },
+  {
+   "nodes": 13500,
+   "edges": 14307,
+   "components": 53,
+   "largest_component_share": 0.7639,
+   "dead_ends": 917,
+   "avg_degree": 2.12,
+   "total_length_km": 581.68,
+   "attractions": 40,
+   "lodging_records": 28,
+   "attraction_clusters_eps800": 2,
+   "attraction_noise_eps800": 2,
+   "walk_4h_objects": 7,
+   "walk_4h_length_m": 1712.4,
+   "car_8h_objects": 15,
+   "car_8h_length_m": 6973.4,
+   "scenario": "attractions_only",
+   "paired_buildings_attraction": 4160,
+   "mean_building_to_attraction_m": 3659.3,
+   "share_buildings_attraction_15min": 0.528,
+   "coverage_buildings_attraction": 4160,
+   "paired_buildings_social": 4794,
+   "mean_building_to_social_m": 3386.0,
+   "share_buildings_social_15min": 0.521,
+   "coverage_buildings_social": 4794,
+   "paired_attractions_lodging": 30,
+   "mean_attraction_to_lodging_m": 549.4,
+   "share_attractions_lodging_1000m": 0.867,
+   "by_settlement": {
+    "novaya": {
+     "paired_buildings": 2004,
+     "mean_to_attraction_m": 4455.6,
+     "share_15min": 0.75
+    },
+    "staraya": {
+     "paired_buildings": 1528,
+     "mean_to_attraction_m": 2791.2,
+     "share_15min": 0.37
+    },
+    "issad": {
+     "paired_buildings": 626,
+     "mean_to_attraction_m": 3232.9,
+     "share_15min": 0.208
+    }
+   }
+  },
+  {
+   "nodes": 13500,
+   "edges": 14307,
+   "components": 53,
+   "largest_component_share": 0.7639,
+   "dead_ends": 917,
+   "avg_degree": 2.12,
+   "total_length_km": 581.68,
+   "attractions": 30,
+   "lodging_records": 30,
+   "attraction_clusters_eps800": 2,
+   "attraction_noise_eps800": 1,
+   "walk_4h_objects": 7,
+   "walk_4h_length_m": 1793.2,
+   "car_8h_objects": 15,
+   "car_8h_length_m": 15112.8,
+   "scenario": "lodging_only",
+   "paired_buildings_attraction": 4160,
+   "mean_building_to_attraction_m": 3811.6,
+   "share_buildings_attraction_15min": 0.458,
+   "coverage_buildings_attraction": 4160,
+   "paired_buildings_social": 4794,
+   "mean_building_to_social_m": 3386.0,
+   "share_buildings_social_15min": 0.521,
+   "coverage_buildings_social": 4794,
+   "paired_attractions_lodging": 30,
+   "mean_attraction_to_lodging_m": 480.8,
+   "share_attractions_lodging_1000m": 0.933,
+   "by_settlement": {
+    "novaya": {
+     "paired_buildings": 2004,
+     "mean_to_attraction_m": 4669.5,
+     "share_15min": 0.623
+    },
+    "staraya": {
+     "paired_buildings": 1528,
+     "mean_to_attraction_m": 2925.4,
+     "share_15min": 0.344
+    },
+    "issad": {
+     "paired_buildings": 626,
+     "mean_to_attraction_m": 3232.9,
+     "share_15min": 0.208
+    }
+   }
+  },
+  {
+   "nodes": 14034,
+   "edges": 14931,
+   "components": 45,
+   "largest_component_share": 0.8801,
+   "dead_ends": 884,
+   "avg_degree": 2.128,
+   "total_length_km": 593.22,
+   "attractions": 40,
+   "lodging_records": 30,
+   "attraction_clusters_eps800": 2,
+   "attraction_noise_eps800": 2,
+   "walk_4h_objects": 7,
+   "walk_4h_length_m": 1708.4,
+   "car_8h_objects": 15,
+   "car_8h_length_m": 6973.4,
+   "scenario": "project",
+   "paired_buildings_attraction": 4160,
+   "mean_building_to_attraction_m": 3545.2,
+   "share_buildings_attraction_15min": 0.531,
+   "coverage_buildings_attraction": 4791,
+   "paired_buildings_social": 4794,
+   "mean_building_to_social_m": 3224.9,
+   "share_buildings_social_15min": 0.563,
+   "coverage_buildings_social": 4794,
+   "paired_attractions_lodging": 30,
+   "mean_attraction_to_lodging_m": 480.8,
+   "share_attractions_lodging_1000m": 0.933,
+   "by_settlement": {
+    "novaya": {
+     "paired_buildings": 2004,
+     "mean_to_attraction_m": 4449.7,
+     "share_15min": 0.75
+    },
+    "staraya": {
+     "paired_buildings": 1528,
+     "mean_to_attraction_m": 2783.4,
+     "share_15min": 0.37
+    },
+    "issad": {
+     "paired_buildings": 626,
+     "mean_to_attraction_m": 2512.6,
+     "share_15min": 0.224
+    }
+   }
+  }
+ ],
+ "deltas_vs_existing": [
+  {
+   "scenario": "roads_only",
+   "components": -8,
+   "dead_ends": -33,
+   "attractions": 0,
+   "attraction_clusters_eps800": 0,
+   "mean_building_to_attraction_m": -111.8,
+   "share_buildings_attraction_15min": 0.002,
+   "mean_building_to_social_m": -131.5,
+   "share_buildings_social_15min": 0.033,
+   "mean_attraction_to_lodging_m": 0.0,
+   "walk_4h_objects": 0,
+   "car_8h_objects": 0
+  },
+  {
+   "scenario": "attractions_only",
+   "components": 0,
+   "dead_ends": 0,
+   "attractions": 10,
+   "attraction_clusters_eps800": 0,
+   "mean_building_to_attraction_m": -152.3,
+   "share_buildings_attraction_15min": 0.07,
+   "mean_building_to_social_m": 0.0,
+   "share_buildings_social_15min": 0.0,
+   "mean_attraction_to_lodging_m": 0.0,
+   "walk_4h_objects": 0,
+   "car_8h_objects": 0
+  },
+  {
+   "scenario": "lodging_only",
+   "components": 0,
+   "dead_ends": 0,
+   "attractions": 0,
+   "attraction_clusters_eps800": 0,
+   "mean_building_to_attraction_m": 0.0,
+   "share_buildings_attraction_15min": 0.0,
+   "mean_building_to_social_m": 0.0,
+   "share_buildings_social_15min": 0.0,
+   "mean_attraction_to_lodging_m": -68.6,
+   "walk_4h_objects": 0,
+   "car_8h_objects": 0
+  },
+  {
+   "scenario": "project",
+   "components": -8,
+   "dead_ends": -33,
+   "attractions": 10,
+   "attraction_clusters_eps800": 0,
+   "mean_building_to_attraction_m": -266.4,
+   "share_buildings_attraction_15min": 0.073,
+   "mean_building_to_social_m": -161.1,
+   "share_buildings_social_15min": 0.042,
+   "mean_attraction_to_lodging_m": -68.6,
+   "walk_4h_objects": 0,
+   "car_8h_objects": 0
+  }
+ ],
+ "observations": [
+  {
+   "scenario": "roads_only",
+   "changed_metrics": [
+    "components: -8",
+    "dead_ends: -33",
+    "mean_building_to_attraction_m: -112",
+    "share_buildings_attraction_15min: +0.002",
+    "mean_building_to_social_m: -132",
+    "share_buildings_social_15min: +0.033"
+   ],
+   "unchanged_metrics": [
+    "attractions",
+    "attraction_clusters_eps800",
+    "mean_attraction_to_lodging_m",
+    "walk_4h_objects",
+    "car_8h_objects"
+   ]
+  },
+  {
+   "scenario": "attractions_only",
+   "changed_metrics": [
+    "attractions: +10",
+    "mean_building_to_attraction_m: -152",
+    "share_buildings_attraction_15min: +0.07"
+   ],
+   "unchanged_metrics": [
+    "components",
+    "dead_ends",
+    "attraction_clusters_eps800",
+    "mean_building_to_social_m",
+    "share_buildings_social_15min",
+    "mean_attraction_to_lodging_m",
+    "walk_4h_objects",
+    "car_8h_objects"
+   ]
+  },
+  {
+   "scenario": "lodging_only",
+   "changed_metrics": [
+    "mean_attraction_to_lodging_m: -68.6"
+   ],
+   "unchanged_metrics": [
+    "components",
+    "dead_ends",
+    "attractions",
+    "attraction_clusters_eps800",
+    "mean_building_to_attraction_m",
+    "share_buildings_attraction_15min",
+    "mean_building_to_social_m",
+    "share_buildings_social_15min",
+    "walk_4h_objects",
+    "car_8h_objects"
+   ]
+  },
+  {
+   "scenario": "project",
+   "changed_metrics": [
+    "components: -8",
+    "dead_ends: -33",
+    "attractions: +10",
+    "mean_building_to_attraction_m: -266",
+    "share_buildings_attraction_15min: +0.073",
+    "mean_building_to_social_m: -161",
+    "share_buildings_social_15min: +0.042",
+    "mean_attraction_to_lodging_m: -68.6"
+   ],
+   "unchanged_metrics": [
+    "attraction_clusters_eps800",
+    "walk_4h_objects",
+    "car_8h_objects"
+   ]
+  }
+ ],
+ "paired_sets": {
+  "buildings_attraction": 4160,
+  "buildings_social": 4794,
+  "attractions_lodging": 30
+ },
+ "method": "Проектная пешеходная сеть включает велодорожку, автомобильная — нет. Единый NetworkX-алгоритм; средние по зданиям/аттракторам, достижимым во всех сценариях; 15 минут пешком=1250 м; DBSCAN eps=800,min_samples=2; OR-Tools 4ч пешком из Новой Ладоги и 8ч на автомобиле из Старой Ладоги.",
+ "limitations": "Сценарии изолируют эффекты, не являются новыми градостроительными предложениями. Разрывы OSM ограничивают охват; доступность не равна потоку или обеспеченности."
+}

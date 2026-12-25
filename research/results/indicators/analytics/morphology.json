@@ -1,0 +1,94 @@
+{
+ "by_settlement": [
+  {
+   "settlement": "Новая Ладога",
+   "buildings": 2024,
+   "footprint_median_m2": 122.4,
+   "compactness_median": 0.741,
+   "elongation_median": 0.654,
+   "rectangularity_median": 0.999,
+   "orientation_circular_mean_deg": 117.6,
+   "nn_distance_median_m": 25.6,
+   "local_density_median_per_km2": 445.6,
+   "floors_median": 1.0
+  },
+  {
+   "settlement": "Старая Ладога",
+   "buildings": 1531,
+   "footprint_median_m2": 78.3,
+   "compactness_median": 0.73,
+   "elongation_median": 0.626,
+   "rectangularity_median": 0.999,
+   "orientation_circular_mean_deg": 45.7,
+   "nn_distance_median_m": 24.1,
+   "local_density_median_per_km2": 350.1,
+   "floors_median": 1.0
+  },
+  {
+   "settlement": "Иссад",
+   "buildings": 1354,
+   "footprint_median_m2": 86.9,
+   "compactness_median": 0.749,
+   "elongation_median": 0.67,
+   "rectangularity_median": 0.999,
+   "orientation_circular_mean_deg": 17.2,
+   "nn_distance_median_m": 28.8,
+   "local_density_median_per_km2": 286.5,
+   "floors_median": 1.0
+  }
+ ],
+ "clusters": {
+  "best_k": 2,
+  "silhouette_by_k": {
+   "2": 0.589,
+   "3": 0.295,
+   "4": 0.294,
+   "5": 0.31,
+   "6": 0.311
+  },
+  "profiles_median": {
+   "cluster_0": {
+    "footprint_m2": 93.29,
+    "compactness_ipq": 0.75,
+    "elongation": 0.66,
+    "rectangularity": 1.0,
+    "nn_distance_m": 25.31,
+    "local_density_100m": 381.97,
+    "floors": 1.0
+   },
+   "cluster_1": {
+    "footprint_m2": 594.76,
+    "compactness_ipq": 0.48,
+    "elongation": 0.32,
+    "rectangularity": 0.88,
+    "nn_distance_m": 38.39,
+    "local_density_100m": 254.65,
+    "floors": 1.0
+   }
+  }
+ },
+ "spatial_homogeneity": [
+  {
+   "settlement": "issad",
+   "spatial_homogeneity_5nn": 0.92
+  },
+  {
+   "settlement": "novaya",
+   "spatial_homogeneity_5nn": 0.869
+  },
+  {
+   "settlement": "staraya",
+   "spatial_homogeneity_5nn": 0.88
+  }
+ ],
+ "blocks": [
+  {
+   "settlement": "novaya",
+   "n_blocks": 23,
+   "median_built_ratio": 0.152,
+   "median_density_per_ha": 2.999
+  }
+ ],
+ "method": "momepy 1.0 elongation; IPQ; min-rotated-rect orientation; KMeans (StandardScaler, n_init=10, seed=42); силуэт для выбора k; кварталы исходного слоя.",
+ "limitations": "Модельное население исходного слоя; здания вне кварталов не получают квартальный показатель; тесселяция чувствительна к соседству геометрий."
+}

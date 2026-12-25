@@ -1,0 +1,365 @@
+{
+ "matched_edges": 11063,
+ "node_centrality": {
+  "existing": {
+   "nodes_largest_component": 10313,
+   "closeness_max": 9.715691254667913e-05,
+   "degree_max": 5,
+   "top_closeness": [
+    {
+     "x_m": 461485.0071647,
+     "y_m": 6653903.8490336,
+     "closeness": 9.715691254667913e-05,
+     "degree": 3
+    },
+    {
+     "x_m": 461529.1184215,
+     "y_m": 6653957.6732372,
+     "closeness": 9.714593341158147e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461544.6752192,
+     "y_m": 6653977.2579346,
+     "closeness": 9.714220452966336e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461559.7881414,
+     "y_m": 6653998.1281496,
+     "closeness": 9.71384271116976e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461572.1432006,
+     "y_m": 6654017.5570042,
+     "closeness": 9.713503523338785e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461584.4138108,
+     "y_m": 6654039.0583752,
+     "closeness": 9.71313747959811e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461594.5136326,
+     "y_m": 6654058.2100867,
+     "closeness": 9.712819998259285e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461606.4129282,
+     "y_m": 6654083.1569197,
+     "closeness": 9.712418059635627e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461488.0799403,
+     "y_m": 6653900.2194853,
+     "closeness": 9.711608716610017e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461630.0839824,
+     "y_m": 6654140.6590152,
+     "closeness": 9.711545034296593e-05,
+     "degree": 3
+    }
+   ]
+  },
+  "project": {
+   "nodes_largest_component": 10337,
+   "closeness_max": 9.71463298414003e-05,
+   "degree_max": 6,
+   "top_closeness": [
+    {
+     "x_m": 461485.0071647,
+     "y_m": 6653903.8490336,
+     "closeness": 9.71463298414003e-05,
+     "degree": 3
+    },
+    {
+     "x_m": 461529.1184215,
+     "y_m": 6653957.6732372,
+     "closeness": 9.713690323515097e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461544.6752192,
+     "y_m": 6653977.2579346,
+     "closeness": 9.713373164652377e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461559.7881414,
+     "y_m": 6653998.1281496,
+     "closeness": 9.71305281265126e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461572.1432006,
+     "y_m": 6654017.5570042,
+     "closeness": 9.712764902475016e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461584.4138108,
+     "y_m": 6654039.0583752,
+     "closeness": 9.712453989348184e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461594.5136326,
+     "y_m": 6654058.2100867,
+     "closeness": 9.712184711948271e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461606.4129282,
+     "y_m": 6654083.1569197,
+     "closeness": 9.711844291509326e-05,
+     "degree": 2
+    },
+    {
+     "x_m": 461630.0839824,
+     "y_m": 6654140.6590152,
+     "closeness": 9.711109561438575e-05,
+     "degree": 3
+    },
+    {
+     "x_m": 461488.0799403,
+     "y_m": 6653900.2194853,
+     "closeness": 9.710550396362642e-05,
+     "degree": 2
+    }
+   ]
+  }
+ },
+ "mean_delta": 0.0001364240212670029,
+ "median_delta": -4.5034550507147683e-07,
+ "top_absolute_changes": [
+  {
+   "betweenness_existing": 0.3422335628394104,
+   "betweenness_project": 0.32582666166795665,
+   "delta": -0.01640690117145377,
+   "highway": "junction",
+   "length_m": 0.0,
+   "geometry_center": [
+    461417.9623983,
+    6664407.9604119
+   ]
+  },
+  {
+   "betweenness_existing": 0.34257800378200154,
+   "betweenness_project": 0.3261757449690402,
+   "delta": -0.016402258812961312,
+   "highway": "junction",
+   "length_m": 0.0,
+   "geometry_center": [
+    461423.2529674,
+    6664375.5384401
+   ]
+  },
+  {
+   "betweenness_existing": 0.19238569142746315,
+   "betweenness_project": 0.2044439338235294,
+   "delta": 0.01205824239606626,
+   "highway": "secondary",
+   "length_m": 39.16766808247858,
+   "geometry_center": [
+    462500.5717672,
+    6652833.1281889
+   ]
+  },
+  {
+   "betweenness_existing": 0.19246205876648564,
+   "betweenness_project": 0.20451697948916409,
+   "delta": 0.012054920722678442,
+   "highway": "secondary",
+   "length_m": 43.18415340232581,
+   "geometry_center": [
+    462486.68097275,
+    6652794.449477451
+   ]
+  },
+  {
+   "betweenness_existing": 1.1291475950349108,
+   "betweenness_project": 1.141199539231811,
+   "delta": 0.012051944196900255,
+   "highway": "junction",
+   "length_m": 0.0,
+   "geometry_center": [
+    460728.6978731,
+    6651313.841624
+   ]
+  },
+  {
+   "betweenness_existing": 0.19253842610550814,
+   "betweenness_project": 0.20459002515479877,
+   "delta": 0.012051599049290623,
+   "highway": "secondary",
+   "length_m": 7.320834411187283,
+   "geometry_center": [
+    462479.6951576,
+    6652770.18496335
+   ]
+  },
+  {
+   "betweenness_existing": 0.19261479344453064,
+   "betweenness_project": 0.20466307082043345,
+   "delta": 0.012048277375902805,
+   "highway": "secondary",
+   "length_m": 38.534477520067895,
+   "geometry_center": [
+    462476.29173249996,
+    6652747.532380151
+   ]
+  },
+  {
+   "betweenness_existing": 0.19269116078355314,
+   "betweenness_project": 0.20473611648606813,
+   "delta": 0.012044955702514987,
+   "highway": "secondary",
+   "length_m": 464.6904323817781,
+   "geometry_center": [
+    462471.3553788,
+    6652496.0966122
+   ]
+  },
+  {
+   "betweenness_existing": 0.1939130382079131,
+   "betweenness_project": 0.20590484713622292,
+   "delta": 0.01199180892830981,
+   "highway": "secondary",
+   "length_m": 12.961164833429898,
+   "geometry_center": [
+    462468.41289745003,
+    6652257.3039683495
+   ]
+  },
+  {
+   "betweenness_existing": 1.1293199670287044,
+   "betweenness_project": 1.1411631071013932,
+   "delta": 0.01184314007268883,
+   "highway": "junction",
+   "length_m": 0.0,
+   "geometry_center": [
+    460727.6177002,
+    6651356.499024
+   ]
+  },
+  {
+   "betweenness_existing": 0.19185112005430566,
+   "betweenness_project": 0.20298797890866874,
+   "delta": 0.01113685885436308,
+   "highway": "secondary",
+   "length_m": 71.01407304899642,
+   "geometry_center": [
+    462636.1132017,
+    6653121.13977325
+   ]
+  },
+  {
+   "betweenness_existing": 0.19192748739332816,
+   "betweenness_project": 0.20306126644736844,
+   "delta": 0.011133779054040283,
+   "highway": "secondary",
+   "length_m": 263.4167270401073,
+   "geometry_center": [
+    462563.1429064,
+    6652970.87152575
+   ]
+  },
+  {
+   "betweenness_existing": 0.25119326997672614,
+   "betweenness_project": 0.2622201528637771,
+   "delta": 0.011026882887050948,
+   "highway": "secondary",
+   "length_m": 19.023833999247792,
+   "geometry_center": [
+    461962.445833,
+    6651126.348931801
+   ]
+  },
+  {
+   "betweenness_existing": 0.2512580003878976,
+   "betweenness_project": 0.2622825561145511,
+   "delta": 0.011024555726653507,
+   "highway": "secondary",
+   "length_m": 36.594218687052624,
+   "geometry_center": [
+    461952.75485385006,
+    6651100.33126205
+   ]
+  },
+  {
+   "betweenness_existing": 0.251322730799069,
+   "betweenness_project": 0.2623449593653251,
+   "delta": 0.011022228566256065,
+   "highway": "secondary",
+   "length_m": 30.586376409595445,
+   "geometry_center": [
+    461943.0340813,
+    6651068.188265201
+   ]
+  },
+  {
+   "betweenness_existing": 0.25138746121024047,
+   "betweenness_project": 0.2624076044891641,
+   "delta": 0.011020143278923644,
+   "highway": "secondary",
+   "length_m": 43.1340356419318,
+   "geometry_center": [
+    461936.32074929995,
+    6651032.0381698
+   ]
+  },
+  {
+   "betweenness_existing": 0.25145243405740886,
+   "betweenness_project": 0.2624702496130031,
+   "delta": 0.011017815555594224,
+   "highway": "secondary",
+   "length_m": 322.6467446816845,
+   "geometry_center": [
+    461930.18239775,
+    6650849.3509697
+   ]
+  },
+  {
+   "betweenness_existing": 0.25314475853374707,
+   "betweenness_project": 0.264117526122291,
+   "delta": 0.01097276758854393,
+   "highway": "secondary",
+   "length_m": 173.97413110180494,
+   "geometry_center": [
+    461926.38867034996,
+    6650601.07842995
+   ]
+  },
+  {
+   "betweenness_existing": 0.2532805226920093,
+   "betweenness_project": 0.2642466863390093,
+   "delta": 0.010966163646999982,
+   "highway": "secondary",
+   "length_m": 9.280183956866049,
+   "geometry_center": [
+    461925.89559140004,
+    6650509.45491545
+   ]
+  },
+  {
+   "betweenness_existing": 0.019718940918347555,
+   "betweenness_project": 0.030002388496517027,
+   "delta": 0.010283447578169472,
+   "highway": "junction",
+   "length_m": 0.0,
+   "geometry_center": [
+    463353.9847864,
+    6659266.1781179
+   ]
+  }
+ ],
+ "method": "одинаковые k=800 и seed=42; сопоставление ребер по координатам концов",
+ "limitations": "Выборочная центральность, изменения приближенные; не фактический поток."
+}

@@ -1,0 +1,24 @@
+{
+  "existing": {
+    "sources_total": 30,
+    "attached": 30,
+    "excluded_names": [],
+    "coverage_features": 30,
+    "speed_kmh": 5,
+    "cutoff_minutes": 15,
+    "max_snap_m": 300,
+    "method": "ObjectNat get_graph_coverage radius; source approach in graph; nearest-source Voronoi; residual-radius geometry",
+    "graph": "data\\processed\\walk_graph_planar_sensitivity.graphml"
+  },
+  "project": {
+    "sources_total": 40,
+    "attached": 40,
+    "excluded_names": [],
+    "coverage_features": 40,
+    "speed_kmh": 5,
+    "cutoff_minutes": 15,
+    "max_snap_m": 300,
+    "method": "ObjectNat get_graph_coverage radius; source approach in graph; nearest-source Voronoi; residual-radius geometry",
+    "graph": "data\\scenarios\\walk_graph_connected_sensitivity.graphml"
+  }
+}

@@ -1,0 +1,6 @@
+nodes,edges,components,largest_component_share,dead_ends,avg_degree,total_length_km,attractions,lodging_records,attraction_clusters_eps800,attraction_noise_eps800,walk_4h_objects,walk_4h_length_m,car_8h_objects,car_8h_length_m,scenario,paired_buildings_attraction,mean_building_to_attraction_m,share_buildings_attraction_15min,coverage_buildings_attraction,paired_buildings_social,mean_building_to_social_m,share_buildings_social_15min,coverage_buildings_social,paired_attractions_lodging,mean_attraction_to_lodging_m,share_attractions_lodging_1000m
+13500,14307,53,0.7639,917,2.12,581.68,30,28,2,1,7,1793.2,15,15112.8,existing,4160,3811.6,0.458,4160,4794,3386.0,0.521,4794,30,549.4,0.867
+14034,14931,45,0.8801,884,2.128,593.22,30,28,2,1,7,1793.2,15,15112.8,roads_only,4160,3699.8,0.46,4791,4794,3254.5,0.554,4794,30,549.4,0.867
+13500,14307,53,0.7639,917,2.12,581.68,40,28,2,2,7,1712.4,15,6973.4,attractions_only,4160,3659.3,0.528,4160,4794,3386.0,0.521,4794,30,549.4,0.867
+13500,14307,53,0.7639,917,2.12,581.68,30,30,2,1,7,1793.2,15,15112.8,lodging_only,4160,3811.6,0.458,4160,4794,3386.0,0.521,4794,30,480.8,0.933
+14034,14931,45,0.8801,884,2.128,593.22,40,30,2,2,7,1708.4,15,6973.4,project,4160,3545.2,0.531,4791,4794,3224.9,0.563,4794,30,480.8,0.933

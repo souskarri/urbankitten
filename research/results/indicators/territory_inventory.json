@@ -1,0 +1,302 @@
+[
+  {
+    "id": "social_layer.kindergarten",
+    "name": "Количество записей слоя kindergarten",
+    "unit": "записей",
+    "existing": 6,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/kindergarten.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.school",
+    "name": "Количество записей слоя school",
+    "unit": "записей",
+    "existing": 4,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/school.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.hospital",
+    "name": "Количество записей слоя hospital",
+    "unit": "записей",
+    "existing": 1,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/hospital.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.polyclinic",
+    "name": "Количество записей слоя polyclinic",
+    "unit": "записей",
+    "existing": 4,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/polyclinic.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.dentist",
+    "name": "Количество записей слоя dentist",
+    "unit": "записей",
+    "existing": 1,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/dentist.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.extra_education",
+    "name": "Количество записей слоя extra_education",
+    "unit": "записей",
+    "existing": 1,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": 1,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/extra_education.geojson",
+      "сценарии": "Ладожское поселение/сценарии/extra_education.geojson"
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.library",
+    "name": "Количество записей слоя library",
+    "unit": "записей",
+    "existing": 2,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/library.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.community_centre",
+    "name": "Количество записей слоя community_centre",
+    "unit": "записей",
+    "existing": 3,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/community_centre.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.sport_centre",
+    "name": "Количество записей слоя sport_centre",
+    "unit": "записей",
+    "existing": 1,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": 1,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/sport_centre.geojson",
+      "сценарии": "Ладожское поселение/сценарии/sport_centre.geojson"
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.pitch",
+    "name": "Количество записей слоя pitch",
+    "unit": "записей",
+    "existing": 13,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": null,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/pitch.geojson",
+      "сценарии": null
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.stadium",
+    "name": "Количество записей слоя stadium",
+    "unit": "записей",
+    "existing": 2,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": 1,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/stadium.geojson",
+      "сценарии": "Ладожское поселение/сценарии/stadium.geojson"
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "social_layer.museum",
+    "name": "Количество записей слоя museum",
+    "unit": "записей",
+    "existing": 6,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "scenario_layer_records": 3,
+    "source": {
+      "сервисы": "Ладожское поселение/сервисы/museum.geojson",
+      "сценарии": "Ладожское поселение/сценарии/museum.geojson"
+    },
+    "method": "Подсчёт записей по исходным слоям; предлагаемые записи не суммируются без проверки дублей и статуса",
+    "reliability": "предварительная инвентаризация",
+    "limitations": "Отсутствие слоя не означает отсутствие объектов; корректность категории, дубли и работоспособность не проверены."
+  },
+  {
+    "id": "lodging.Новоладожское.beds",
+    "name": "Указанные места",
+    "unit": "мест",
+    "settlement": "Новоладожское",
+    "existing": 500,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "known_records": 12,
+    "total_records": 12,
+    "source": "сервисы/существующие гостиницы.geojson",
+    "method": "Сумма непустых исходных значений",
+    "reliability": "смешанные источники и модельные значения",
+    "limitations": "Возможны дубли, закрытые объекты, модельные оценки, отсутствующие значения; не измерение фактически доступной вместимости."
+  },
+  {
+    "id": "lodging.Новоладожское.rooms",
+    "name": "Указанные номера",
+    "unit": "номеров",
+    "settlement": "Новоладожское",
+    "existing": 94,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "known_records": 6,
+    "total_records": 12,
+    "source": "сервисы/существующие гостиницы.geojson",
+    "method": "Сумма непустых исходных значений",
+    "reliability": "смешанные источники и модельные значения",
+    "limitations": "Возможны дубли, закрытые объекты, модельные оценки, отсутствующие значения; не измерение фактически доступной вместимости."
+  },
+  {
+    "id": "lodging.Иссадское.beds",
+    "name": "Указанные места",
+    "unit": "мест",
+    "settlement": "Иссадское",
+    "existing": 82,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "known_records": 5,
+    "total_records": 5,
+    "source": "сервисы/существующие гостиницы.geojson",
+    "method": "Сумма непустых исходных значений",
+    "reliability": "смешанные источники и модельные значения",
+    "limitations": "Возможны дубли, закрытые объекты, модельные оценки, отсутствующие значения; не измерение фактически доступной вместимости."
+  },
+  {
+    "id": "lodging.Иссадское.rooms",
+    "name": "Указанные номера",
+    "unit": "номеров",
+    "settlement": "Иссадское",
+    "existing": 21,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "known_records": 2,
+    "total_records": 5,
+    "source": "сервисы/существующие гостиницы.geojson",
+    "method": "Сумма непустых исходных значений",
+    "reliability": "смешанные источники и модельные значения",
+    "limitations": "Возможны дубли, закрытые объекты, модельные оценки, отсутствующие значения; не измерение фактически доступной вместимости."
+  },
+  {
+    "id": "lodging.Староладожское.beds",
+    "name": "Указанные места",
+    "unit": "мест",
+    "settlement": "Староладожское",
+    "existing": 252,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "known_records": 11,
+    "total_records": 11,
+    "source": "сервисы/существующие гостиницы.geojson",
+    "method": "Сумма непустых исходных значений",
+    "reliability": "смешанные источники и модельные значения",
+    "limitations": "Возможны дубли, закрытые объекты, модельные оценки, отсутствующие значения; не измерение фактически доступной вместимости."
+  },
+  {
+    "id": "lodging.Староладожское.rooms",
+    "name": "Указанные номера",
+    "unit": "номеров",
+    "settlement": "Староладожское",
+    "existing": 55,
+    "project": null,
+    "absolute_change": null,
+    "relative_change": null,
+    "known_records": 4,
+    "total_records": 11,
+    "source": "сервисы/существующие гостиницы.geojson",
+    "method": "Сумма непустых исходных значений",
+    "reliability": "смешанные источники и модельные значения",
+    "limitations": "Возможны дубли, закрытые объекты, модельные оценки, отсутствующие значения; не измерение фактически доступной вместимости."
+  }
+]

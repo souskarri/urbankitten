@@ -1,0 +1,180 @@
+{
+  "near_kindergarten_existing": {
+    "status": "ok",
+    "population": 4102,
+    "attached_objects": 6,
+    "records": 6
+  },
+  "near_kindergarten_project": {
+    "status": "ok",
+    "population": 4102,
+    "attached_objects": 6,
+    "records": 6
+  },
+  "near_school_existing": {
+    "status": "ok",
+    "population": 4318,
+    "attached_objects": 4,
+    "records": 4
+  },
+  "near_school_project": {
+    "status": "ok",
+    "population": 4318,
+    "attached_objects": 4,
+    "records": 4
+  },
+  "near_polyclinic_existing": {
+    "status": "ok",
+    "population": 2982,
+    "attached_objects": 4,
+    "records": 4
+  },
+  "near_polyclinic_project": {
+    "status": "ok",
+    "population": 2982,
+    "attached_objects": 4,
+    "records": 4
+  },
+  "near_hospital_existing": {
+    "status": "ok",
+    "population": 2,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_hospital_project": {
+    "status": "ok",
+    "population": 2,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_emergency_existing": {
+    "status": "ok",
+    "population": 1255,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_emergency_project": {
+    "status": "ok",
+    "population": 1255,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_dentist_existing": {
+    "status": "ok",
+    "population": 2498,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_dentist_project": {
+    "status": "ok",
+    "population": 2504,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_extra_education_existing": {
+    "status": "ok",
+    "population": 1443,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_extra_education_project": {
+    "status": "ok",
+    "population": 1881,
+    "attached_objects": 2,
+    "records": 2
+  },
+  "near_library_existing": {
+    "status": "ok",
+    "population": 1960,
+    "attached_objects": 2,
+    "records": 2
+  },
+  "near_library_project": {
+    "status": "ok",
+    "population": 1960,
+    "attached_objects": 2,
+    "records": 2
+  },
+  "near_community_centre_existing": {
+    "status": "ok",
+    "population": 2775,
+    "attached_objects": 3,
+    "records": 3
+  },
+  "near_community_centre_project": {
+    "status": "ok",
+    "population": 2775,
+    "attached_objects": 3,
+    "records": 3
+  },
+  "near_sport_centre_existing": {
+    "status": "ok",
+    "population": 625,
+    "attached_objects": 1,
+    "records": 1
+  },
+  "near_sport_centre_project": {
+    "status": "ok",
+    "population": 1671,
+    "attached_objects": 2,
+    "records": 2
+  },
+  "near_stadium_existing": {
+    "status": "ok",
+    "population": 663,
+    "attached_objects": 2,
+    "records": 2
+  },
+  "near_stadium_project": {
+    "status": "ok",
+    "population": 2622,
+    "attached_objects": 3,
+    "records": 3
+  },
+  "near_pitch_existing": {
+    "status": "ok",
+    "population": 5495,
+    "attached_objects": 13,
+    "records": 13
+  },
+  "near_pitch_project": {
+    "status": "ok",
+    "population": 5495,
+    "attached_objects": 13,
+    "records": 13
+  },
+  "near_playground_existing": {
+    "status": "ok",
+    "population": 7247,
+    "attached_objects": 30,
+    "records": 30
+  },
+  "near_playground_project": {
+    "status": "ok",
+    "population": 7247,
+    "attached_objects": 30,
+    "records": 30
+  },
+  "near_museum_existing": {
+    "status": "ok",
+    "population": 4164,
+    "attached_objects": 6,
+    "records": 6
+  },
+  "near_museum_project": {
+    "status": "ok",
+    "population": 4496,
+    "attached_objects": 8,
+    "records": 9
+  },
+  "near_swimming_pool_existing": {
+    "status": "no_source",
+    "population": null
+  },
+  "near_swimming_pool_project": {
+    "status": "ok",
+    "population": 2190,
+    "attached_objects": 2,
+    "records": 2
+  }
+}

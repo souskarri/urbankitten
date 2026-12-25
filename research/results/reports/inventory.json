@@ -1,0 +1,3372 @@
+[
+  {
+    "path": "Ладожское поселение/сервисы/kindergarten.geojson",
+    "bytes": 1406,
+    "sha256": "9449c3b9c49c447cdf0976e57dde4e04bdc280f85d3c788899a20449f0987fac",
+    "scenario": "existing_or_context",
+    "count": 6,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 6
+    },
+    "attributes": {
+      "service_id": 6,
+      "service_name": 6,
+      "capacity": 6
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28658493371184,
+      59.990663587483645,
+      32.3487874,
+      60.10298376544744
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/register_office.geojson",
+    "bytes": 360,
+    "sha256": "3060b983cb8cfcb2a723e68476e061d284c8d937f6dfb6c68a4fa92f3d77eb88",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.313115257994056,
+      60.1042769339211,
+      32.313115257994056,
+      60.1042769339211
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/mfz.geojson",
+    "bytes": 488,
+    "sha256": "9470cbd75f928eb1bb3dc17adef33a8362fb5690ea40cb2db38884b7ef581ab4",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31461758824763,
+      60.11111321627053,
+      32.31461758824763,
+      60.11111321627053
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/school.geojson",
+    "bytes": 927,
+    "sha256": "86b65154d1dde7889ae76fd5483493ad5fd7de0c7e57803e1c8a67ee992f9ebc",
+    "scenario": "existing_or_context",
+    "count": 4,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 4
+    },
+    "attributes": {
+      "service_id": 4,
+      "service_name": 4,
+      "capacity": 4
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.286867289796454,
+      60.00480596541724,
+      32.3524137,
+      60.105980906459386
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/hostel.geojson",
+    "bytes": 352,
+    "sha256": "4e30ed042c211023d775e6cdea554bab0614f3ee5713cbc8d157fb107263daa9",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31749418102284,
+      60.10739548765396,
+      32.31749418102284,
+      60.10739548765396
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/food_industry.geojson",
+    "bytes": 2045,
+    "sha256": "c11330a85c4c53a7dd0bc9367ed111d4714234c713baf7c8f4e5008cd4c42f10",
+    "scenario": "existing_or_context",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "service_id": 3,
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2847801,
+      59.9931653,
+      32.3137927,
+      60.1089135
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/bakery.geojson",
+    "bytes": 562,
+    "sha256": "fd0577124c55bfbb03d9c91613b20cb63924da7d6933048b947557d1ff783b47",
+    "scenario": "project",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31616994096157,
+      60.1040546986305,
+      32.318841264116756,
+      60.10817088839793
+    ]
+  },
+  {
+    "path": "Ладожское поселение/Ладожское_таблица_методы_из_блокнотов.xlsx",
+    "bytes": 7926,
+    "sha256": "9c8fd6c24f64a12e73550cdde716d2a082a63778c2ba0c773155568d7db98946",
+    "scenario": "existing_or_context"
+  },
+  {
+    "path": "Ладожское поселение/сценарии/blocks.geojson",
+    "bytes": 21282,
+    "sha256": "171d8827ba82097b6a5d2b7c9c3c29948cc504fbac5a6d14b7b3fc0e180697e6",
+    "scenario": "project",
+    "count": 43,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 40,
+      "null": 3
+    },
+    "attributes": {},
+    "null_or_empty": {},
+    "duplicate_geometries": 2,
+    "bbox": [
+      32.26053949999982,
+      60.0983784468332,
+      32.3258437,
+      60.11993900813338
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/bar.geojson",
+    "bytes": 733,
+    "sha256": "efc0845423b20b44a21f1ec61c25095cb0d052a5c4fdefd1b7baa001b83f4334",
+    "scenario": "project",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30978422110815,
+      60.10682142982062,
+      32.32345007295889,
+      60.11276625662041
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/hotel.geojson",
+    "bytes": 359,
+    "sha256": "1db16aaaac25cf6a6fc28b4e26784942f631f4c0041e159efd9ac0b504c89fa5",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.295315054359214,
+      60.103817770391444,
+      32.295315054359214,
+      60.103817770391444
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/skateboard.geojson",
+    "bytes": 551,
+    "sha256": "6b630ee8dd8449aab46565980b3299eed19baca51af24cea04c53462ed918d65",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31753895627327,
+      60.10685490562323,
+      32.31833470596873,
+      60.10723167010663
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/convenience.geojson",
+    "bytes": 391,
+    "sha256": "e6d14b314d14cdce16077d13e6e4a93b2d41f4ad719f11d5228c51efdde86aad",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31955721306159,
+      60.109327351914715,
+      32.31955721306159,
+      60.109327351914715
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/clothes.geojson",
+    "bytes": 368,
+    "sha256": "3000671b3defe49d710ea91a2b4c18ed90d74dfb20cfaf52a8c61d011e2f9125",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.310703885510414,
+      60.11145519029611,
+      32.310703885510414,
+      60.11145519029611
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/beauty.geojson",
+    "bytes": 367,
+    "sha256": "b57370d65b313dc9f0a2d41aac1224ee57cd272d2033b54e3d2aaf34cd5b58e0",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31671427690753,
+      60.10669357395018,
+      32.31671427690753,
+      60.10669357395018
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/public_bath.geojson",
+    "bytes": 380,
+    "sha256": "ef98e9583f4b824dd91fcbe4e263cd9fead78f286fd264e3a48e3b8565102f5b",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31761936024996,
+      60.11232912391704,
+      32.31761936024996,
+      60.11232912391704
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/water_works.geojson",
+    "bytes": 393,
+    "sha256": "1318a4614ce20e0bb84c16b0917d19cfc04479e188697ca2414adf77d5d20e59",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.310567022614116,
+      60.08191503382758,
+      32.310567022614116,
+      60.08191503382758
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/restaurant.geojson",
+    "bytes": 550,
+    "sha256": "8eb2c262cdd2fcbcc764aee43977942d2131f2fb05d744348e5e703c479b5703",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2946447,
+      59.9993335,
+      32.3184031061305,
+      60.12075797818832
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/dentist.geojson",
+    "bytes": 391,
+    "sha256": "7a0121a986f411480fd6b01d467c2a2d12ecd496147b5c78b99b3bc01fb9c90f",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.303479430509434,
+      60.100285238450255,
+      32.303479430509434,
+      60.100285238450255
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/hospital.geojson",
+    "bytes": 378,
+    "sha256": "8f71bf4aec84fd1e6bfa1b01110887ce65fbc9c069f89982b0766c1f1cf85168",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29384785014477,
+      60.09602998667783,
+      32.29384785014477,
+      60.09602998667783
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/landfill.geojson",
+    "bytes": 779,
+    "sha256": "03c97dbedf925e64bd5642de217235dcad63bbfa682ee91dc29f851dfd2b3cd3",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2603188,
+      60.0795812,
+      32.2646258,
+      60.0817861
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/extra_education.geojson",
+    "bytes": 477,
+    "sha256": "fc554815addf9012f66b30a18cb4f3db289aba76e823bf15f395c56fbd146ffd",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.3116158162453,
+      60.10746549333099,
+      32.3116158162453,
+      60.10746549333099
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/woodworking.geojson",
+    "bytes": 1219,
+    "sha256": "84a1ad7ceb46298e3b38fc5404999108fe8c4f81df7f2cceee0fbd46765cf76b",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "service_id": 2,
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2878904,
+      59.9927264,
+      32.2936457,
+      60.0921118
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/roads.geojson",
+    "bytes": 2215,
+    "sha256": "eb942e98ace2ddc2afabd4757103041413e763caec77ab56e349c0f940ff3c0c",
+    "scenario": "project",
+    "count": 6,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiLineString": 6
+    },
+    "attributes": {
+      "highway_type": 6,
+      "highway_type_id": 6
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28637711219741,
+      60.100340719212824,
+      32.32276226855293,
+      60.11288260667439
+    ]
+  },
+  {
+    "path": "Ладожское поселение/boundary.geojson",
+    "bytes": 5997,
+    "sha256": "4c84d6ea23babeb9ae317659d3191f57910e73c313965263b6380c0ab3dd388f",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 1
+    },
+    "attributes": {
+      "name": 1,
+      "population": 1
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.3887775,
+      59.9212986,
+      32.5234135,
+      60.9476748
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/historic.geojson",
+    "bytes": 11910,
+    "sha256": "7d74ea41f6a2b59732ef83673c4e7b6ad2bdf6761c3565c7ed4478efa3ca8fb3",
+    "scenario": "existing_or_context",
+    "count": 22,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 22
+    },
+    "attributes": {
+      "service_id": 22,
+      "service_name": 22,
+      "capacity": 22
+    },
+    "null_or_empty": {
+      "capacity": 22
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.291391030626066,
+      59.990920788076714,
+      32.34890956443993,
+      60.115243349812474
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/camp.geojson",
+    "bytes": 1586,
+    "sha256": "629ed1f13eb25fb291feccad16a167abd60bdabc2ccdf8511d0abcd9467811eb",
+    "scenario": "existing_or_context",
+    "count": 7,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 7
+    },
+    "attributes": {
+      "service_id": 7,
+      "service_name": 7,
+      "capacity": 6
+    },
+    "null_or_empty": {
+      "capacity": 6
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.800342881172135,
+      60.009528969516396,
+      32.33501722551642,
+      60.227448425721605
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/pitch.geojson",
+    "bytes": 3115,
+    "sha256": "114b91791914da31154d34a057ed32dd85fc469e6408e1cc237e2a4984f4d4a6",
+    "scenario": "existing_or_context",
+    "count": 13,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 13
+    },
+    "attributes": {
+      "service_id": 13,
+      "service_name": 13,
+      "capacity": 13
+    },
+    "null_or_empty": {
+      "service_id": 13,
+      "capacity": 13
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28692804813478,
+      60.00283897486591,
+      32.34758285480475,
+      60.108557599202044
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/swimming_pool.geojson",
+    "bytes": 565,
+    "sha256": "f8ab448d1602793b4d7f5350e288243719f36b4251b8f985c228d380adf796b8",
+    "scenario": "project",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29296471113801,
+      60.10453774635484,
+      32.32283384091257,
+      60.113672480217936
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/extra_education.geojson",
+    "bytes": 481,
+    "sha256": "bd0a546903fa1a2f60d015bb16ff197a1b085d8d457f47abf8ee837b9049df53",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.317862211158,
+      60.107518091341134,
+      32.317862211158,
+      60.107518091341134
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/beauty.geojson",
+    "bytes": 582,
+    "sha256": "9360de417b3601623a012419efc95bbdad52afeabb2b43605092926761a5601e",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30893521826763,
+      60.10290105445136,
+      32.31184630846987,
+      60.1034068781989
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/monastery.geojson",
+    "bytes": 988,
+    "sha256": "52ce83f6408438bafec4b1519502cbdb7cdda181b8058399933f2842a086f3ea",
+    "scenario": "existing_or_context",
+    "count": 4,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 4
+    },
+    "attributes": {
+      "service_id": 4,
+      "service_name": 4,
+      "capacity": 4
+    },
+    "null_or_empty": {
+      "service_id": 4,
+      "capacity": 4
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29422632513328,
+      59.99187509088017,
+      32.32308605441446,
+      60.110952872003146
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/veterinary.geojson",
+    "bytes": 382,
+    "sha256": "ba5e7fab20e20e68987b2d4d655b82b7f5018bbdee70fa0560159d15e94a3080",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.295263237373,
+      60.09997138881928,
+      32.295263237373,
+      60.09997138881928
+    ]
+  },
+  {
+    "path": "Ладожское поселение/lake.geojson",
+    "bytes": 159865,
+    "sha256": "5e8007ba0b560d1b61bdb3169bd8294971e91018ac1a9688fae53689ffc19f43",
+    "scenario": "existing_or_context",
+    "count": 31,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 31
+    },
+    "attributes": {
+      "water": 31,
+      "name": 31
+    },
+    "null_or_empty": {
+      "water": 24,
+      "name": 26
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.3887775,
+      60.0134407,
+      32.429263375065716,
+      60.9476748
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/library.geojson",
+    "bytes": 568,
+    "sha256": "805536fd3a9af352d4853e2f897abf54599d87218e3c200b139456745785eee1",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31765645504607,
+      60.06322798520296,
+      32.3489297400765,
+      60.10672568437545
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/park.geojson",
+    "bytes": 4088,
+    "sha256": "8b798533938d911c90644774be822957146b22faa4e0fd63c58951f32937e63e",
+    "scenario": "existing_or_context",
+    "count": 7,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 7
+    },
+    "attributes": {
+      "service_id": 7,
+      "service_name": 7,
+      "capacity": 7
+    },
+    "null_or_empty": {
+      "service_id": 7,
+      "capacity": 7
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2909329,
+      59.9988592,
+      32.31833470596873,
+      60.10724303267197
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/pier.geojson",
+    "bytes": 1391,
+    "sha256": "f8d844e328d8b10192de6304d52ee0770b53df3b170dfaeecf4407697f4e3968",
+    "scenario": "existing_or_context",
+    "count": 6,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 6
+    },
+    "attributes": {
+      "service_id": 6,
+      "service_name": 6,
+      "capacity": 6
+    },
+    "null_or_empty": {
+      "service_id": 6,
+      "capacity": 6
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30253294679794,
+      59.99146956736121,
+      32.33365233134079,
+      60.121007613338726
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/fuel.geojson",
+    "bytes": 1564,
+    "sha256": "b7e79850f110129b5780faf215cd8af1f9941abd54dc75b11e7fbac26e7543e2",
+    "scenario": "existing_or_context",
+    "count": 6,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 6
+    },
+    "attributes": {
+      "service_id": 6,
+      "service_name": 6,
+      "capacity": 6
+    },
+    "null_or_empty": {
+      "service_id": 6,
+      "capacity": 6
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.301872394485706,
+      60.05474469389614,
+      32.37215128473162,
+      60.1069223732043
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bar.geojson",
+    "bytes": 353,
+    "sha256": "ff134874428d0736d45732a857252fa3e4c92fd44a7fcd6d67df3863b3d80133",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPoint": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.33502614318599,
+      60.074680275417826,
+      32.33502614318599,
+      60.074680275417826
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bus_stop.geojson",
+    "bytes": 13670,
+    "sha256": "1fcb422482c37b7bae811eb40d8e8c8a3e7d3603c77a095b88b2041f6b559b15",
+    "scenario": "existing_or_context",
+    "count": 52,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 52
+    },
+    "attributes": {
+      "service_id": 52,
+      "service_name": 52,
+      "capacity": 52
+    },
+    "null_or_empty": {
+      "service_id": 52,
+      "capacity": 52
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2299186,
+      59.9679398,
+      32.452265,
+      60.1155865
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/convenience.geojson",
+    "bytes": 8371,
+    "sha256": "41a583687e92f1f3c71a7a5d71bcf0c595e236d4242b9f6ab274a60c9df71cb2",
+    "scenario": "existing_or_context",
+    "count": 35,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPoint": 35
+    },
+    "attributes": {
+      "service_id": 35,
+      "service_name": 35,
+      "capacity": 35
+    },
+    "null_or_empty": {
+      "capacity": 35
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.290333,
+      59.9897271,
+      32.3558473609312,
+      60.11767129561893
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/cemetery.geojson",
+    "bytes": 3867,
+    "sha256": "51e6e019110eec986a65f4b71289f762d4979b8feb5f2e00d7eb88692c228fc0",
+    "scenario": "existing_or_context",
+    "count": 6,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 6
+    },
+    "attributes": {
+      "service_id": 6,
+      "service_name": 6,
+      "capacity": 6
+    },
+    "null_or_empty": {
+      "service_id": 6,
+      "capacity": 6
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2872531,
+      59.99754616520526,
+      32.35383153590644,
+      60.11848504663349
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/cafe.geojson",
+    "bytes": 5166,
+    "sha256": "1bfcdc1e87867107e23e8baa7bd5068404f911bd004280dc19f543a3c39a3a0e",
+    "scenario": "existing_or_context",
+    "count": 25,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPoint": 25
+    },
+    "attributes": {
+      "service_id": 25,
+      "service_name": 25,
+      "capacity": 25
+    },
+    "null_or_empty": {
+      "capacity": 25
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29413131253064,
+      59.9915034,
+      32.3734393757293,
+      60.10627971815204
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/sport_centre.geojson",
+    "bytes": 383,
+    "sha256": "3a26fcd43c05fba9cb6fa0fee8dbd617599d9a1caf453ce00dea47e3f8701e99",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPoint": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29092197813729,
+      60.00357502884348,
+      32.29092197813729,
+      60.00357502884348
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/mall.geojson",
+    "bytes": 640,
+    "sha256": "c050c12c4e603177dc55e4d772b3ea7b3512371c7863ebd910cd0a19ed462f3b",
+    "scenario": "project",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.309071216577564,
+      60.10567969860029,
+      32.31566140635187,
+      60.11106103699588
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/oopt.geojson",
+    "bytes": 9132,
+    "sha256": "10ed42f84261814e56ce5d170f5364c0c41de408670a77fd1f5b41c4bcbf9b78",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "service_id": 2,
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2922728,
+      59.9841818,
+      32.3350808,
+      60.0998504
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/stadium.geojson",
+    "bytes": 559,
+    "sha256": "41fd2dc7eeeb16e2ef6291c80c343ace7325649103dcb553f53e5d88da743f89",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.286722062225586,
+      60.002954189090495,
+      32.28801434404458,
+      60.00546776104555
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/supermarket.geojson",
+    "bytes": 1600,
+    "sha256": "2133d194c41ac82a5f76b52298d24529d092e6f5e9a1bc02ece9de95697c05c4",
+    "scenario": "existing_or_context",
+    "count": 7,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPoint": 7
+    },
+    "attributes": {
+      "service_id": 7,
+      "capacity": 7,
+      "service_name": 7
+    },
+    "null_or_empty": {
+      "capacity": 7
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2948087,
+      59.9927795,
+      32.3559509,
+      60.102507
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/cafe.geojson",
+    "bytes": 543,
+    "sha256": "58ba580e91aed9bdfe1024af0ccb5b9d95a855609789308cab0e07dc466c0c8e",
+    "scenario": "project",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29679694180341,
+      60.10355179059377,
+      32.31153982201739,
+      60.11088523358681
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/существующие_+_предлагаемые_аттракторы.geojson",
+    "bytes": 12287,
+    "sha256": "431909a8eabf436aae7a9e52a321162ded87823498aeba2127873211ca81fddc",
+    "scenario": "project",
+    "count": 40,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 40
+    },
+    "attributes": {
+      "name": 40,
+      "city": 40,
+      "category": 40,
+      "status": 40
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2795240559861,
+      59.99001546743329,
+      32.34112942192164,
+      60.11818550663759
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/roads_highway_new_1.gpkg",
+    "bytes": 1380352,
+    "sha256": "78bd33e2ae49f1d819af36e5cf6347a5ee634686430fcc3ea98c30e6195e0899",
+    "scenario": "project"
+  },
+  {
+    "path": "Ладожское поселение/сервисы/основные_существующие_аттракторы.geojson",
+    "bytes": 8892,
+    "sha256": "54471ccd8b70541b23510f985bd916261fa6e3d607948f3333429c6f3fc628fe",
+    "scenario": "existing_or_context",
+    "count": 30,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 30
+    },
+    "attributes": {
+      "name": 30,
+      "city": 30,
+      "category": 30,
+      "status": 30
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28913103278021,
+      59.99057215238474,
+      32.34112942192164,
+      60.110933
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/public_bath.geojson",
+    "bytes": 1048,
+    "sha256": "d8c3346c25323eea9a4eb4cdf79de70149ff43cc770d8fea7e0928f8868612a6",
+    "scenario": "existing_or_context",
+    "count": 4,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 4
+    },
+    "attributes": {
+      "service_id": 4,
+      "service_name": 4,
+      "capacity": 4
+    },
+    "null_or_empty": {
+      "capacity": 4
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28418544483885,
+      59.99129928603446,
+      32.355700346014984,
+      60.109876905666184
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/restaurant.geojson",
+    "bytes": 770,
+    "sha256": "81a9d8a7a776a35d8de174c3bde60e21f82660674626f0dfacaeedce29a4ed47",
+    "scenario": "project",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29655375552696,
+      60.104743813661926,
+      32.32517623655857,
+      60.11297180207837
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/emergency.geojson",
+    "bytes": 407,
+    "sha256": "7a879ec3de3e2ae9205b1b5c68c89148f851c91bcfcf46870340dbbd4f0aba20",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.295312331192484,
+      60.09598741455435,
+      32.295312331192484,
+      60.09598741455435
+    ]
+  },
+  {
+    "path": "Ладожское поселение/railways.geojson",
+    "bytes": 1434,
+    "sha256": "7c05bea4d1ee73dae7bb823018993867051d9596b3eced9666c388643f460169",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiLineString": 2
+    },
+    "attributes": {},
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.40419268817466,
+      59.94523844577669,
+      32.489515030149235,
+      59.97771174045377
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/light_industry.geojson",
+    "bytes": 676,
+    "sha256": "97c8f4e861a3126280a709282ef1fa474aa0cba7da9bd6c5a4936c1b3b24b562",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.3095856,
+      60.1096041,
+      32.3131314,
+      60.1107671
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/construction.geojson",
+    "bytes": 1662,
+    "sha256": "bc7f95e49ada8b35c8805fb1d83c4f993e5f2c588be74f4ddc5b615197404efb",
+    "scenario": "existing_or_context",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "service_id": 3,
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.288674,
+      60.0172785,
+      32.3560322,
+      60.1057929
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/landuse.geojson",
+    "bytes": 8302,
+    "sha256": "1f1757c878e45444e2b76e4dd95cb5195ba7c831028dcda6dfbcac8bbb3e8a7e",
+    "scenario": "project",
+    "count": 4,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 4
+    },
+    "attributes": {
+      "fid": 4,
+      "Функциональная зона": 4
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29109734869756,
+      60.10254145216773,
+      32.32639057420511,
+      60.11987003228374
+    ]
+  },
+  {
+    "path": "Ладожское поселение/river.geojson",
+    "bytes": 87819,
+    "sha256": "6580734dae948994a0637a12955e3fb29b6e6a055cfefe3066417c85d4d9f7bc",
+    "scenario": "existing_or_context",
+    "count": 22,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 22
+    },
+    "attributes": {
+      "water": 22,
+      "name": 22
+    },
+    "null_or_empty": {
+      "name": 18,
+      "water": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.684394757130583,
+      59.960356452614576,
+      32.4420521,
+      60.2273109
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/stadium.geojson",
+    "bytes": 356,
+    "sha256": "d5d0139288b6bb33ff8f3bf4a7fac01122fc9a18f41c458a1dbb43cad39b65e0",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.299088443901695,
+      60.102014149258366,
+      32.299088443901695,
+      60.102014149258366
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/существующие гостиницы.geojson",
+    "bytes": 18599,
+    "sha256": "7ff475112a0a40a21b258b45b4c15add278918a8933854e18959abe4af27fa50",
+    "scenario": "existing_or_context",
+    "count": 28,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 28
+    },
+    "attributes": {
+      "name": 28,
+      "settlement": 28,
+      "address": 28,
+      "type": 28,
+      "rooms": 28,
+      "beds": 28,
+      "capacity_basis": 28,
+      "map_url": 28,
+      "source_url": 28,
+      "coordinate_source": 28,
+      "operating_status": 28
+    },
+    "null_or_empty": {
+      "operating_status": 27,
+      "rooms": 16,
+      "source_url": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.800448,
+      59.981325,
+      32.357081,
+      60.227449
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/stable.geojson",
+    "bytes": 357,
+    "sha256": "9f2fdbdac50473036fe0d1ccd0571aeb00eee2018ba08820e1dcfa612a05aede",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.297518886968525,
+      60.104311732872844,
+      32.297518886968525,
+      60.104311732872844
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/sport_centre.geojson",
+    "bytes": 374,
+    "sha256": "1e1a7bc3203baa4800b035626972582b74fcb09eca354167ef2fc84086b0f465",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.31683126252483,
+      60.111334003436234,
+      32.31683126252483,
+      60.111334003436234
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/books.geojson",
+    "bytes": 369,
+    "sha256": "ec9ea20b94a4b2b23b829005c22354aa11f43f33957b052e7d8768481a17a539",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.319367227491824,
+      60.109137366344946,
+      32.319367227491824,
+      60.109137366344946
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/cell_tower.geojson",
+    "bytes": 14982,
+    "sha256": "f0d3b8237c7cdd49c785ff10ad82e55d52c082ed0aad9fb77eef464ef93d05c1",
+    "scenario": "existing_or_context",
+    "count": 70,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 70
+    },
+    "attributes": {
+      "service_id": 70,
+      "service_name": 70,
+      "capacity": 70
+    },
+    "null_or_empty": {
+      "service_id": 70,
+      "capacity": 70
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.27746169123907,
+      59.991683632018244,
+      32.44489633121402,
+      60.1187807652022
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/museum.geojson",
+    "bytes": 749,
+    "sha256": "29cdf47f44f324e190de5c9144b82b56d86ecb1013d46ff7842d001e871a75fc",
+    "scenario": "project",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30458635016389,
+      60.09956209362865,
+      32.323888884052295,
+      60.114342970956585
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/reserve.geojson",
+    "bytes": 9159,
+    "sha256": "a48ccfd3914825ff2bb7c9d7bc4672bea542469b63df236ebc71a1c58b1bd73e",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "service_id": 2,
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2922728,
+      59.9841818,
+      32.3350808,
+      60.0998504
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/sanatorium.geojson",
+    "bytes": 363,
+    "sha256": "ce1d9eaa157ebebd4ac59dcaf11e3fe95c51ebf4223c9ff520acbca027e6b81e",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.32034083104369,
+      60.11889907335467,
+      32.32034083104369,
+      60.11889907335467
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/community_centre.geojson",
+    "bytes": 814,
+    "sha256": "b19a21cfaf88009f87427d6318c379d1e435771f2836abf3357fe3643b927f3c",
+    "scenario": "existing_or_context",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29100667191077,
+      60.00315097148139,
+      32.349233317976726,
+      60.10673643472748
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/religion.geojson",
+    "bytes": 5099,
+    "sha256": "abaa67f3065ab4ea8b2a44402aef1c12e6e711cf59b6eb3f9b9228552574c561",
+    "scenario": "existing_or_context",
+    "count": 22,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 22
+    },
+    "attributes": {
+      "service_id": 22,
+      "service_name": 22,
+      "capacity": 22
+    },
+    "null_or_empty": {
+      "capacity": 22
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.289134871095825,
+      59.99170305629246,
+      32.34124685271264,
+      60.120558603985074
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/hairdresser.geojson",
+    "bytes": 809,
+    "sha256": "90d272e11027dc76fd56e8ed38e86000a657915869061b2b08a38e0fefc93c3c",
+    "scenario": "existing_or_context",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30464771491596,
+      60.10133590151247,
+      32.31403398399556,
+      60.1054957910249
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/police.geojson",
+    "bytes": 604,
+    "sha256": "c050d5bcadfca106aed6044f9eb1dea622a99daea54f6651d4e91a88e567924a",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30059568233291,
+      60.09410938824358,
+      32.31319172421347,
+      60.10725071687036
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/farmland.geojson",
+    "bytes": 113943,
+    "sha256": "31e5b839c02531b29ea7f0d2a40c5c5ed199d89c0e76561aa0b341ca84020db4",
+    "scenario": "existing_or_context",
+    "count": 70,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 70
+    },
+    "attributes": {
+      "service_id": 70,
+      "service_name": 70,
+      "capacity": 70
+    },
+    "null_or_empty": {
+      "service_id": 70,
+      "capacity": 70
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2037985,
+      59.9594578,
+      32.4878728,
+      60.0829237
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/engineering.geojson",
+    "bytes": 4080,
+    "sha256": "6b5b1ce9eedfc5abf42c1c316503b63d149ba99881cd80e9f769132d8b0527ad",
+    "scenario": "existing_or_context",
+    "count": 3,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 3
+    },
+    "attributes": {
+      "service_id": 3,
+      "service_name": 3,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "service_id": 3,
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2972195,
+      60.0888661,
+      32.3262242,
+      60.1152863
+    ]
+  },
+  {
+    "path": "Ладожское поселение/water.geojson",
+    "bytes": 248457,
+    "sha256": "677a3920dc1e0896e5824bb0eb5df6ef5bff3672f990c1fdd2f08e1017c81d6f",
+    "scenario": "existing_or_context",
+    "count": 53,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 53
+    },
+    "attributes": {
+      "water": 53,
+      "name": 53,
+      "layer": 53
+    },
+    "null_or_empty": {
+      "water": 26,
+      "name": 44
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.3887775,
+      59.960356452614576,
+      32.4420521,
+      60.9476748
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/clothes.geojson",
+    "bytes": 1441,
+    "sha256": "138015515b2f41c2f3150357f656c89567f350b3707d0df9212a90e32bd0916d",
+    "scenario": "existing_or_context",
+    "count": 6,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 6
+    },
+    "attributes": {
+      "service_id": 6,
+      "service_name": 6,
+      "capacity": 6
+    },
+    "null_or_empty": {
+      "capacity": 6
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30404220790016,
+      60.06111155768171,
+      32.34930128407982,
+      60.10520173239219
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/rehabilitation.geojson",
+    "bytes": 394,
+    "sha256": "e7c21e3591e4dbc5a64779fbc13e1f8f6464b0551998e2a1814392a18bb83859",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.294162883858526,
+      60.09602998667783,
+      32.294162883858526,
+      60.09602998667783
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/mall.geojson",
+    "bytes": 640,
+    "sha256": "2c5e38b0642a183b45014f58e682609ad98425b87f0ea0ec04f85e007b7d80af",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30834845828365,
+      60.10244540991719,
+      32.308857672849264,
+      60.10288619248585
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/museum.geojson",
+    "bytes": 1345,
+    "sha256": "f0b12a3f3b72ae98a0f0b7daacc6e603e9026985dcb3b9420f5acdffc3268d34",
+    "scenario": "existing_or_context",
+    "count": 6,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 6
+    },
+    "attributes": {
+      "service_id": 6,
+      "service_name": 6,
+      "capacity": 6
+    },
+    "null_or_empty": {
+      "capacity": 6
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.29389352244609,
+      59.99698976294049,
+      32.32246999493758,
+      60.11076627702717
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/boilerhouse.geojson",
+    "bytes": 366,
+    "sha256": "c3f7d9588aa61ee1f3664efbc78255a4e28b785f522400946d6ee50a4fd31661",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.354469489654356,
+      60.0594611591121,
+      32.354469489654356,
+      60.0594611591121
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/pharmacy.geojson",
+    "bytes": 1471,
+    "sha256": "c2b6c42bc560631dc88d18e74a2c9f425d3ddafe757a6f9131961c2293ae8bd0",
+    "scenario": "existing_or_context",
+    "count": 7,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 7
+    },
+    "attributes": {
+      "service_id": 7,
+      "service_name": 7,
+      "capacity": 3
+    },
+    "null_or_empty": {
+      "capacity": 3
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2944148698053,
+      59.99992588241882,
+      32.31405355460561,
+      60.105450868076595
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/houseware.geojson",
+    "bytes": 610,
+    "sha256": "ba5d8f6756820fe3dceaab88cd3f26723be98f8af8e66361aa10fbb8c829cfeb",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.303952708831915,
+      60.10162221324784,
+      32.30817536558546,
+      60.10243937179979
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/playground.geojson",
+    "bytes": 6808,
+    "sha256": "a913288dfff063b3d835e8afa8bb2c7943631435064fea6a06dcbba824bf9b04",
+    "scenario": "existing_or_context",
+    "count": 30,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 30
+    },
+    "attributes": {
+      "service_id": 30,
+      "service_name": 30,
+      "capacity": 30
+    },
+    "null_or_empty": {
+      "service_id": 30,
+      "capacity": 30
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28967813985056,
+      59.990066430510815,
+      32.35015222962398,
+      60.11722375142195
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/parking.geojson",
+    "bytes": 12174,
+    "sha256": "63887f9842cc555cc6bb43f5bbda934dd4e246a086e24c3e9c9cf8c1571f9e37",
+    "scenario": "existing_or_context",
+    "count": 30,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 30
+    },
+    "attributes": {
+      "service_id": 30,
+      "service_name": 30,
+      "capacity": 30
+    },
+    "null_or_empty": {
+      "service_id": 30,
+      "capacity": 30
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2551638,
+      59.9904842,
+      32.3728827,
+      60.1203149
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/post_office.geojson",
+    "bytes": 1052,
+    "sha256": "a3a73a129f72e7d15039ccaeaff8e0b28df0cec2f5f2bc0b39c8d893c0d5c420",
+    "scenario": "existing_or_context",
+    "count": 4,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 4
+    },
+    "attributes": {
+      "service_id": 4,
+      "service_name": 4,
+      "capacity": 4
+    },
+    "null_or_empty": {
+      "capacity": 4
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.290492881105905,
+      60.004061028251705,
+      32.355477697398236,
+      60.10463631929645
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/shop_pets.geojson",
+    "bytes": 575,
+    "sha256": "74f1d553293e0c0c83304d645eb12e3604f839ee8334580b00a4def5fd4a0360",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.30814735441468,
+      60.102428099714736,
+      32.31361599492473,
+      60.10516725473631
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/substation.geojson",
+    "bytes": 5272,
+    "sha256": "6dc99eba4e939f544ab36ef6dbb0781f1b6b0a80f264f72bd37c611f62d2c6d9",
+    "scenario": "existing_or_context",
+    "count": 21,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 21
+    },
+    "attributes": {
+      "service_id": 21,
+      "service_name": 21,
+      "capacity": 21
+    },
+    "null_or_empty": {
+      "service_id": 21,
+      "capacity": 21
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28615542113505,
+      59.99649407854969,
+      32.35198261427153,
+      60.117578841802086
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/mfz.geojson",
+    "bytes": 795,
+    "sha256": "99e46f1b277eef7a758a5ce6501515f2df23a5f06dd4d52c51166468ae855232",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2913142,
+      60.0032606,
+      32.3129864,
+      60.1042891
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/hotel.geojson",
+    "bytes": 1809,
+    "sha256": "c85c8a509d63fe38304dba0831474a0c9d89d026b172e407625820c62b3275f6",
+    "scenario": "existing_or_context",
+    "count": 8,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 8
+    },
+    "attributes": {
+      "service_id": 8,
+      "service_name": 8,
+      "capacity": 8
+    },
+    "null_or_empty": {
+      "capacity": 8
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.24982517352555,
+      59.99717605885212,
+      32.35580751816615,
+      60.101945687247735
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/wastewater_plant.geojson",
+    "bytes": 504,
+    "sha256": "c050be45cbcdf527a5f7698d3464884e56b3b9fcbbaf8c19414f270a4871ec46",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2891291,
+      60.0041424,
+      32.2895742,
+      60.0042522
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/beach.geojson",
+    "bytes": 1012,
+    "sha256": "bfc08c9c0d6224145dc80d74bade2f0f0166fd73efa67c3121d996fb3725e27a",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "service_id": 2,
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.32196234966433,
+      60.1093123,
+      32.3269955,
+      60.1169184
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/agricultural_services.geojson",
+    "bytes": 4076,
+    "sha256": "0d20f6594c4353a76ee85878439f9e620aec6fdc29d62a93d2780be264878c64",
+    "scenario": "existing_or_context",
+    "count": 7,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Polygon": 7
+    },
+    "attributes": {
+      "service_id": 7,
+      "service_name": 7,
+      "capacity": 7
+    },
+    "null_or_empty": {
+      "service_id": 7,
+      "capacity": 7
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.2484269,
+      59.9883989,
+      32.35716044259614,
+      60.073187938159435
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/outpost.geojson",
+    "bytes": 4177,
+    "sha256": "78e16b1a60d1c4805405f23fd8d73b1ace958e89e58e56c6dc5dd4d3a04b03c5",
+    "scenario": "existing_or_context",
+    "count": 19,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 19
+    },
+    "attributes": {
+      "service_id": 19,
+      "service_name": 19,
+      "capacity": 19
+    },
+    "null_or_empty": {
+      "capacity": 19
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28993388897574,
+      59.99272778103426,
+      32.35588726378504,
+      60.10932134825953
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сценарии/pier.geojson",
+    "bytes": 357,
+    "sha256": "5eca8f9a0838356a404241d701ba060dbd8c0fec6a1e67710ae72ad2cd227bb5",
+    "scenario": "project",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "service_id": 1,
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.3251372413528,
+      60.113907687016734,
+      32.3251372413528,
+      60.113907687016734
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/Ладожские сервисы.xlsx",
+    "bytes": 17523,
+    "sha256": "9b2236f60cd1da78544e29385be8c3812e3be73e0730cb94ed6baf00f3e0b604",
+    "scenario": "existing_or_context"
+  },
+  {
+    "path": "Ладожское поселение/сервисы/fire_station.geojson",
+    "bytes": 378,
+    "sha256": "5de95e326c0b20a8ae1dfd8631d91d542b05432a39a6397d997ca728cc82fe6a",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.315316867728036,
+      60.104689091229574,
+      32.315316867728036,
+      60.104689091229574
+    ]
+  },
+  {
+    "path": "Ладожское поселение/blocks.geojson",
+    "bytes": 728861,
+    "sha256": "0e06c8aec10f09266d34adbb613ed0b519fb4ab4d05054f418d9a5731d486bb5",
+    "scenario": "existing_or_context",
+    "count": 602,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 602
+    },
+    "attributes": {},
+    "null_or_empty": {},
+    "duplicate_geometries": 1,
+    "bbox": [
+      31.6726345,
+      59.9212986,
+      32.5234135,
+      60.4088219
+    ]
+  },
+  {
+    "path": "Ладожское поселение/roads.geojson",
+    "bytes": 663054,
+    "sha256": "9d3d65b77cc687065730ed8eb17594fbb57230d2dc66ca75d67e47a3a3fb69cb",
+    "scenario": "existing_or_context",
+    "count": 1662,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiLineString": 1662
+    },
+    "attributes": {
+      "highway_type": 1662,
+      "highway_type_id": 1662
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.7017756,
+      59.927196,
+      32.51622813054703,
+      60.2267324
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/polyclinic.geojson",
+    "bytes": 1108,
+    "sha256": "4fea5c68d6b7687ea6b810d7d818aea0b8721c92c5df3e576b411da0f033fbc9",
+    "scenario": "existing_or_context",
+    "count": 4,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 4
+    },
+    "attributes": {
+      "service_id": 4,
+      "service_name": 4,
+      "capacity": 4
+    },
+    "null_or_empty": {
+      "capacity": 4
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.288013797279966,
+      60.0040668335943,
+      32.35547531517948,
+      60.108839149422536
+    ]
+  },
+  {
+    "path": "Ладожское поселение/building_with_children.geojson",
+    "bytes": 2091823,
+    "sha256": "933e4badb17043d1067755801fcdd447a3b184d15e2ffa8253aaa3b39559aca4",
+    "scenario": "existing_or_context",
+    "count": 4911,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 4911
+    },
+    "attributes": {
+      "id": 4911,
+      "build_floor_area": 4911,
+      "living_area": 4911,
+      "non_living_area": 4911,
+      "footprint_area": 4911,
+      "number_of_floors": 4911,
+      "population": 4911,
+      "is_living": 4911,
+      "schoolchildren": 4911,
+      "kindergarten_children": 4911
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.7044426,
+      59.9677227,
+      32.4562654,
+      60.408624
+    ]
+  },
+  {
+    "path": "Ладожское поселение/roads_highway.geojson",
+    "bytes": 4252032,
+    "sha256": "c00fb58d6c4c9b422a313dac2d1e70dc63046ed68ea5b403ec7534e638e3b519",
+    "scenario": "existing_or_context",
+    "count": 2180,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "LineString": 2167,
+      "MultiLineString": 13
+    },
+    "attributes": {
+      "highway": 2180,
+      "lit": 2180,
+      "oneway": 2180,
+      "surface": 2180,
+      "osm_id": 2180,
+      "osm_type": 2180,
+      "osm_version": 2180,
+      "osm_timestamp": 2180,
+      "osm_tags_json": 2180,
+      "int_ref": 2180,
+      "lanes": 2180,
+      "maxspeed": 2180,
+      "name": 2180,
+      "overtaking": 2180,
+      "ref": 2180,
+      "old_ref": 2180,
+      "sidewalk": 2180,
+      "lane_markings": 2180,
+      "source": 2180,
+      "name:en": 2180,
+      "name:ru": 2180,
+      "bridge": 2180,
+      "layer": 2180,
+      "destination": 2180,
+      "name:etymology:wikidata": 2180,
+      "smoothness": 2180,
+      "foot": 2180,
+      "service": 2180,
+      "footway": 2180,
+      "tracktype": 2180,
+      "living_street": 2180,
+      "bridge:structure": 2180,
+      "width": 2180,
+      "alt_name": 2180,
+      "hgv": 2180,
+      "loc_name": 2180,
+      "amenity": 2180,
+      "fee": 2180,
+      "orientation": 2180,
+      "parking": 2180,
+      "toilets": 2180,
+      "landuse": 2180,
+      "opening_hours": 2180,
+      "supervised": 2180,
+      "access": 2180,
+      "motor_vehicle": 2180,
+      "motorcar": 2180,
+      "embankment": 2180,
+      "sidewalk:right:surface": 2180,
+      "source:position": 2180,
+      "handrail": 2180,
+      "incline": 2180,
+      "ramp": 2180,
+      "tactile_paving": 2180,
+      "lanes:backward": 2180,
+      "lanes:forward": 2180,
+      "turn:lanes:backward": 2180,
+      "turn:lanes:forward": 2180,
+      "comment": 2180,
+      "covered": 2180,
+      "bench": 2180,
+      "bin": 2180,
+      "bus": 2180,
+      "check_date:shelter": 2180,
+      "public_transport": 2180,
+      "route_ref": 2180,
+      "shelter": 2180,
+      "sidewalk:left:surface": 2180,
+      "destination:ref": 2180,
+      "line": 2180,
+      "turn:lanes": 2180,
+      "tunnel": 2180,
+      "sidewalk:both:surface": 2180,
+      "condition": 2180,
+      "ramp:wheelchair": 2180,
+      "sac_scale": 2180,
+      "sidewalk:both": 2180,
+      "length_m": 2180,
+      "route_before": 2180
+    },
+    "null_or_empty": {
+      "int_ref": 2124,
+      "lanes": 1916,
+      "maxspeed": 1942,
+      "name": 1899,
+      "overtaking": 2138,
+      "ref": 1975,
+      "old_ref": 2140,
+      "sidewalk": 2041,
+      "lane_markings": 2167,
+      "source": 1680,
+      "name:en": 2162,
+      "name:ru": 2161,
+      "bridge": 2127,
+      "layer": 2127,
+      "destination": 2165,
+      "name:etymology:wikidata": 2157,
+      "smoothness": 2102,
+      "foot": 2176,
+      "service": 2134,
+      "footway": 2097,
+      "tracktype": 2159,
+      "living_street": 2092,
+      "bridge:structure": 2179,
+      "width": 2173,
+      "alt_name": 2170,
+      "hgv": 2177,
+      "loc_name": 2129,
+      "amenity": 2179,
+      "fee": 2179,
+      "orientation": 2179,
+      "parking": 2178,
+      "toilets": 2179,
+      "landuse": 2179,
+      "opening_hours": 2179,
+      "supervised": 2179,
+      "access": 2164,
+      "motor_vehicle": 2176,
+      "motorcar": 2176,
+      "embankment": 2174,
+      "sidewalk:right:surface": 2179,
+      "source:position": 2177,
+      "handrail": 2176,
+      "incline": 2165,
+      "ramp": 2176,
+      "tactile_paving": 2175,
+      "lanes:backward": 2149,
+      "lanes:forward": 2147,
+      "turn:lanes:backward": 2163,
+      "turn:lanes:forward": 2158,
+      "comment": 2179,
+      "covered": 2176,
+      "bench": 2179,
+      "bin": 2179,
+      "bus": 2179,
+      "check_date:shelter": 2179,
+      "public_transport": 2179,
+      "route_ref": 2179,
+      "shelter": 2179,
+      "sidewalk:left:surface": 2176,
+      "destination:ref": 2175,
+      "line": 2179,
+      "turn:lanes": 2166,
+      "tunnel": 2179,
+      "sidewalk:both:surface": 2177,
+      "condition": 2178,
+      "ramp:wheelchair": 2177,
+      "sac_scale": 2178,
+      "sidewalk:both": 2179,
+      "oneway": 2075,
+      "lit": 1920,
+      "surface": 1232
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.7017756,
+      59.92709689166512,
+      32.51622813054703,
+      60.2267324
+    ]
+  },
+  {
+    "path": "Ладожское поселение/building.geojson",
+    "bytes": 2150348,
+    "sha256": "3129a411e23c034e6fbfe0b43d6f1cb309f91b2646da4c8558d6292cf7740105",
+    "scenario": "existing_or_context",
+    "count": 4911,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 4911
+    },
+    "attributes": {
+      "id": 4911,
+      "build_floor_area": 4911,
+      "living_area": 4911,
+      "non_living_area": 4911,
+      "footprint_area": 4911,
+      "number_of_floors": 4911,
+      "population": 4911,
+      "is_living": 4911
+    },
+    "null_or_empty": {},
+    "duplicate_geometries": 0,
+    "bbox": [
+      31.7044426,
+      59.9677227,
+      32.4562654,
+      60.408624
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bakery.geojson",
+    "bytes": 350,
+    "sha256": "57e7100f0fe7fccd5544ddc931cb3f8e3a854bc99c9882e22f022c911df1e1e9",
+    "scenario": "existing_or_context",
+    "count": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPoint": 1
+    },
+    "attributes": {
+      "service_id": 1,
+      "service_name": 1,
+      "capacity": 1
+    },
+    "null_or_empty": {
+      "capacity": 1
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.3118165,
+      60.1034987,
+      32.3118165,
+      60.1034987
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/bank.geojson",
+    "bytes": 588,
+    "sha256": "479938078e8093ea727c363f2f671f9d6c34c6ff6f25c4329884b159957ceddf",
+    "scenario": "existing_or_context",
+    "count": 2,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "Point": 2
+    },
+    "attributes": {
+      "service_id": 2,
+      "service_name": 2,
+      "capacity": 2
+    },
+    "null_or_empty": {
+      "capacity": 2
+    },
+    "duplicate_geometries": 0,
+    "bbox": [
+      32.28945729729779,
+      60.00419249492794,
+      32.3048387357573,
+      60.10151371855232
+    ]
+  },
+  {
+    "path": "Ладожское поселение/сервисы/forest.geojson",
+    "bytes": 409804,
+    "sha256": "30563c84e0dcb27816583a9aa312b4fd685257479f4bd54761e8e763f25d57b1",
+    "scenario": "existing_or_context",
+    "count": 320,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    },
+    "geometry": {
+      "MultiPolygon": 320
+    },
+    "attributes": {
+      "service_id": 320,
+      "service_name": 320,
+      "capacity": 320
+    },
+    "null_or_empty": {
+      "service_id": 320,
+      "capacity": 320
+    },
+    "duplicate_geometries": 19,
+    "bbox": [
+      31.67584862682259,
+      59.9212986,
+      32.5234135,
+      60.2584227
+    ]
+  },
+  {
+    "path": "Ладожское поселение/презентация/Ладожские поселения презентация .pdf",
+    "bytes": 11079128,
+    "sha256": "97658786ccde5187ab8ce73e3b8b1919e22af57bdf25b60b2ec0d3faa2775c44",
+    "scenario": "existing_or_context"
+  }
+]

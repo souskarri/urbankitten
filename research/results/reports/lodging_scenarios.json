@@ -1,0 +1,49 @@
+{
+  "existing_records": 28,
+  "beds_attribute_sum": 834,
+  "beds_nonmissing": 28,
+  "project_records": 2,
+  "project_capacity_attributes": [
+    {
+      "category": "hotel",
+      "capacity_attribute": 1000,
+      "capacity_unit": null,
+      "source": "сценарии/hotel.geojson"
+    },
+    {
+      "category": "hostel",
+      "capacity_attribute": 100,
+      "capacity_unit": null,
+      "source": "сценарии/hostel.geojson"
+    }
+  ],
+  "by_settlement_source_field": [
+    {
+      "settlement": "Новоладожское",
+      "records": 12,
+      "beds_attribute_sum": 500,
+      "beds_nonmissing": 12,
+      "rooms_attribute_sum": 94,
+      "rooms_nonmissing": 6
+    },
+    {
+      "settlement": "Иссадское",
+      "records": 5,
+      "beds_attribute_sum": 82,
+      "beds_nonmissing": 5,
+      "rooms_attribute_sum": 21,
+      "rooms_nonmissing": 2
+    },
+    {
+      "settlement": "Староладожское",
+      "records": 11,
+      "beds_attribute_sum": 252,
+      "beds_nonmissing": 11,
+      "rooms_attribute_sum": 55,
+      "rooms_nonmissing": 4
+    }
+  ],
+  "project_total_beds": null,
+  "project_absolute_change_beds": null,
+  "limitations": "Сумма существующих мест включает модельные оценки, возможные дубли и неработающий объект. Для проектных значений capacity единица не установлена, не складывается с beds. Фактическая загрузка, сезонность и длительность проживания отсутствуют; расчёт турпотока невозможен."
+}

@@ -1,0 +1,94 @@
+{
+ "cell_size_m": 100,
+ "cells": 1468,
+ "indicators": [
+  "transport",
+  "attraction",
+  "social",
+  "density",
+  "center",
+  "lodging",
+  "recreation"
+ ],
+ "weights": {
+  "social": {
+   "transport": 0.15,
+   "attraction": 0.05,
+   "social": 0.3,
+   "density": 0.15,
+   "center": 0.1,
+   "lodging": 0.05,
+   "recreation": 0.2
+  },
+  "tourism": {
+   "transport": 0.15,
+   "attraction": 0.3,
+   "social": 0.05,
+   "density": 0.05,
+   "center": 0.1,
+   "lodging": 0.15,
+   "recreation": 0.2
+  },
+  "complex": {
+   "transport": 0.15,
+   "attraction": 0.15,
+   "social": 0.15,
+   "density": 0.1,
+   "center": 0.1,
+   "lodging": 0.15,
+   "recreation": 0.2
+  }
+ },
+ "normalization": "min-max по 2–98 перцентилям; расстояния инвертированы; density прямой",
+ "missing_data": "по ячейке веса доступных критериев перенормируются, NaN не заменяется нулём",
+ "sensitivity": {
+  "existing": {
+   "social": {
+    "simulations": 60,
+    "spearman_median": 0.99,
+    "spearman_p05": 0.978,
+    "top10_overlap_median": 0.887,
+    "top10_overlap_p05": 0.767
+   },
+   "tourism": {
+    "simulations": 60,
+    "spearman_median": 0.994,
+    "spearman_p05": 0.982,
+    "top10_overlap_median": 0.884,
+    "top10_overlap_p05": 0.815
+   },
+   "complex": {
+    "simulations": 60,
+    "spearman_median": 0.99,
+    "spearman_p05": 0.969,
+    "top10_overlap_median": 0.87,
+    "top10_overlap_p05": 0.738
+   }
+  },
+  "project": {
+   "social": {
+    "simulations": 60,
+    "spearman_median": 0.993,
+    "spearman_p05": 0.983,
+    "top10_overlap_median": 0.877,
+    "top10_overlap_p05": 0.795
+   },
+   "tourism": {
+    "simulations": 60,
+    "spearman_median": 0.992,
+    "spearman_p05": 0.98,
+    "top10_overlap_median": 0.89,
+    "top10_overlap_p05": 0.815
+   },
+   "complex": {
+    "simulations": 60,
+    "spearman_median": 0.991,
+    "spearman_p05": 0.971,
+    "top10_overlap_median": 0.884,
+    "top10_overlap_p05": 0.767
+   }
+  }
+ },
+ "method": "60 Dirichlet-симуляций на режим/сценарий, alpha=30*w+0.5, seed=42; Spearman и top-10% overlap",
+ "limitations": "Потенциал не равен юридической/технической возможности строительства."
+}

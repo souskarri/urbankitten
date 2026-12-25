@@ -1,0 +1,128 @@
+{
+  "metrics": [
+    {
+      "id": "attractions",
+      "name": "Точки притяжения",
+      "unit": "объект",
+      "existing": 30,
+      "project": 40,
+      "absolute_change": 10,
+      "relative_change": 0.3333333333333333,
+      "source": "сценарии/существующие_+_предлагаемые_аттракторы.geojson",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "По статусам единого слоя; идентичность с отдельным существующим слоем и актуальность требуют проверки."
+    },
+    {
+      "id": "kindergartens",
+      "name": "Детские сады",
+      "unit": "объект",
+      "existing": 6,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "сервисы/kindergarten.geojson",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Без проверки действующего статуса."
+    },
+    {
+      "id": "kindergarten_capacity",
+      "name": "Сумма указанной вместимости детских садов",
+      "unit": "мест",
+      "existing": 1210,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "сервисы/kindergarten.geojson",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Числа из источника, не расчёт обеспеченности."
+    },
+    {
+      "id": "children_demand",
+      "name": "Число детей дошкольного возраста по модели зданий",
+      "unit": "человек",
+      "existing": 663,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "building_with_children.geojson",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Происхождение и метод распределения требуют проверки."
+    },
+    {
+      "id": "lodging",
+      "name": "Записи о размещении",
+      "unit": "объект",
+      "existing": 28,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "сервисы/существующие гостиницы.geojson",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Возможны дубли и закрытые объекты."
+    },
+    {
+      "id": "lodging_beds",
+      "name": "Сумма указанных мест",
+      "unit": "мест",
+      "existing": 834,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "сервисы/существующие гостиницы.geojson",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Включает модельные оценки, возможные дубли и неработающий объект; не действующая вместимость."
+    },
+    {
+      "id": "provision",
+      "name": "Обеспеченность детскими садами",
+      "unit": "%",
+      "existing": null,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "не рассчитано",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Необходимы дополнительные данные и проверки; см. PROJECT_STATUS.md."
+    },
+    {
+      "id": "network_length",
+      "name": "Протяжённость пешеходно-велосипедной сети",
+      "unit": "м",
+      "existing": null,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "не рассчитано",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Необходимы дополнительные данные и проверки; см. PROJECT_STATUS.md."
+    },
+    {
+      "id": "tourism_flow",
+      "name": "Туристический поток",
+      "unit": "человек/год",
+      "existing": null,
+      "project": null,
+      "absolute_change": null,
+      "relative_change": null,
+      "source": "не рассчитано",
+      "method": "Подсчёт записей или сумма атрибутов исходного слоя",
+      "reliability": "предварительно",
+      "limitations": "Необходимы дополнительные данные и проверки; см. PROJECT_STATUS.md."
+    }
+  ],
+  "attractions_by_city_and_status": {
+    "Новая Ладога / существующий": 15,
+    "Старая Ладога / существующий": 14,
+    "Иссад / существующий": 1,
+    "Новая Ладога / предлагаемый": 5,
+    "Старая Ладога / предлагаемый": 5
+  }
+}

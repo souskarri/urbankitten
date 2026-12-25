@@ -1,0 +1,222 @@
+{
+ "categories": {
+  "school": {
+   "existing": {
+    "reachable_buildings": 4160,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1241,
+    "within_1000m_population": 4318,
+    "mean_distance_m": 4159.0,
+    "median_distance_m": 1697.6
+   },
+   "project": {
+    "reachable_buildings": 4162,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1241,
+    "within_1000m_population": 4318,
+    "mean_distance_m": 4157.4,
+    "median_distance_m": 1697.4
+   },
+   "paired_buildings": 4160,
+   "paired_mean_delta_m": -0.45,
+   "newly_reachable_buildings": 2,
+   "interpretation": "доступность по сети; не нормативная обеспеченность и не вместимость",
+   "existing_objects_available": true,
+   "project_objects_available": true
+  },
+  "kindergarten": {
+   "existing": {
+    "reachable_buildings": 4160,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1141,
+    "within_1000m_population": 4108,
+    "mean_distance_m": 4104.5,
+    "median_distance_m": 1746.2
+   },
+   "project": {
+    "reachable_buildings": 4162,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1141,
+    "within_1000m_population": 4108,
+    "mean_distance_m": 4103.3,
+    "median_distance_m": 1747.4
+   },
+   "paired_buildings": 4160,
+   "paired_mean_delta_m": -0.28,
+   "newly_reachable_buildings": 2,
+   "interpretation": "доступность по сети; не нормативная обеспеченность и не вместимость",
+   "existing_objects_available": true,
+   "project_objects_available": true
+  },
+  "polyclinic": {
+   "existing": {
+    "reachable_buildings": 4788,
+    "reachable_population": 10861,
+    "within_1000m_buildings": 992,
+    "within_1000m_population": 3005,
+    "mean_distance_m": 4139.2,
+    "median_distance_m": 2242.3
+   },
+   "project": {
+    "reachable_buildings": 4790,
+    "reachable_population": 10861,
+    "within_1000m_buildings": 992,
+    "within_1000m_population": 3005,
+    "mean_distance_m": 4138.0,
+    "median_distance_m": 2241.0
+   },
+   "paired_buildings": 4788,
+   "paired_mean_delta_m": -0.17,
+   "newly_reachable_buildings": 2,
+   "interpretation": "доступность по сети; не нормативная обеспеченность и не вместимость",
+   "existing_objects_available": true,
+   "project_objects_available": true
+  },
+  "library": {
+   "existing": {
+    "reachable_buildings": 4160,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 614,
+    "within_1000m_population": 1960,
+    "mean_distance_m": 7950.1,
+    "median_distance_m": 4686.2
+   },
+   "project": {
+    "reachable_buildings": 4162,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 613,
+    "within_1000m_population": 1958,
+    "mean_distance_m": 7947.2,
+    "median_distance_m": 4663.3
+   },
+   "paired_buildings": 4160,
+   "paired_mean_delta_m": -0.19,
+   "newly_reachable_buildings": 2,
+   "interpretation": "доступность по сети; не нормативная обеспеченность и не вместимость",
+   "existing_objects_available": true,
+   "project_objects_available": true
+  },
+  "museum": {
+   "existing": {
+    "reachable_buildings": 4160,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1143,
+    "within_1000m_population": 4173,
+    "mean_distance_m": 5608.5,
+    "median_distance_m": 2045.4
+   },
+   "project": {
+    "reachable_buildings": 4162,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1298,
+    "within_1000m_population": 4508,
+    "mean_distance_m": 5492.2,
+    "median_distance_m": 1738.6
+   },
+   "paired_buildings": 4160,
+   "paired_mean_delta_m": -122.8,
+   "newly_reachable_buildings": 2,
+   "interpretation": "доступность по сети; не нормативная обеспеченность и не вместимость",
+   "existing_objects_available": true,
+   "project_objects_available": true
+  },
+  "sport": {
+   "existing": {
+    "reachable_buildings": 4166,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1664,
+    "within_1000m_population": 5401,
+    "mean_distance_m": 3899.7,
+    "median_distance_m": 1392.5
+   },
+   "project": {
+    "reachable_buildings": 4168,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 1667,
+    "within_1000m_population": 5399,
+    "mean_distance_m": 3896.3,
+    "median_distance_m": 1390.6
+   },
+   "paired_buildings": 4166,
+   "paired_mean_delta_m": -2.58,
+   "newly_reachable_buildings": 2,
+   "interpretation": "доступность по сети; не нормативная обеспеченность и не вместимость",
+   "existing_objects_available": true,
+   "project_objects_available": true
+  },
+  "swimming_pool": {
+   "existing": {
+    "reachable_buildings": null,
+    "reachable_population": null,
+    "within_1000m_buildings": null,
+    "within_1000m_population": null,
+    "mean_distance_m": null,
+    "median_distance_m": null
+   },
+   "project": {
+    "reachable_buildings": 4162,
+    "reachable_population": 9767,
+    "within_1000m_buildings": 512,
+    "within_1000m_population": 2143,
+    "mean_distance_m": 11373.6,
+    "median_distance_m": 10359.1
+   },
+   "paired_buildings": null,
+   "paired_mean_delta_m": null,
+   "newly_reachable_buildings": null,
+   "interpretation": "доступность по сети; не нормативная обеспеченность и не вместимость",
+   "existing_objects_available": false,
+   "project_objects_available": true
+  }
+ },
+ "multi_deficit": {
+  "existing": {
+   "buildings": 3816,
+   "population": 6955,
+   "by_settlement": {
+    "issad": {
+     "buildings": 1242,
+     "total": 1354
+    },
+    "novaya": {
+     "buildings": 1291,
+     "total": 2024
+    },
+    "staraya": {
+     "buildings": 1281,
+     "total": 1531
+    }
+   }
+  },
+  "project": {
+   "buildings": 3796,
+   "population": 6915,
+   "by_settlement": {
+    "issad": {
+     "buildings": 1242,
+     "total": 1354
+    },
+    "novaya": {
+     "buildings": 1271,
+     "total": 2024
+    },
+    "staraya": {
+     "buildings": 1281,
+     "total": 1531
+    }
+   }
+  }
+ },
+ "threshold_m": 1000,
+ "core_categories": [
+  "school",
+  "kindergarten",
+  "polyclinic",
+  "library",
+  "museum",
+  "sport"
+ ],
+ "objectnat_note": "Исходные результаты ObjectNat для школ и детских садов сохранены без изменений.",
+ "method": "NetworkX Dijkstra; категории polyclinic включает hospital, sport включает sport_centre/stadium/pitch.",
+ "limitations": "Для поликлиник, библиотек, музеев, спорта и бассейнов нет подтверждённой вместимости/спроса: показатели не являются обеспеченностью. Пробелы OSM могут завышать недоступность."
+}

@@ -1,0 +1,87 @@
+{
+  "source": "Ладожское поселение/сценарии/roads_highway_new_1.gpkg",
+  "layers": 2139,
+  "crs": "EPSG:4326",
+  "missing_route_labels": 6,
+  "counts": {
+    "path": {
+      "C:\\Users\\user\\Documents\\Codex\\2026-12-13\\osm_highways\\roads_highway_new.gpkg|layername=roads_highway": 2133,
+      "C:/Users/ПОМОЙКА Ира/Учёба ИТМО/3 семестр/КИГС_3/roads (1).geojson": 6
+    },
+    "highway": {
+      "service": 701,
+      "residential": 417,
+      "footway": 305,
+      "track": 250,
+      "unclassified": 118,
+      "path": 118,
+      "trunk": 96,
+      "secondary": 61,
+      "tertiary": 36,
+      "primary": 11,
+      "nan": 6,
+      "secondary_link": 6,
+      "steps": 6,
+      "rest_area": 3,
+      "living_street": 2,
+      "road": 1,
+      "trunk_link": 1,
+      "tertiary_link": 1
+    },
+    "foot": {
+      "nan": 2135,
+      "no": 4
+    },
+    "access": {
+      "nan": 2123,
+      "permissive": 11,
+      "yes": 4,
+      "private": 1
+    },
+    "bridge": {
+      "nan": 2086,
+      "yes": 51,
+      "boardwalk": 2
+    },
+    "tunnel": {
+      "nan": 2138,
+      "building_passage": 1
+    },
+    "layer": {
+      "nan": 2086,
+      "1": 49,
+      "-1": 4
+    },
+    "route_before": {
+      "0.0": 2034,
+      "1.0": 99,
+      "nan": 6
+    },
+    "route_after": {
+      "0.0": 2000,
+      "1.0": 133,
+      "nan": 6
+    }
+  },
+  "route_flag_transitions": [
+    {
+      "route_before": 0,
+      "route_after": 0,
+      "features": 2000,
+      "length_m": 585398.82
+    },
+    {
+      "route_before": 0,
+      "route_after": 1,
+      "features": 34,
+      "length_m": 10217.82
+    },
+    {
+      "route_before": 1,
+      "route_after": 1,
+      "features": 99,
+      "length_m": 21087.0
+    }
+  ],
+  "limitations": "Смысл флагов route_before и route_after, вид движения и правила их формирования документально не установлены; длина суммирует записи без дедупликации и не является длиной проверенного маршрута. Режим шести добавленных дорог не указан."
+}

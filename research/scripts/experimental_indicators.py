@@ -1,0 +1,8 @@
+import json,pathlib
+R=pathlib.Path(__file__).resolve().parents[1];r=json.loads((R/'outputs/reports/provision_sensitivity.json').read_text());v={(x['category'],x['scenario']):x for x in r['results']};out=[]
+for cat,label in [('kindergarten','детских садов'),('school','школ')]:
+ a=v[(cat,'existing')];b=v[(cat,'conditional_project')]
+ for field,name,unit in [('within','Распределённый в пределах 1000 м спрос '+label,'человек'),('unallocated','Нераспределённый спрос '+label,'человек')]:
+  x,y=a[field],b[field];out.append({'id':cat+'.'+field,'name':name,'unit':unit,'existing':x,'project':y,'absolute_change':y-x,'relative_change':(y-x)/x if x else None,'source':'outputs/reports/provision_sensitivity.json','method':'ObjectNat, seed 500; тест 1000 м; проект — условное добавление дорог','reliability':'исследовательский расчёт','limitations':r['assumptions']})
+route=json.loads((R/'outputs/reports/route_sensitivity.json').read_text());out.append({'id':'tourist_pairs_connected','name':'Пары выбранных аттракторов с маршрутом в условной модели','unit':'пар','existing':route['pairs_connected_baseline'],'project':route['pairs_connected_scenario'],'absolute_change':route['pairs_connected_scenario']-route['pairs_connected_baseline'],'relative_change':0.0 if route['pairs_connected_baseline'] else None,'source':'outputs/reports/route_sensitivity.json','method':'Кратчайшие пути, 30 существующих аттракторов, экспериментальная планарная сеть','reliability':'исследовательский расчёт','limitations':route['assumptions']})
+(R/'outputs/indicators/conditional_scenarios.json').write_text(json.dumps(out,ensure_ascii=False,indent=2));print('indicators',len(out))

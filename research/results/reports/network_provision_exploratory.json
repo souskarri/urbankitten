@@ -1,0 +1,209 @@
+{
+  "network": {
+    "model": "неориентированный экспериментальный граф по совпадающим вершинам исходных линий; без пересечения линий и уровней",
+    "nodes": 13379,
+    "edges": 14189,
+    "components": 40,
+    "largest_component_nodes": 10248,
+    "total_edge_length_m": 581659.1697600848,
+    "excluded_highway_counts": {
+      "trunk": 96,
+      "tertiary": 4,
+      "rest_area": 3,
+      "unclassified": 1,
+      "bus_stop": 1,
+      "trunk_link": 1
+    },
+    "crs_for_length": "EPSG:32636"
+  },
+  "scenario_roads_diagnostic": {
+    "parts": [
+      {
+        "stable_id": "scenario_road_00000",
+        "length_m": 93.4,
+        "endpoint_distance_to_existing_vertex_m": [
+          0.0,
+          37.86
+        ]
+      },
+      {
+        "stable_id": "scenario_road_00001",
+        "length_m": 689.44,
+        "endpoint_distance_to_existing_vertex_m": [
+          19.35,
+          0.89
+        ]
+      },
+      {
+        "stable_id": "scenario_road_00002",
+        "length_m": 272.1,
+        "endpoint_distance_to_existing_vertex_m": [
+          17.82,
+          1.47
+        ]
+      },
+      {
+        "stable_id": "scenario_road_00003",
+        "length_m": 421.51,
+        "endpoint_distance_to_existing_vertex_m": [
+          37.05,
+          2.41
+        ]
+      },
+      {
+        "stable_id": "scenario_road_00004",
+        "length_m": 297.69,
+        "endpoint_distance_to_existing_vertex_m": [
+          0.25,
+          1.24
+        ]
+      },
+      {
+        "stable_id": "scenario_road_00005",
+        "length_m": 464.41,
+        "endpoint_distance_to_existing_vertex_m": [
+          0.41,
+          2.76
+        ]
+      }
+    ],
+    "warning": "Категория движения не указана; расстояния до вершин не доказывают соединение или доступность. Маршрутный сценарий не рассчитан."
+  },
+  "attachment": {
+    "maximum_m": 100,
+    "buildings_over_limit": 110,
+    "children_in_buildings_over_limit": 3,
+    "kindergartens_over_limit": 0,
+    "kindergarten_snap_m": [
+      12.49,
+      30.09,
+      35.67,
+      49.42,
+      22.73,
+      19.22
+    ]
+  },
+  "provision_experimental": {
+    "threshold_m": 1000,
+    "seed": 500,
+    "total_demand": 663,
+    "supplied_within": 303,
+    "supplied_outside": 15,
+    "demand_left": 345,
+    "units": "дети",
+    "warning": "Исследовательская модель, порог 1000 м и допустимое расстояние привязки 100 м — допущения, не норматив; граф неполон; прямые отрезки привязки могут проходить через препятствия. Недоступность графа не доказывает необеспеченность."
+  },
+  "blocks": {
+    "usable": 37,
+    "excluded": [
+      {
+        "source_index_zero_based": 3,
+        "reason": "Too few points in geometry component[32.3097061 60.1063249]",
+        "original_geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                32.30970610000002,
+                60.1063249
+              ],
+              [
+                32.3097061,
+                60.1063249
+              ],
+              [
+                32.3097061,
+                60.1063249
+              ],
+              [
+                32.30970610000002,
+                60.1063249
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "source_index_zero_based": 21,
+        "reason": "Self-intersection[32.2605395 60.0988709]",
+        "original_geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                32.2605395,
+                60.09887089999998
+              ],
+              [
+                32.2605395,
+                60.0988709
+              ],
+              [
+                32.2605395,
+                60.098870899999966
+              ],
+              [
+                32.2605395,
+                60.098870899999966
+              ],
+              [
+                32.2605395,
+                60.098870899999966
+              ],
+              [
+                32.2605395,
+                60.09887089999998
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "source_index_zero_based": 25,
+        "reason": "Too few points in geometry component[32.2605395 60.0988709]",
+        "original_geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                32.260539499999986,
+                60.098870899999966
+              ],
+              [
+                32.26053949999998,
+                60.0988709
+              ],
+              [
+                32.26053949999998,
+                60.0988709
+              ],
+              [
+                32.260539499999986,
+                60.098870899999966
+              ],
+              [
+                32.260539499999986,
+                60.098870899999966
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "source_index_zero_based": 29,
+        "reason": "геометрия отсутствует",
+        "original_geometry": null
+      },
+      {
+        "source_index_zero_based": 30,
+        "reason": "геометрия отсутствует",
+        "original_geometry": null
+      },
+      {
+        "source_index_zero_based": 31,
+        "reason": "геометрия отсутствует",
+        "original_geometry": null
+      }
+    ]
+  }
+}

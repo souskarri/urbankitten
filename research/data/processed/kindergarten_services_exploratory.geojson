@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "kindergarten_services_exploratory",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "stable_id": "kindergarten_00000", "snap_distance_m": 12.489546114025259, "capacity": 265, "capacity_left": 199, "carried_capacity_within": 64, "carried_capacity_without": 2, "service_load": 66 }, "geometry": { "type": "Point", "coordinates": [ 32.299627465996259, 60.100278444485305 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "stable_id": "kindergarten_00001", "snap_distance_m": 30.089801455013404, "capacity": 265, "capacity_left": 168, "carried_capacity_within": 91, "carried_capacity_without": 6, "service_load": 97 }, "geometry": { "type": "Point", "coordinates": [ 32.302107302955697, 60.102983765447441 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "stable_id": "kindergarten_00002", "snap_distance_m": 35.669448174306311, "capacity": 130, "capacity_left": 100, "carried_capacity_within": 29, "carried_capacity_without": 1, "service_load": 30 }, "geometry": { "type": "Point", "coordinates": [ 32.286584933711843, 60.00646489490078 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "stable_id": "kindergarten_00003", "snap_distance_m": 49.42376906977686, "capacity": 100, "capacity_left": 63, "carried_capacity_within": 36, "carried_capacity_without": 1, "service_load": 37 }, "geometry": { "type": "Point", "coordinates": [ 32.3487874, 60.0623869 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "stable_id": "kindergarten_00004", "snap_distance_m": 22.72512803404322, "capacity": 130, "capacity_left": 102, "carried_capacity_within": 28, "carried_capacity_without": 0, "service_load": 28 }, "geometry": { "type": "Point", "coordinates": [ 32.29463568519509, 59.990663587483645 ] } },
+{ "type": "Feature", "properties": { "service_id": 21, "service_name": "Детский сад", "stable_id": "kindergarten_00005", "snap_distance_m": 19.217826578725713, "capacity": 320, "capacity_left": 260, "carried_capacity_within": 55, "carried_capacity_without": 5, "service_load": 60 }, "geometry": { "type": "Point", "coordinates": [ 32.295042233122061, 60.097348411855236 ] } }
+]
+}

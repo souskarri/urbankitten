@@ -1,0 +1,43 @@
+{
+  "baseline_records": 1662,
+  "existing_records_length_m": 568982.05,
+  "project_new_records": 6,
+  "proposed_records_length_m": 2238.54,
+  "project_total_m": null,
+  "absolute_change_m": null,
+  "relative_change": null,
+  "proposal_details": [
+    {
+      "id": 0,
+      "length_m": 93.4,
+      "within_1m_of_existing_m": 55.87
+    },
+    {
+      "id": 1,
+      "length_m": 689.44,
+      "within_1m_of_existing_m": 2.41
+    },
+    {
+      "id": 2,
+      "length_m": 272.1,
+      "within_1m_of_existing_m": 15.26
+    },
+    {
+      "id": 3,
+      "length_m": 421.51,
+      "within_1m_of_existing_m": 1.87
+    },
+    {
+      "id": 4,
+      "length_m": 297.69,
+      "within_1m_of_existing_m": 16.01
+    },
+    {
+      "id": 5,
+      "length_m": 464.41,
+      "within_1m_of_existing_m": 10.73
+    }
+  ],
+  "method": "Сумма длин исходных линий EPSG:32636, без устранения совпадающих или дублированных участков. Дополнительно измерено нахождение проектных линий в 1 м от существующих.",
+  "limitations": "Слои могут содержать общие или дублирующиеся участки. Без верификации совмещений нельзя складывать длины и трактовать их как прирост единой сети. Режимы движения и корректные время/скорости неизвестны."
+}

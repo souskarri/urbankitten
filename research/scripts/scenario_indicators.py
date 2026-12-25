@@ -1,0 +1,6 @@
+import json,pathlib,collections
+R=pathlib.Path(__file__).resolve().parents[1];features=json.loads((R/'data/scenarios/существующие_+_предлагаемые_аттракторы.geojson').read_text())['features'];counts=collections.Counter((f['properties']['city'],f['properties']['status']) for f in features);out=[]
+for city in ['Новая Ладога','Старая Ладога','Иссад','Вся территория']:
+ base=sum(v for (c,s),v in counts.items() if s=='существующий' and (city=='Вся территория' or city==c));new=sum(v for (c,s),v in counts.items() if s=='предлагаемый' and (city=='Вся территория' or city==c));project=base+new
+ out.append({'id':'attractions.'+city,'name':'Количество точек притяжения','settlement':city,'unit':'объект','existing':base,'project':project,'absolute_change':new,'relative_change':new/base if base else None,'source':'Ладожское поселение/сценарии/существующие_+_предлагаемые_аттракторы.geojson','method':'Подсчёт записей по статусу и полю city в едином слое. Проектное = существующие + предлагаемые.','reliability':'предварительные исходные проектные данные','limitations':'Не доказаны функционирование, качество, посещаемость, реализуемость или отсутствие семантических дублей.'})
+(R/'outputs/indicators/attraction_scenarios.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
